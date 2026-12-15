@@ -1,0 +1,19 @@
+flowchart LR
+    U[English request + level] --> UI[Streamlit]
+    UI --> E[Python engine]
+    E --> L[Same local LLM / API]
+    C[37 corpus chunks] --> B[BGE embeddings + NumPy]
+    C --> BM[Handwritten BM25]
+    B --> D[Dense top 5: levels 1 and 2]
+    B --> H[RRF: level 3]
+    BM --> H
+    D --> E
+    H --> E
+    E --> T[Validated tool dispatcher: levels 2 and 3]
+    T --> P[Read pantry / plan recipe]
+    P --> S[Immutable proposal]
+    S --> CONF[Explicit user confirmation]
+    CONF --> A[Application approval capability]
+    A --> SQL[Simulated SQLite order]
+    E --> J[JSONL trace: steps, tokens, latency]
+    TEST[40 cases + independent state oracles] --> E

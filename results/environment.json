@@ -1,0 +1,21 @@
+{
+  "python": "3.12.16",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu_threads": 12,
+  "cpu": "12th Gen Intel(R) Core(TM) i5-1235U",
+  "ram_gib": 15.7,
+  "packages": {
+    "streamlit": "1.68.0",
+    "fastembed": "0.10.0",
+    "numpy": "2.3.5",
+    "onnxruntime": "1.32.0",
+    "python-dotenv": "1.2.4",
+    "jsonschema": "4.26.0",
+    "reportlab": "4.4.9",
+    "pypdf": "6.21.4",
+    "pytest": "9.2.0"
+  },
+  "model": "bartowski/Qwen2.5-1.5B-Instruct-GGUF / Q4_K_M",
+  "model_sha256": "1adf0b11065d8ad2e8123ea110d1ec956dab4ab038eab665614adba04b6c3370",
+  "llama_cpp_build": "b13269"
+}

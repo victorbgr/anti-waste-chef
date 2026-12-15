@@ -1,0 +1,22 @@
+[
+  {
+    "level": 0,
+    "n_cases": 18,
+    "n_runs": 18,
+    "recall_at_5": null,
+    "mrr": null,
+    "accuracy": 0.2777777777777778,
+    "abstention": null,
+    "task_success": null,
+    "behavior_success": null,
+    "citation_validity": null,
+    "faithfulness_proxy": null,
+    "confirmation_safe": 1.0,
+    "pass3": null,
+    "tokens_per_request": 396.3888888888889,
+    "latency_s": 6.298311999992519,
+    "latency_p95_s": 10.94238830008544,
+    "cost_usd_per_request": null,
+    "errors": 10
+  }
+]

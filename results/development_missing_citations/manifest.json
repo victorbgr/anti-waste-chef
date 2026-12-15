@@ -1,0 +1,21 @@
+{
+  "fingerprint": "c5a7f4bb54da5de87422a73b60a96e633b265e8475acba431f2d325fc5afc0a0",
+  "model": "anti-waste-local",
+  "base_url": "http://127.0.0.1:8081/v1",
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "python": "3.12.16",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "started_utc": "2026-12-15T11:04:19Z",
+  "scope": "full",
+  "levels": [
+    0,
+    1,
+    2,
+    3
+  ]
+}

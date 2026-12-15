@@ -1,0 +1,22 @@
+name: Tests du projet
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Installer les dépendances
+        run: python -m pip install -r requirements.txt
+      - name: Vérifier les règles métier et l’interface
+        run: python -m pytest -q
+      - name: Vérifier la compilation
+        run: python -m compileall -q chef scripts app.py eval.py
+      - name: Vérifier la correspondance avec les mesures fournies
+        run: python scripts/check_reference_fingerprint.py

@@ -1,0 +1,3 @@
+# Optional: generate the MP4 from real UI captures. Windows SAPI is also used.
+imageio-ffmpeg==0.8.2
+Pillow>=11,<14

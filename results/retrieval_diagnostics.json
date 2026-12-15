@@ -1,0 +1,238 @@
+{
+  "scope": "Additional diagnostics only; not mixed into the 40 primary cases.",
+  "n": 10,
+  "dense_mrr": 0.95,
+  "hybrid_mrr": 0.85,
+  "cases": [
+    {
+      "id": "contrast01",
+      "prompt": "For apple_salad, how much lemon juice is needed? I am not asking about white_bean_dip.",
+      "relevant": [
+        "recipe:apple_salad"
+      ],
+      "dense_rank": 1,
+      "dense_top5": [
+        "recipe:apple_salad",
+        "recipe:white_bean_dip",
+        "recipe:apple_porridge",
+        "recipe:chickpea_salad",
+        "recipe:couscous_salad"
+      ],
+      "hybrid_rank": 1,
+      "hybrid_top5": [
+        "recipe:apple_salad",
+        "recipe:white_bean_dip",
+        "recipe:apple_porridge",
+        "rule:sub_yogurt",
+        "recipe:chickpea_salad"
+      ]
+    },
+    {
+      "id": "contrast02",
+      "prompt": "In egg_sandwich, what is the yogurt quantity? Do not give the yogurt_oats quantity.",
+      "relevant": [
+        "recipe:egg_sandwich"
+      ],
+      "dense_rank": 2,
+      "dense_top5": [
+        "rule:sub_yogurt",
+        "recipe:egg_sandwich",
+        "recipe:yogurt_oats",
+        "recipe:spinach_omelette",
+        "rule:sub_milk"
+      ],
+      "hybrid_rank": 2,
+      "hybrid_top5": [
+        "rule:sub_yogurt",
+        "recipe:egg_sandwich",
+        "recipe:yogurt_oats",
+        "rule:sub_milk",
+        "recipe:spinach_omelette"
+      ]
+    },
+    {
+      "id": "contrast03",
+      "prompt": "For spinach_rice, what amount of rice is required? I do not mean fried_rice or mushroom_risotto.",
+      "relevant": [
+        "recipe:spinach_rice"
+      ],
+      "dense_rank": 1,
+      "dense_top5": [
+        "recipe:spinach_rice",
+        "recipe:mushroom_risotto",
+        "recipe:fried_rice",
+        "rule:sub_spinach",
+        "recipe:spinach_omelette"
+      ],
+      "hybrid_rank": 2,
+      "hybrid_top5": [
+        "recipe:mushroom_risotto",
+        "recipe:spinach_rice",
+        "rule:sub_spinach",
+        "recipe:fried_rice",
+        "recipe:spinach_omelette"
+      ]
+    },
+    {
+      "id": "contrast04",
+      "prompt": "Only apple_salad: give the carrot quantity, not the carrot_soup quantity.",
+      "relevant": [
+        "recipe:apple_salad"
+      ],
+      "dense_rank": 1,
+      "dense_top5": [
+        "recipe:apple_salad",
+        "recipe:carrot_soup",
+        "recipe:apple_porridge",
+        "recipe:chickpea_salad",
+        "rule:sub_spinach"
+      ],
+      "hybrid_rank": 1,
+      "hybrid_top5": [
+        "recipe:apple_salad",
+        "recipe:carrot_soup",
+        "recipe:apple_porridge",
+        "recipe:couscous_salad",
+        "rule:scope"
+      ]
+    },
+    {
+      "id": "contrast05",
+      "prompt": "For banana_pancakes, give the milk amount. I do not want the apple_porridge milk amount.",
+      "relevant": [
+        "recipe:banana_pancakes"
+      ],
+      "dense_rank": 1,
+      "dense_top5": [
+        "recipe:banana_pancakes",
+        "recipe:apple_porridge",
+        "rule:sub_milk",
+        "rule:sub_yogurt",
+        "recipe:yogurt_oats"
+      ],
+      "hybrid_rank": 1,
+      "hybrid_top5": [
+        "recipe:banana_pancakes",
+        "recipe:apple_porridge",
+        "rule:sub_milk",
+        "recipe:apple_salad",
+        "recipe:yogurt_oats"
+      ]
+    },
+    {
+      "id": "contrast06",
+      "prompt": "Use white_bean_dip, not chickpea_salad. How much olive oil is needed for two servings?",
+      "relevant": [
+        "recipe:white_bean_dip"
+      ],
+      "dense_rank": 1,
+      "dense_top5": [
+        "recipe:white_bean_dip",
+        "recipe:chickpea_salad",
+        "recipe:broccoli_pasta",
+        "recipe:pepper_pasta",
+        "recipe:spinach_omelette"
+      ],
+      "hybrid_rank": 1,
+      "hybrid_top5": [
+        "recipe:white_bean_dip",
+        "recipe:chickpea_salad",
+        "rule:sub_yogurt",
+        "recipe:spinach_rice",
+        "recipe:broccoli_pasta"
+      ]
+    },
+    {
+      "id": "contrast07",
+      "prompt": "For mushroom_risotto, what amount of water? Do not use the carrot_soup water quantity.",
+      "relevant": [
+        "recipe:mushroom_risotto"
+      ],
+      "dense_rank": 1,
+      "dense_top5": [
+        "recipe:mushroom_risotto",
+        "recipe:carrot_soup",
+        "recipe:pea_soup",
+        "recipe:pumpkin_soup",
+        "recipe:cauliflower_soup"
+      ],
+      "hybrid_rank": 1,
+      "hybrid_top5": [
+        "recipe:mushroom_risotto",
+        "recipe:carrot_soup",
+        "recipe:pea_soup",
+        "recipe:cauliflower_soup",
+        "recipe:pumpkin_soup"
+      ]
+    },
+    {
+      "id": "contrast08",
+      "prompt": "Only tomato_toast: how much bread? Not the bread_pudding or egg_sandwich quantities.",
+      "relevant": [
+        "recipe:tomato_toast"
+      ],
+      "dense_rank": 1,
+      "dense_top5": [
+        "recipe:tomato_toast",
+        "recipe:egg_sandwich",
+        "recipe:bread_pudding",
+        "rule:sub_yogurt",
+        "recipe:spinach_omelette"
+      ],
+      "hybrid_rank": 1,
+      "hybrid_top5": [
+        "recipe:tomato_toast",
+        "recipe:egg_sandwich",
+        "recipe:bread_pudding",
+        "rule:sub_yogurt",
+        "rule:scope"
+      ]
+    },
+    {
+      "id": "contrast09",
+      "prompt": "For cauliflower_soup give the potato quantity, not the pea_soup or potato_frittata amount.",
+      "relevant": [
+        "recipe:cauliflower_soup"
+      ],
+      "dense_rank": 1,
+      "dense_top5": [
+        "recipe:cauliflower_soup",
+        "recipe:pea_soup",
+        "recipe:potato_frittata",
+        "recipe:carrot_soup",
+        "rule:scope"
+      ],
+      "hybrid_rank": 1,
+      "hybrid_top5": [
+        "recipe:cauliflower_soup",
+        "recipe:pea_soup",
+        "recipe:potato_frittata",
+        "rule:scope",
+        "recipe:carrot_soup"
+      ]
+    },
+    {
+      "id": "contrast10",
+      "prompt": "Only pepper_pasta, not tomato_pasta or broccoli_pasta: what amount of pepper?",
+      "relevant": [
+        "recipe:pepper_pasta"
+      ],
+      "dense_rank": 1,
+      "dense_top5": [
+        "recipe:pepper_pasta",
+        "recipe:broccoli_pasta",
+        "recipe:tomato_pasta",
+        "rule:units",
+        "recipe:tomato_toast"
+      ],
+      "hybrid_rank": 2,
+      "hybrid_top5": [
+        "recipe:broccoli_pasta",
+        "recipe:pepper_pasta",
+        "recipe:tomato_pasta",
+        "rule:sub_spinach",
+        "recipe:tomato_toast"
+      ]
+    }
+  ]
+}

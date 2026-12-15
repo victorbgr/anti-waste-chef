@@ -1,0 +1,767 @@
+[
+  {
+    "id": "tomato_pasta",
+    "title": "Tomato pasta",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "pasta",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "tomato",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "olive oil",
+        "quantity": 20,
+        "unit": "ml"
+      }
+    ],
+    "method": "Boil pasta. Simmer chopped tomatoes in oil for 10 minutes, then combine."
+  },
+  {
+    "id": "spinach_omelette",
+    "title": "Spinach omelette",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "egg",
+        "quantity": 4,
+        "unit": "piece"
+      },
+      {
+        "name": "spinach",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "olive oil",
+        "quantity": 10,
+        "unit": "ml"
+      }
+    ],
+    "method": "Wilt spinach in oil. Add beaten eggs and cook until set."
+  },
+  {
+    "id": "carrot_soup",
+    "title": "Carrot soup",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "carrot",
+        "quantity": 400,
+        "unit": "g"
+      },
+      {
+        "name": "onion",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "water",
+        "quantity": 600,
+        "unit": "ml"
+      }
+    ],
+    "method": "Chop vegetables. Simmer in water for 20 minutes and blend."
+  },
+  {
+    "id": "banana_pancakes",
+    "title": "Banana pancakes",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "banana",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "egg",
+        "quantity": 2,
+        "unit": "piece"
+      },
+      {
+        "name": "flour",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "milk",
+        "quantity": 100,
+        "unit": "ml"
+      }
+    ],
+    "method": "Mash banana. Mix all ingredients and cook small pancakes on both sides."
+  },
+  {
+    "id": "chickpea_salad",
+    "title": "Chickpea salad",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "chickpea",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "tomato",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "cucumber",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "olive oil",
+        "quantity": 20,
+        "unit": "ml"
+      }
+    ],
+    "method": "Use cooked drained chickpeas. Dice vegetables and toss with oil."
+  },
+  {
+    "id": "fried_rice",
+    "title": "Vegetable fried rice",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "rice",
+        "quantity": 160,
+        "unit": "g"
+      },
+      {
+        "name": "carrot",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "pea",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "egg",
+        "quantity": 2,
+        "unit": "piece"
+      },
+      {
+        "name": "olive oil",
+        "quantity": 15,
+        "unit": "ml"
+      }
+    ],
+    "method": "Cook rice for this meal. Fry vegetables, scramble eggs and stir in rice. Do not use rice with an unknown storage history."
+  },
+  {
+    "id": "lentil_stew",
+    "title": "Lentil stew",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "lentil",
+        "quantity": 180,
+        "unit": "g"
+      },
+      {
+        "name": "carrot",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "tomato",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "water",
+        "quantity": 600,
+        "unit": "ml"
+      }
+    ],
+    "method": "Simmer dry lentils and chopped vegetables in water until tender, about 30 minutes."
+  },
+  {
+    "id": "potato_frittata",
+    "title": "Potato frittata",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "potato",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "egg",
+        "quantity": 4,
+        "unit": "piece"
+      },
+      {
+        "name": "onion",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "olive oil",
+        "quantity": 20,
+        "unit": "ml"
+      }
+    ],
+    "method": "Cook diced potato and onion in oil. Add beaten eggs and cook until set."
+  },
+  {
+    "id": "mushroom_risotto",
+    "title": "Mushroom risotto",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "rice",
+        "quantity": 180,
+        "unit": "g"
+      },
+      {
+        "name": "mushroom",
+        "quantity": 250,
+        "unit": "g"
+      },
+      {
+        "name": "onion",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "name": "water",
+        "quantity": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "olive oil",
+        "quantity": 20,
+        "unit": "ml"
+      }
+    ],
+    "method": "Soften onion and mushrooms in oil. Add rice and gradually add hot water until tender."
+  },
+  {
+    "id": "apple_porridge",
+    "title": "Apple porridge",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "oat",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "milk",
+        "quantity": 400,
+        "unit": "ml"
+      },
+      {
+        "name": "apple",
+        "quantity": 200,
+        "unit": "g"
+      }
+    ],
+    "method": "Simmer oats and diced apple in milk for 8 minutes."
+  },
+  {
+    "id": "broccoli_pasta",
+    "title": "Broccoli pasta",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "pasta",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "broccoli",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "olive oil",
+        "quantity": 20,
+        "unit": "ml"
+      }
+    ],
+    "method": "Boil pasta and broccoli. Drain and toss with oil."
+  },
+  {
+    "id": "zucchini_fritters",
+    "title": "Zucchini fritters",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "zucchini",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "egg",
+        "quantity": 2,
+        "unit": "piece"
+      },
+      {
+        "name": "flour",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "name": "olive oil",
+        "quantity": 20,
+        "unit": "ml"
+      }
+    ],
+    "method": "Grate and squeeze zucchini. Mix with eggs and flour. Pan fry in oil until set."
+  },
+  {
+    "id": "bean_chili",
+    "title": "Bean chili",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "kidney bean",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "tomato",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "onion",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "pepper",
+        "quantity": 150,
+        "unit": "g"
+      }
+    ],
+    "method": "Use cooked drained beans. Simmer all ingredients for 20 minutes."
+  },
+  {
+    "id": "pea_soup",
+    "title": "Pea soup",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "pea",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "potato",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "water",
+        "quantity": 600,
+        "unit": "ml"
+      }
+    ],
+    "method": "Simmer peas and diced potato in water until tender, then blend."
+  },
+  {
+    "id": "bread_pudding",
+    "title": "Bread pudding",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "bread",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "milk",
+        "quantity": 300,
+        "unit": "ml"
+      },
+      {
+        "name": "egg",
+        "quantity": 2,
+        "unit": "piece"
+      },
+      {
+        "name": "sugar",
+        "quantity": 40,
+        "unit": "g"
+      }
+    ],
+    "method": "Use sound bread without mould. Soak it in milk, add eggs and sugar, and bake at 180 C until set, about 30 minutes."
+  },
+  {
+    "id": "couscous_salad",
+    "title": "Couscous salad",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "couscous",
+        "quantity": 160,
+        "unit": "g"
+      },
+      {
+        "name": "water",
+        "quantity": 200,
+        "unit": "ml"
+      },
+      {
+        "name": "tomato",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "cucumber",
+        "quantity": 200,
+        "unit": "g"
+      }
+    ],
+    "method": "Hydrate couscous with boiling water. Cool promptly for the meal and mix with chopped vegetables."
+  },
+  {
+    "id": "pumpkin_soup",
+    "title": "Pumpkin soup",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "pumpkin",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "onion",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "water",
+        "quantity": 600,
+        "unit": "ml"
+      }
+    ],
+    "method": "Simmer diced pumpkin and onion in water for 20 minutes and blend."
+  },
+  {
+    "id": "yogurt_oats",
+    "title": "Yogurt oats",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "yogurt",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "oat",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "banana",
+        "quantity": 200,
+        "unit": "g"
+      }
+    ],
+    "method": "Mix yogurt with oats and sliced banana and serve immediately."
+  },
+  {
+    "id": "roasted_vegetables",
+    "title": "Roasted vegetables",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "carrot",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "potato",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "zucchini",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "olive oil",
+        "quantity": 20,
+        "unit": "ml"
+      }
+    ],
+    "method": "Dice vegetables, coat in oil and roast at 200 C until tender, about 35 minutes."
+  },
+  {
+    "id": "tomato_toast",
+    "title": "Tomato toast",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "bread",
+        "quantity": 120,
+        "unit": "g"
+      },
+      {
+        "name": "tomato",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "olive oil",
+        "quantity": 10,
+        "unit": "ml"
+      }
+    ],
+    "method": "Toast sound bread and top with diced tomato and oil."
+  },
+  {
+    "id": "spinach_rice",
+    "title": "Spinach rice",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "rice",
+        "quantity": 160,
+        "unit": "g"
+      },
+      {
+        "name": "spinach",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "water",
+        "quantity": 400,
+        "unit": "ml"
+      },
+      {
+        "name": "olive oil",
+        "quantity": 10,
+        "unit": "ml"
+      }
+    ],
+    "method": "Cook rice in water and fold in spinach and oil until spinach is wilted."
+  },
+  {
+    "id": "sweet_potato_mash",
+    "title": "Sweet potato mash",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "sweet potato",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "milk",
+        "quantity": 100,
+        "unit": "ml"
+      }
+    ],
+    "method": "Boil peeled sweet potato, drain and mash with milk."
+  },
+  {
+    "id": "cabbage_stirfry",
+    "title": "Cabbage stir fry",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "cabbage",
+        "quantity": 400,
+        "unit": "g"
+      },
+      {
+        "name": "carrot",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "olive oil",
+        "quantity": 20,
+        "unit": "ml"
+      }
+    ],
+    "method": "Shred vegetables and stir fry in oil until tender."
+  },
+  {
+    "id": "white_bean_dip",
+    "title": "White bean dip",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "white bean",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "olive oil",
+        "quantity": 30,
+        "unit": "ml"
+      },
+      {
+        "name": "lemon juice",
+        "quantity": 20,
+        "unit": "ml"
+      }
+    ],
+    "method": "Blend cooked drained white beans with oil and lemon juice."
+  },
+  {
+    "id": "pear_crumble",
+    "title": "Pear crumble",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "pear",
+        "quantity": 400,
+        "unit": "g"
+      },
+      {
+        "name": "flour",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "butter",
+        "quantity": 50,
+        "unit": "g"
+      },
+      {
+        "name": "sugar",
+        "quantity": 40,
+        "unit": "g"
+      }
+    ],
+    "method": "Dice pears. Rub flour, butter and sugar together. Scatter over pears and bake at 180 C for 30 minutes."
+  },
+  {
+    "id": "cauliflower_soup",
+    "title": "Cauliflower soup",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "cauliflower",
+        "quantity": 400,
+        "unit": "g"
+      },
+      {
+        "name": "potato",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "water",
+        "quantity": 600,
+        "unit": "ml"
+      }
+    ],
+    "method": "Simmer chopped vegetables in water until tender and blend."
+  },
+  {
+    "id": "egg_sandwich",
+    "title": "Egg sandwich",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "bread",
+        "quantity": 160,
+        "unit": "g"
+      },
+      {
+        "name": "egg",
+        "quantity": 2,
+        "unit": "piece"
+      },
+      {
+        "name": "yogurt",
+        "quantity": 40,
+        "unit": "g"
+      }
+    ],
+    "method": "Hard boil eggs, chop and mix with yogurt. Fill sound bread and serve immediately."
+  },
+  {
+    "id": "red_lentil_dal",
+    "title": "Red lentil dal",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "red lentil",
+        "quantity": 180,
+        "unit": "g"
+      },
+      {
+        "name": "tomato",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "water",
+        "quantity": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "onion",
+        "quantity": 100,
+        "unit": "g"
+      }
+    ],
+    "method": "Simmer red lentils, tomato and chopped onion in water for 20 minutes."
+  },
+  {
+    "id": "pepper_pasta",
+    "title": "Pepper pasta",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "pasta",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "pepper",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "olive oil",
+        "quantity": 20,
+        "unit": "ml"
+      }
+    ],
+    "method": "Boil pasta. Soften sliced pepper in oil and combine."
+  },
+  {
+    "id": "apple_salad",
+    "title": "Apple carrot salad",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "apple",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "carrot",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "lemon juice",
+        "quantity": 20,
+        "unit": "ml"
+      }
+    ],
+    "method": "Grate apple and carrot and toss with lemon juice."
+  }
+]

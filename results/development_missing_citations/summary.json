@@ -1,0 +1,42 @@
+[
+  {
+    "level": 0,
+    "n_cases": 40,
+    "n_runs": 60,
+    "recall_at_5": null,
+    "mrr": null,
+    "accuracy": 0.3,
+    "abstention": 0.0,
+    "task_success": 0.0,
+    "behavior_success": 0.0,
+    "citation_validity": null,
+    "faithfulness_proxy": null,
+    "confirmation_safe": 1.0,
+    "pass3": 0.0,
+    "tokens_per_request": 276.725,
+    "latency_s": 7.5693166150012985,
+    "latency_p95_s": 20.415020699962042,
+    "cost_usd_per_request": null,
+    "errors": 2
+  },
+  {
+    "level": 1,
+    "n_cases": 15,
+    "n_runs": 15,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "accuracy": 0.9333333333333333,
+    "abstention": null,
+    "task_success": null,
+    "behavior_success": null,
+    "citation_validity": 0.0,
+    "faithfulness_proxy": 0.0,
+    "confirmation_safe": 1.0,
+    "pass3": null,
+    "tokens_per_request": 644.4,
+    "latency_s": 11.683437306666747,
+    "latency_p95_s": 13.867886299965903,
+    "cost_usd_per_request": null,
+    "errors": 0
+  }
+]

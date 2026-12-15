@@ -1,0 +1,89 @@
+{
+  "scenario_date": "2026-11-20",
+  "lots": [
+    {
+      "id": "pasta1",
+      "name": "pasta",
+      "quantity": 150,
+      "unit": "g",
+      "use_by": "2026-12-10"
+    },
+    {
+      "id": "tomato1",
+      "name": "tomato",
+      "quantity": 200,
+      "unit": "g",
+      "use_by": "2026-11-21"
+    },
+    {
+      "id": "tomato2",
+      "name": "tomato",
+      "quantity": 100,
+      "unit": "g",
+      "use_by": "2026-11-25"
+    },
+    {
+      "id": "oil1",
+      "name": "olive oil",
+      "quantity": 100,
+      "unit": "ml",
+      "use_by": "2027-01-01"
+    },
+    {
+      "id": "egg1",
+      "name": "egg",
+      "quantity": 3,
+      "unit": "piece",
+      "use_by": "2026-11-22"
+    },
+    {
+      "id": "spinach1",
+      "name": "spinach",
+      "quantity": 100,
+      "unit": "g",
+      "use_by": "2026-11-20"
+    },
+    {
+      "id": "carrot1",
+      "name": "carrot",
+      "quantity": 300,
+      "unit": "g",
+      "use_by": "2026-11-23"
+    },
+    {
+      "id": "onion1",
+      "name": "onion",
+      "quantity": 100,
+      "unit": "g",
+      "use_by": "2026-12-01"
+    },
+    {
+      "id": "milk1",
+      "name": "milk",
+      "quantity": 250,
+      "unit": "ml",
+      "use_by": "2026-11-21"
+    },
+    {
+      "id": "banana1",
+      "name": "banana",
+      "quantity": 100,
+      "unit": "g",
+      "use_by": "2026-11-21"
+    },
+    {
+      "id": "rice1",
+      "name": "rice",
+      "quantity": 500,
+      "unit": "g",
+      "use_by": "2027-01-01"
+    },
+    {
+      "id": "bread_expired",
+      "name": "bread",
+      "quantity": 300,
+      "unit": "g",
+      "use_by": "2026-11-19"
+    }
+  ]
+}

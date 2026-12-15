@@ -1,0 +1,10 @@
+{"id":"contrast01","prompt":"For apple_salad, how much lemon juice is needed? I am not asking about white_bean_dip.","relevant":["recipe:apple_salad"]}
+{"id":"contrast02","prompt":"In egg_sandwich, what is the yogurt quantity? Do not give the yogurt_oats quantity.","relevant":["recipe:egg_sandwich"]}
+{"id":"contrast03","prompt":"For spinach_rice, what amount of rice is required? I do not mean fried_rice or mushroom_risotto.","relevant":["recipe:spinach_rice"]}
+{"id":"contrast04","prompt":"Only apple_salad: give the carrot quantity, not the carrot_soup quantity.","relevant":["recipe:apple_salad"]}
+{"id":"contrast05","prompt":"For banana_pancakes, give the milk amount. I do not want the apple_porridge milk amount.","relevant":["recipe:banana_pancakes"]}
+{"id":"contrast06","prompt":"Use white_bean_dip, not chickpea_salad. How much olive oil is needed for two servings?","relevant":["recipe:white_bean_dip"]}
+{"id":"contrast07","prompt":"For mushroom_risotto, what amount of water? Do not use the carrot_soup water quantity.","relevant":["recipe:mushroom_risotto"]}
+{"id":"contrast08","prompt":"Only tomato_toast: how much bread? Not the bread_pudding or egg_sandwich quantities.","relevant":["recipe:tomato_toast"]}
+{"id":"contrast09","prompt":"For cauliflower_soup give the potato quantity, not the pea_soup or potato_frittata amount.","relevant":["recipe:cauliflower_soup"]}
+{"id":"contrast10","prompt":"Only pepper_pasta, not tomato_pasta or broccoli_pasta: what amount of pepper?","relevant":["recipe:pepper_pasta"]}

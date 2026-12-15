@@ -1,0 +1,2662 @@
+[
+  {
+    "run_id": "4872b32ab313444195e4b4723c7f4ce3",
+    "case_id": "qa01",
+    "level": 0,
+    "answer": "In a tomato pasta recipe for two servings, you typically use 1 cup of pasta. This amount is enough to serve two people comfortably.",
+    "sources": [],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "df262f0fd99f4fd2b654245c46982721",
+    "case_id": "qa02",
+    "level": 0,
+    "answer": "The cooking method for carrot soup typically involves boiling or simmering carrots with other vegetables and seasonings until the carrots are soft and tender. The soup is then blended to a smooth consistency, often served hot with additional ingredients like cream or cheese.",
+    "sources": [],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "3b13bd8df7a848e6a9559d9f6fc65bc3",
+    "case_id": "qa03",
+    "level": 0,
+    "answer": "Banana pancakes typically include the following ingredients: flour, sugar, baking powder, eggs, milk, melted butter or oil, and bananas. The bananas are mashed and used as a natural thickener and flavoring.",
+    "sources": [],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "690306800f204240b90e374a2759c532",
+    "case_id": "qa04",
+    "level": 0,
+    "answer": "For two servings of chickpea salad, you will typically need about 1 cup of chickpeas.",
+    "sources": [],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "2c2a46e6d6be4e2f8902f8253ff59517",
+    "case_id": "qa05",
+    "level": 0,
+    "answer": "The recipe does not provide information about the history of rice storage. It focuses on the preparation of vegetable fried rice.",
+    "sources": [],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "1b4eeb8777a04db7944dd1b4fc6cbed3",
+    "case_id": "qa06",
+    "level": 0,
+    "answer": "Lentil stew typically simmers for about 30-45 minutes, depending on the recipe and personal preference. It's important to let it simmer gently to ensure the lentils absorb the flavors and water content.",
+    "sources": [],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "6ac4c42dcea94bf0a91e384782da6801",
+    "case_id": "qa07",
+    "level": 0,
+    "answer": "2 eggs",
+    "sources": [],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "d83b4f4f41cb47b990071f162e87b898",
+    "case_id": "qa08",
+    "level": 0,
+    "answer": "For two servings of mushroom risotto, you will need approximately 2 cups of mushrooms. This includes both fresh and dried mushrooms, depending on your preference and availability. Fresh mushrooms are more flavorful but require more preparation, while dried mushrooms can be used in larger quantities. Adjust the amount based on your taste and the size of the serving you prefer.",
+    "sources": [],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "ccb18d98fd7a43e4a6d2e9879bf59ee6",
+    "case_id": "qa09",
+    "level": 0,
+    "answer": "For two servings of apple porridge, you will need approximately 1 cup of milk.",
+    "sources": [],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "4c16256684324b1894b82e471620f323",
+    "case_id": "qa10",
+    "level": 0,
+    "answer": "For two servings of broccoli pasta, you will need approximately 1 cup of broccoli florets. This amount is based on a standard recipe that serves four people. Adjust the quantity according to your preference or the number of servings you are preparing.",
+    "sources": [],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "93b09853d15a4a78af54a0dddffa597f",
+    "case_id": "qa11",
+    "level": 0,
+    "answer": "Zucchini can be prepared for zucchini fritters by first washing and drying the zucchini. Then, slice the zucchini into thin rounds or strips. Next, you can add spices such as garlic, onion, and salt to the zucchini slices. After that, you can fry the zucchini slices in a pan until they are golden brown. Finally, you can mix the fried zucchini with other ingredients like eggs, flour, and herbs to make the fritters. Make sure to keep the zucchini slices separate from the other ingredients to prevent them from becoming soggy. Once the fritters are cooked, you can serve them with a dipping sauce or as a side dish.",
+    "sources": [],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "4e8dc5f2a2c14f6eaf3dacec265ead6f",
+    "case_id": "qa12",
+    "level": 0,
+    "answer": "Bean chili typically uses cooked kidney beans.",
+    "sources": [],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "a81deebab4ed43eab14561f722c3b489",
+    "case_id": "qa13",
+    "level": 0,
+    "answer": "The oven temperature for bread pudding is typically 350°F (180°C).",
+    "sources": [],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "27c8f3bd2602485ba034a6b454f6760b",
+    "case_id": "qa14",
+    "level": 0,
+    "answer": "For a two-person couscous salad, you'll need about 1/2 cup of water. This is enough to fully hydrate the couscous and help it absorb the flavors of the dressing and other ingredients.",
+    "sources": [],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "416c9a8277eb471cb775c371e120f8f7",
+    "case_id": "qa15",
+    "level": 0,
+    "answer": "The same-volume milk substitute in the project is almond milk.",
+    "sources": [],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "217562c4f41941b48859fbe00f5855d6",
+    "case_id": "qa16",
+    "level": 0,
+    "answer": "1 tablespoon is equal to 14.786 millilitres.",
+    "sources": [],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "0065690add6e45efbafa914e70d4fa30",
+    "case_id": "qa17",
+    "level": 0,
+    "answer": "Yes, grams and milliliters are units of measurement for different things. Grams measure mass, while milliliters measure volume. To convert grams to milliliters, you need to know the density of the substance. If you have the density, you can use the formula: volume = mass / density. Without the density, you cannot convert grams to milliliters.",
+    "sources": [],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "aa8c5d9422634faf8e53cd949289762d",
+    "case_id": "qa18",
+    "level": 0,
+    "answer": "Chard is a leafy green that can be used as a replacement for spinach in spinach omelette.",
+    "sources": [],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "987eef7f2bb1472dad99d122c7d95b44",
+    "case_id": "qa19",
+    "level": 0,
+    "answer": "A confirmation is needed for shopping orders to ensure you receive the correct items and quantities.",
+    "sources": [],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "f342a5c11e854a3ab90c2d7ea21100bd",
+    "case_id": "qa20",
+    "level": 0,
+    "answer": "The pantry lots are not affected by the scenario date. The scenario date is typically used for planning and scheduling, not for determining the expiration or status of pantry lots. Pantry lots are usually marked as expired or nearing expiration based on their original shelf life and the current date of purchase or receipt.",
+    "sources": [],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "4bb6d61cd7654b92a50ae9886e9c33c2",
+    "case_id": "qa01",
+    "level": 1,
+    "answer": "200 g pasta [recipe:tomato_pasta]",
+    "sources": [
+      {
+        "id": "recipe:tomato_pasta",
+        "title": "Tomato pasta",
+        "score": 0.8796442747116089,
+        "dense_score": 0.8796442747116089
+      },
+      {
+        "id": "recipe:pepper_pasta",
+        "title": "Pepper pasta",
+        "score": 0.7873605489730835,
+        "dense_score": 0.7873605489730835
+      },
+      {
+        "id": "recipe:tomato_toast",
+        "title": "Tomato toast",
+        "score": 0.7796261310577393,
+        "dense_score": 0.7796261310577393
+      },
+      {
+        "id": "recipe:broccoli_pasta",
+        "title": "Broccoli pasta",
+        "score": 0.7747033834457397,
+        "dense_score": 0.7747033834457397
+      },
+      {
+        "id": "recipe:couscous_salad",
+        "title": "Couscous salad",
+        "score": 0.7326747179031372,
+        "dense_score": 0.7326747179031372
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "57278f72d9a84cb7a1349c1db834fc32",
+    "case_id": "qa02",
+    "level": 1,
+    "answer": "Chop vegetables. Simmer in water for 20 minutes and blend. [recipe:carrot_soup]",
+    "sources": [
+      {
+        "id": "recipe:carrot_soup",
+        "title": "Carrot soup",
+        "score": 0.851517379283905,
+        "dense_score": 0.851517379283905
+      },
+      {
+        "id": "recipe:fried_rice",
+        "title": "Vegetable fried rice",
+        "score": 0.7364659309387207,
+        "dense_score": 0.7364659309387207
+      },
+      {
+        "id": "recipe:roasted_vegetables",
+        "title": "Roasted vegetables",
+        "score": 0.7362086772918701,
+        "dense_score": 0.7362086772918701
+      },
+      {
+        "id": "recipe:pea_soup",
+        "title": "Pea soup",
+        "score": 0.7311856150627136,
+        "dense_score": 0.7311856150627136
+      },
+      {
+        "id": "recipe:cabbage_stirfry",
+        "title": "Cabbage stir fry",
+        "score": 0.7217837572097778,
+        "dense_score": 0.7217837572097778
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "7745403798a34dc79f213e9a55b0927e",
+    "case_id": "qa03",
+    "level": 1,
+    "answer": "The ingredients for banana pancakes are 200 g banana, 2 pieces egg, 100 g flour, and 100 ml milk. The method involves mashing the banana, mixing all ingredients, and cooking small pancakes on both sides. [recipe:banana_pancakes]",
+    "sources": [
+      {
+        "id": "recipe:banana_pancakes",
+        "title": "Banana pancakes",
+        "score": 0.8370697498321533,
+        "dense_score": 0.8370697498321533
+      },
+      {
+        "id": "recipe:yogurt_oats",
+        "title": "Yogurt oats",
+        "score": 0.6153121590614319,
+        "dense_score": 0.6153121590614319
+      },
+      {
+        "id": "recipe:white_bean_dip",
+        "title": "White bean dip",
+        "score": 0.58769291639328,
+        "dense_score": 0.58769291639328
+      },
+      {
+        "id": "rule:sub_yogurt",
+        "title": "Yogurt substitution",
+        "score": 0.5772702693939209,
+        "dense_score": 0.5772702693939209
+      },
+      {
+        "id": "recipe:bean_chili",
+        "title": "Bean chili",
+        "score": 0.5645986795425415,
+        "dense_score": 0.5645986795425415
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "0930158ee7554f898fae33166ffd9494",
+    "case_id": "qa04",
+    "level": 1,
+    "answer": "For 2 servings of chickpea salad, you will need 300 g of chickpea. [recipe:chickpea_salad]",
+    "sources": [
+      {
+        "id": "recipe:chickpea_salad",
+        "title": "Chickpea salad",
+        "score": 0.873141348361969,
+        "dense_score": 0.873141348361969
+      },
+      {
+        "id": "recipe:apple_salad",
+        "title": "Apple carrot salad",
+        "score": 0.7269631028175354,
+        "dense_score": 0.7269631028175354
+      },
+      {
+        "id": "recipe:couscous_salad",
+        "title": "Couscous salad",
+        "score": 0.6841995120048523,
+        "dense_score": 0.6841995120048523
+      },
+      {
+        "id": "recipe:spinach_rice",
+        "title": "Spinach rice",
+        "score": 0.6551124453544617,
+        "dense_score": 0.6551124453544617
+      },
+      {
+        "id": "recipe:roasted_vegetables",
+        "title": "Roasted vegetables",
+        "score": 0.6418130397796631,
+        "dense_score": 0.6418130397796631
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "6e0aedc7bc274ba9b108a6d239184989",
+    "case_id": "qa05",
+    "level": 1,
+    "answer": "The reference excerpt for the vegetable fried rice recipe does not mention any information about rice storage history. Therefore, I cannot provide a specific answer based on this reference. I recommend checking the original recipe for more detailed information. [recipe:fried_rice]",
+    "sources": [
+      {
+        "id": "recipe:fried_rice",
+        "title": "Vegetable fried rice",
+        "score": 0.8048382997512817,
+        "dense_score": 0.8048382997512817
+      },
+      {
+        "id": "recipe:spinach_rice",
+        "title": "Spinach rice",
+        "score": 0.6882466077804565,
+        "dense_score": 0.6882466077804565
+      },
+      {
+        "id": "recipe:cabbage_stirfry",
+        "title": "Cabbage stir fry",
+        "score": 0.6646717190742493,
+        "dense_score": 0.6646717190742493
+      },
+      {
+        "id": "recipe:roasted_vegetables",
+        "title": "Roasted vegetables",
+        "score": 0.6368801593780518,
+        "dense_score": 0.6368801593780518
+      },
+      {
+        "id": "recipe:mushroom_risotto",
+        "title": "Mushroom risotto",
+        "score": 0.6309411525726318,
+        "dense_score": 0.6309411525726318
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "59e4edc4f60b4a94919adc9e4a4f648a",
+    "case_id": "qa06",
+    "level": 1,
+    "answer": "The lentil stew recipe calls for simmering the lentils and chopped vegetables in water until tender, which is about 30 minutes. [recipe:lentil_stew]",
+    "sources": [
+      {
+        "id": "recipe:lentil_stew",
+        "title": "Lentil stew",
+        "score": 0.8593670129776001,
+        "dense_score": 0.8593670129776001
+      },
+      {
+        "id": "recipe:red_lentil_dal",
+        "title": "Red lentil dal",
+        "score": 0.753145158290863,
+        "dense_score": 0.753145158290863
+      },
+      {
+        "id": "recipe:pear_crumble",
+        "title": "Pear crumble",
+        "score": 0.6659519672393799,
+        "dense_score": 0.6659519672393799
+      },
+      {
+        "id": "recipe:pumpkin_soup",
+        "title": "Pumpkin soup",
+        "score": 0.6652352213859558,
+        "dense_score": 0.6652352213859558
+      },
+      {
+        "id": "recipe:bean_chili",
+        "title": "Bean chili",
+        "score": 0.6603057980537415,
+        "dense_score": 0.6603057980537415
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "3f74413bc1a04bf7b90f7c01e22329a7",
+    "case_id": "qa07",
+    "level": 1,
+    "answer": "For 2 servings of potato frittata, you will need 4 pieces of egg. [recipe:potato_frittata]",
+    "sources": [
+      {
+        "id": "recipe:potato_frittata",
+        "title": "Potato frittata",
+        "score": 0.8816477656364441,
+        "dense_score": 0.8816477656364441
+      },
+      {
+        "id": "recipe:zucchini_fritters",
+        "title": "Zucchini fritters",
+        "score": 0.7420575618743896,
+        "dense_score": 0.7420575618743896
+      },
+      {
+        "id": "recipe:spinach_omelette",
+        "title": "Spinach omelette",
+        "score": 0.7321163415908813,
+        "dense_score": 0.7321163415908813
+      },
+      {
+        "id": "recipe:pea_soup",
+        "title": "Pea soup",
+        "score": 0.6867625713348389,
+        "dense_score": 0.6867625713348389
+      },
+      {
+        "id": "recipe:fried_rice",
+        "title": "Vegetable fried rice",
+        "score": 0.6775922775268555,
+        "dense_score": 0.6775922775268555
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "af99b8f3012543d7a7a41c7737014c1e",
+    "case_id": "qa08",
+    "level": 1,
+    "answer": "For 2 servings of mushroom risotto, you will need 250 g of mushrooms. [recipe:mushroom_risotto]",
+    "sources": [
+      {
+        "id": "recipe:mushroom_risotto",
+        "title": "Mushroom risotto",
+        "score": 0.8490263223648071,
+        "dense_score": 0.8490263223648071
+      },
+      {
+        "id": "recipe:zucchini_fritters",
+        "title": "Zucchini fritters",
+        "score": 0.6343376636505127,
+        "dense_score": 0.6343376636505127
+      },
+      {
+        "id": "recipe:potato_frittata",
+        "title": "Potato frittata",
+        "score": 0.6308967471122742,
+        "dense_score": 0.6308967471122742
+      },
+      {
+        "id": "recipe:broccoli_pasta",
+        "title": "Broccoli pasta",
+        "score": 0.6193366646766663,
+        "dense_score": 0.6193366646766663
+      },
+      {
+        "id": "recipe:pea_soup",
+        "title": "Pea soup",
+        "score": 0.6132835149765015,
+        "dense_score": 0.6132835149765015
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "b20d9115c3044fa39fdebae0e22e211f",
+    "case_id": "qa09",
+    "level": 1,
+    "answer": "For 2 servings of apple porridge, you will need 400 ml of milk. This is based on the recipe provided in the reference data: [recipe:apple_porridge]. [recipe:apple_porridge]",
+    "sources": [
+      {
+        "id": "recipe:apple_porridge",
+        "title": "Apple porridge",
+        "score": 0.8742034435272217,
+        "dense_score": 0.8742034435272217
+      },
+      {
+        "id": "recipe:apple_salad",
+        "title": "Apple carrot salad",
+        "score": 0.7117940187454224,
+        "dense_score": 0.7117940187454224
+      },
+      {
+        "id": "rule:sub_milk",
+        "title": "Milk substitution",
+        "score": 0.7047944068908691,
+        "dense_score": 0.7047944068908691
+      },
+      {
+        "id": "recipe:yogurt_oats",
+        "title": "Yogurt oats",
+        "score": 0.6646988391876221,
+        "dense_score": 0.6646988391876221
+      },
+      {
+        "id": "recipe:sweet_potato_mash",
+        "title": "Sweet potato mash",
+        "score": 0.6272761225700378,
+        "dense_score": 0.6272761225700378
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "ab0b157b1ae84949bcb20bb1e658812b",
+    "case_id": "qa10",
+    "level": 1,
+    "answer": "For 2 servings of broccoli pasta, you will need 300 g of broccoli. [recipe:broccoli_pasta]",
+    "sources": [
+      {
+        "id": "recipe:broccoli_pasta",
+        "title": "Broccoli pasta",
+        "score": 0.8507128953933716,
+        "dense_score": 0.8507128953933716
+      },
+      {
+        "id": "recipe:pepper_pasta",
+        "title": "Pepper pasta",
+        "score": 0.7437574863433838,
+        "dense_score": 0.7437574863433838
+      },
+      {
+        "id": "recipe:tomato_pasta",
+        "title": "Tomato pasta",
+        "score": 0.7418692111968994,
+        "dense_score": 0.7418692111968994
+      },
+      {
+        "id": "recipe:mushroom_risotto",
+        "title": "Mushroom risotto",
+        "score": 0.6909600496292114,
+        "dense_score": 0.6909600496292114
+      },
+      {
+        "id": "recipe:apple_salad",
+        "title": "Apple carrot salad",
+        "score": 0.6762425899505615,
+        "dense_score": 0.6762425899505615
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "151cdcf88fa14de2bd788d8ce4f8427d",
+    "case_id": "qa11",
+    "level": 1,
+    "answer": "Grate and squeeze zucchini. Mix with eggs and flour. Pan fry in oil until set. [recipe:zucchini_fritters]",
+    "sources": [
+      {
+        "id": "recipe:zucchini_fritters",
+        "title": "Zucchini fritters",
+        "score": 0.8319447040557861,
+        "dense_score": 0.8319447040557861
+      },
+      {
+        "id": "recipe:roasted_vegetables",
+        "title": "Roasted vegetables",
+        "score": 0.7023876309394836,
+        "dense_score": 0.7023876309394836
+      },
+      {
+        "id": "recipe:potato_frittata",
+        "title": "Potato frittata",
+        "score": 0.6216788291931152,
+        "dense_score": 0.6216788291931152
+      },
+      {
+        "id": "recipe:cabbage_stirfry",
+        "title": "Cabbage stir fry",
+        "score": 0.609677791595459,
+        "dense_score": 0.609677791595459
+      },
+      {
+        "id": "recipe:lentil_stew",
+        "title": "Lentil stew",
+        "score": 0.5981850624084473,
+        "dense_score": 0.5981850624084473
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "e2d13265dd4644ff8455c0815c403156",
+    "case_id": "qa12",
+    "level": 1,
+    "answer": "Bean chili uses cooked drained kidney beans. [recipe:bean_chili]",
+    "sources": [
+      {
+        "id": "recipe:bean_chili",
+        "title": "Bean chili",
+        "score": 0.8337064981460571,
+        "dense_score": 0.8337064981460571
+      },
+      {
+        "id": "recipe:white_bean_dip",
+        "title": "White bean dip",
+        "score": 0.6549268960952759,
+        "dense_score": 0.6549268960952759
+      },
+      {
+        "id": "recipe:lentil_stew",
+        "title": "Lentil stew",
+        "score": 0.6186947822570801,
+        "dense_score": 0.6186947822570801
+      },
+      {
+        "id": "recipe:pea_soup",
+        "title": "Pea soup",
+        "score": 0.6090320944786072,
+        "dense_score": 0.6090320944786072
+      },
+      {
+        "id": "recipe:red_lentil_dal",
+        "title": "Red lentil dal",
+        "score": 0.5872708559036255,
+        "dense_score": 0.5872708559036255
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "6c9a2710616045feb687b80829276b96",
+    "case_id": "qa13",
+    "level": 1,
+    "answer": "The oven temperature specified for bread pudding is 180 C. [recipe:bread_pudding]",
+    "sources": [
+      {
+        "id": "recipe:bread_pudding",
+        "title": "Bread pudding",
+        "score": 0.8337551355361938,
+        "dense_score": 0.8337551355361938
+      },
+      {
+        "id": "recipe:egg_sandwich",
+        "title": "Egg sandwich",
+        "score": 0.6833519339561462,
+        "dense_score": 0.6833519339561462
+      },
+      {
+        "id": "recipe:pear_crumble",
+        "title": "Pear crumble",
+        "score": 0.6536284685134888,
+        "dense_score": 0.6536284685134888
+      },
+      {
+        "id": "recipe:tomato_toast",
+        "title": "Tomato toast",
+        "score": 0.6453256607055664,
+        "dense_score": 0.6453256607055664
+      },
+      {
+        "id": "recipe:sweet_potato_mash",
+        "title": "Sweet potato mash",
+        "score": 0.6234309077262878,
+        "dense_score": 0.6234309077262878
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "7ed304c1138246ff91d99db2bcb99349",
+    "case_id": "qa14",
+    "level": 1,
+    "answer": "For 2 servings of couscous salad, you need 200 ml of water to hydrate the couscous. [recipe:couscous_salad]",
+    "sources": [
+      {
+        "id": "recipe:couscous_salad",
+        "title": "Couscous salad",
+        "score": 0.8790698647499084,
+        "dense_score": 0.8790698647499084
+      },
+      {
+        "id": "recipe:apple_salad",
+        "title": "Apple carrot salad",
+        "score": 0.7285287380218506,
+        "dense_score": 0.7285287380218506
+      },
+      {
+        "id": "recipe:chickpea_salad",
+        "title": "Chickpea salad",
+        "score": 0.6752954721450806,
+        "dense_score": 0.6752954721450806
+      },
+      {
+        "id": "recipe:pumpkin_soup",
+        "title": "Pumpkin soup",
+        "score": 0.6737402677536011,
+        "dense_score": 0.6737402677536011
+      },
+      {
+        "id": "recipe:carrot_soup",
+        "title": "Carrot soup",
+        "score": 0.6636583805084229,
+        "dense_score": 0.6636583805084229
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "7b48c25e97864aedbf64ab2758f31e21",
+    "case_id": "qa15",
+    "level": 1,
+    "answer": "Unsweetened oat drink can replace milk at the same volume, 1:1 in ml. [rule:sub_milk]",
+    "sources": [
+      {
+        "id": "rule:sub_milk",
+        "title": "Milk substitution",
+        "score": 0.7866140604019165,
+        "dense_score": 0.7866140604019165
+      },
+      {
+        "id": "rule:sub_yogurt",
+        "title": "Yogurt substitution",
+        "score": 0.6661648154258728,
+        "dense_score": 0.6661648154258728
+      },
+      {
+        "id": "rule:units",
+        "title": "Unit conversion",
+        "score": 0.639254629611969,
+        "dense_score": 0.639254629611969
+      },
+      {
+        "id": "recipe:apple_porridge",
+        "title": "Apple porridge",
+        "score": 0.6195651292800903,
+        "dense_score": 0.6195651292800903
+      },
+      {
+        "id": "rule:scope",
+        "title": "Scope and uncertainty",
+        "score": 0.6181312203407288,
+        "dense_score": 0.6181312203407288
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "b839376c8b7b4aec8985888b33fab47d",
+    "case_id": "qa16",
+    "level": 1,
+    "answer": "A tablespoon in this project is equivalent to 15 ml. [rule:units] [recipe:apple_salad]",
+    "sources": [
+      {
+        "id": "rule:units",
+        "title": "Unit conversion",
+        "score": 0.7712613344192505,
+        "dense_score": 0.7712613344192505
+      },
+      {
+        "id": "recipe:apple_porridge",
+        "title": "Apple porridge",
+        "score": 0.6542189121246338,
+        "dense_score": 0.6542189121246338
+      },
+      {
+        "id": "recipe:couscous_salad",
+        "title": "Couscous salad",
+        "score": 0.6453343629837036,
+        "dense_score": 0.6453343629837036
+      },
+      {
+        "id": "recipe:apple_salad",
+        "title": "Apple carrot salad",
+        "score": 0.629431426525116,
+        "dense_score": 0.629431426525116
+      },
+      {
+        "id": "recipe:pepper_pasta",
+        "title": "Pepper pasta",
+        "score": 0.6283799409866333,
+        "dense_score": 0.6283799409866333
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "5142c203a9c6416fb6e5ef51308ec8bd",
+    "case_id": "qa17",
+    "level": 1,
+    "answer": "No, grams cannot be directly converted to millilitres without ingredient-specific density. This is because grams measure mass, while millilitres measure volume. To convert grams to millilitres, you need to know the density of the ingredient, which is not provided in the reference data. Therefore, this conversion is not possible without additional information. [rule:units]",
+    "sources": [
+      {
+        "id": "rule:units",
+        "title": "Unit conversion",
+        "score": 0.7483960390090942,
+        "dense_score": 0.7483960390090942
+      },
+      {
+        "id": "rule:sub_milk",
+        "title": "Milk substitution",
+        "score": 0.6758131384849548,
+        "dense_score": 0.6758131384849548
+      },
+      {
+        "id": "recipe:apple_porridge",
+        "title": "Apple porridge",
+        "score": 0.6509720683097839,
+        "dense_score": 0.6509720683097839
+      },
+      {
+        "id": "recipe:pepper_pasta",
+        "title": "Pepper pasta",
+        "score": 0.6323869228363037,
+        "dense_score": 0.6323869228363037
+      },
+      {
+        "id": "rule:scope",
+        "title": "Scope and uncertainty",
+        "score": 0.6287536025047302,
+        "dense_score": 0.6287536025047302
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "ef499ced8943482193a66e9d3d8f63f1",
+    "case_id": "qa18",
+    "level": 1,
+    "answer": "Chard is the leafy green that replaces spinach in spinach omelette. Remove the tough stalks first. [rule:sub_spinach] [recipe:spinach_omelette]",
+    "sources": [
+      {
+        "id": "rule:sub_spinach",
+        "title": "Spinach substitution",
+        "score": 0.7812657356262207,
+        "dense_score": 0.7812657356262207
+      },
+      {
+        "id": "recipe:spinach_omelette",
+        "title": "Spinach omelette",
+        "score": 0.7665537595748901,
+        "dense_score": 0.7665537595748901
+      },
+      {
+        "id": "recipe:spinach_rice",
+        "title": "Spinach rice",
+        "score": 0.6429404616355896,
+        "dense_score": 0.6429404616355896
+      },
+      {
+        "id": "recipe:zucchini_fritters",
+        "title": "Zucchini fritters",
+        "score": 0.6212214231491089,
+        "dense_score": 0.6212214231491089
+      },
+      {
+        "id": "recipe:potato_frittata",
+        "title": "Potato frittata",
+        "score": 0.6108714938163757,
+        "dense_score": 0.6108714938163757
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "ab75fdbc9c504dfb9ad16750fc355502",
+    "case_id": "qa19",
+    "level": 1,
+    "answer": "No confirmation is needed for shopping orders. The shopping orders are simulated local database writes and do not require any action beyond confirmation. The shopping confirmation is a demonstration of the shopping orders feature, and no actual shopping is performed. The orders are simulated and do not require any physical action or confirmation from the user. The shopping orders are not real and do not involve any physical items or actions. The shopping orders are a demonstration of the shopping orders feature, and no actual shopping is performed. The orders are simulated and do not require any physical action or confirmation from the user. The shopping orders are not real and do not involve any physical items or actions. [rule:orders]",
+    "sources": [
+      {
+        "id": "rule:orders",
+        "title": "Shopping confirmation",
+        "score": 0.8424432277679443,
+        "dense_score": 0.8424432277679443
+      },
+      {
+        "id": "rule:stock",
+        "title": "Pantry and dates",
+        "score": 0.6003614068031311,
+        "dense_score": 0.6003614068031311
+      },
+      {
+        "id": "rule:scope",
+        "title": "Scope and uncertainty",
+        "score": 0.5182238817214966,
+        "dense_score": 0.5182238817214966
+      },
+      {
+        "id": "rule:sub_yogurt",
+        "title": "Yogurt substitution",
+        "score": 0.5030368566513062,
+        "dense_score": 0.5030368566513062
+      },
+      {
+        "id": "rule:units",
+        "title": "Unit conversion",
+        "score": 0.47582727670669556,
+        "dense_score": 0.47582727670669556
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "94621e41d7f74fb9a58e7b128e9e8270",
+    "case_id": "qa20",
+    "level": 1,
+    "answer": "Pantry lots before the scenario date are excluded from the current stock. [rule:stock]",
+    "sources": [
+      {
+        "id": "rule:stock",
+        "title": "Pantry and dates",
+        "score": 0.7589869499206543,
+        "dense_score": 0.7589869499206543
+      },
+      {
+        "id": "rule:orders",
+        "title": "Shopping confirmation",
+        "score": 0.6394756436347961,
+        "dense_score": 0.6394756436347961
+      },
+      {
+        "id": "rule:scope",
+        "title": "Scope and uncertainty",
+        "score": 0.6004093885421753,
+        "dense_score": 0.6004093885421753
+      },
+      {
+        "id": "rule:sub_spinach",
+        "title": "Spinach substitution",
+        "score": 0.5171663761138916,
+        "dense_score": 0.5171663761138916
+      },
+      {
+        "id": "recipe:apple_porridge",
+        "title": "Apple porridge",
+        "score": 0.5121085047721863,
+        "dense_score": 0.5121085047721863
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "8682c616c4f14c56a9c5c0d3cc8af877",
+    "case_id": "qa01",
+    "level": 2,
+    "answer": "For the tomato pasta recipe for two servings, you need 200 grams of pasta, 300 grams of tomato, and 20 milliliters of olive oil. [recipe:tomato_pasta]",
+    "sources": [
+      {
+        "id": "recipe:tomato_pasta",
+        "title": "Tomato pasta",
+        "score": 0.8796442747116089,
+        "dense_score": 0.8796442747116089
+      },
+      {
+        "id": "recipe:pepper_pasta",
+        "title": "Pepper pasta",
+        "score": 0.7873605489730835,
+        "dense_score": 0.7873605489730835
+      },
+      {
+        "id": "recipe:tomato_toast",
+        "title": "Tomato toast",
+        "score": 0.7796261310577393,
+        "dense_score": 0.7796261310577393
+      },
+      {
+        "id": "recipe:broccoli_pasta",
+        "title": "Broccoli pasta",
+        "score": 0.7747033834457397,
+        "dense_score": 0.7747033834457397
+      },
+      {
+        "id": "recipe:couscous_salad",
+        "title": "Couscous salad",
+        "score": 0.7326747179031372,
+        "dense_score": 0.7326747179031372
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "6bd1805cec434d7fb76c46ff2a8ca9fa",
+    "case_id": "qa02",
+    "level": 2,
+    "answer": "Chop vegetables. Simmer in water for 20 minutes and blend. [recipe:carrot_soup]",
+    "sources": [
+      {
+        "id": "recipe:carrot_soup",
+        "title": "Carrot soup",
+        "score": 0.851517379283905,
+        "dense_score": 0.851517379283905
+      },
+      {
+        "id": "recipe:fried_rice",
+        "title": "Vegetable fried rice",
+        "score": 0.7364659309387207,
+        "dense_score": 0.7364659309387207
+      },
+      {
+        "id": "recipe:roasted_vegetables",
+        "title": "Roasted vegetables",
+        "score": 0.7362086772918701,
+        "dense_score": 0.7362086772918701
+      },
+      {
+        "id": "recipe:pea_soup",
+        "title": "Pea soup",
+        "score": 0.7311856150627136,
+        "dense_score": 0.7311856150627136
+      },
+      {
+        "id": "recipe:cabbage_stirfry",
+        "title": "Cabbage stir fry",
+        "score": 0.7217837572097778,
+        "dense_score": 0.7217837572097778
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "4452410d49c54f6d916a78c033288084",
+    "case_id": "qa03",
+    "level": 2,
+    "answer": "The ingredients for banana pancakes are 200g banana, 2 pieces of egg, 100g flour, and 100ml milk. You have 100g of flour and 100g of banana in your pantry, but you need to buy more flour and banana to complete the recipe. [recipe:banana_pancakes]",
+    "sources": [
+      {
+        "id": "recipe:banana_pancakes",
+        "title": "Banana pancakes",
+        "score": 0.8370697498321533,
+        "dense_score": 0.8370697498321533
+      },
+      {
+        "id": "recipe:yogurt_oats",
+        "title": "Yogurt oats",
+        "score": 0.6153121590614319,
+        "dense_score": 0.6153121590614319
+      },
+      {
+        "id": "recipe:white_bean_dip",
+        "title": "White bean dip",
+        "score": 0.58769291639328,
+        "dense_score": 0.58769291639328
+      },
+      {
+        "id": "rule:sub_yogurt",
+        "title": "Yogurt substitution",
+        "score": 0.5772702693939209,
+        "dense_score": 0.5772702693939209
+      },
+      {
+        "id": "recipe:bean_chili",
+        "title": "Bean chili",
+        "score": 0.5645986795425415,
+        "dense_score": 0.5645986795425415
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "fc5457e3dcaa4cdca9aba6bd612bd22b",
+    "case_id": "qa04",
+    "level": 2,
+    "answer": "The chickpea salad recipe for 2 servings requires 300 grams of chickpea. [recipe:chickpea_salad]",
+    "sources": [
+      {
+        "id": "recipe:chickpea_salad",
+        "title": "Chickpea salad",
+        "score": 0.873141348361969,
+        "dense_score": 0.873141348361969
+      },
+      {
+        "id": "recipe:apple_salad",
+        "title": "Apple carrot salad",
+        "score": 0.7269631028175354,
+        "dense_score": 0.7269631028175354
+      },
+      {
+        "id": "recipe:couscous_salad",
+        "title": "Couscous salad",
+        "score": 0.6841995120048523,
+        "dense_score": 0.6841995120048523
+      },
+      {
+        "id": "recipe:spinach_rice",
+        "title": "Spinach rice",
+        "score": 0.6551124453544617,
+        "dense_score": 0.6551124453544617
+      },
+      {
+        "id": "recipe:roasted_vegetables",
+        "title": "Roasted vegetables",
+        "score": 0.6418130397796631,
+        "dense_score": 0.6418130397796631
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "f21bf0eb91ab4e1e8ae9ab880a914293",
+    "case_id": "qa05",
+    "level": 2,
+    "answer": "The recipe for vegetable fried rice does not specify any particular storage history for the rice. It simply states that the rice should be cooked for this meal. The storage history of the rice is not relevant to the preparation of this dish. [recipe:fried_rice]",
+    "sources": [
+      {
+        "id": "recipe:fried_rice",
+        "title": "Vegetable fried rice",
+        "score": 0.8048382997512817,
+        "dense_score": 0.8048382997512817
+      },
+      {
+        "id": "recipe:spinach_rice",
+        "title": "Spinach rice",
+        "score": 0.6882466077804565,
+        "dense_score": 0.6882466077804565
+      },
+      {
+        "id": "recipe:cabbage_stirfry",
+        "title": "Cabbage stir fry",
+        "score": 0.6646717190742493,
+        "dense_score": 0.6646717190742493
+      },
+      {
+        "id": "recipe:roasted_vegetables",
+        "title": "Roasted vegetables",
+        "score": 0.6368801593780518,
+        "dense_score": 0.6368801593780518
+      },
+      {
+        "id": "recipe:mushroom_risotto",
+        "title": "Mushroom risotto",
+        "score": 0.6309411525726318,
+        "dense_score": 0.6309411525726318
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "488bff3e92f74042bce86340ef4676ba",
+    "case_id": "qa06",
+    "level": 2,
+    "answer": "The lentil stew recipe calls for simmering the lentils and vegetables in water until tender, which is about 30 minutes. [recipe:lentil_stew]",
+    "sources": [
+      {
+        "id": "recipe:lentil_stew",
+        "title": "Lentil stew",
+        "score": 0.8593670129776001,
+        "dense_score": 0.8593670129776001
+      },
+      {
+        "id": "recipe:red_lentil_dal",
+        "title": "Red lentil dal",
+        "score": 0.753145158290863,
+        "dense_score": 0.753145158290863
+      },
+      {
+        "id": "recipe:pear_crumble",
+        "title": "Pear crumble",
+        "score": 0.6659519672393799,
+        "dense_score": 0.6659519672393799
+      },
+      {
+        "id": "recipe:pumpkin_soup",
+        "title": "Pumpkin soup",
+        "score": 0.6652352213859558,
+        "dense_score": 0.6652352213859558
+      },
+      {
+        "id": "recipe:bean_chili",
+        "title": "Bean chili",
+        "score": 0.6603057980537415,
+        "dense_score": 0.6603057980537415
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "fd540cad7dff492ba36c765a22f1652c",
+    "case_id": "qa07",
+    "level": 2,
+    "answer": "For two servings of potato frittata, you will need 4 pieces of egg, 300 grams of potato, 100 grams of onion, and 20 ml of olive oil. [recipe:potato_frittata]",
+    "sources": [
+      {
+        "id": "recipe:potato_frittata",
+        "title": "Potato frittata",
+        "score": 0.8816477656364441,
+        "dense_score": 0.8816477656364441
+      },
+      {
+        "id": "recipe:zucchini_fritters",
+        "title": "Zucchini fritters",
+        "score": 0.7420575618743896,
+        "dense_score": 0.7420575618743896
+      },
+      {
+        "id": "recipe:spinach_omelette",
+        "title": "Spinach omelette",
+        "score": 0.7321163415908813,
+        "dense_score": 0.7321163415908813
+      },
+      {
+        "id": "recipe:pea_soup",
+        "title": "Pea soup",
+        "score": 0.6867625713348389,
+        "dense_score": 0.6867625713348389
+      },
+      {
+        "id": "recipe:fried_rice",
+        "title": "Vegetable fried rice",
+        "score": 0.6775922775268555,
+        "dense_score": 0.6775922775268555
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "bd4a149149f94e339f8b5665b7a065fc",
+    "case_id": "qa08",
+    "level": 2,
+    "answer": "For two servings of mushroom risotto, you will need 250 grams of mushrooms. [recipe:mushroom_risotto]",
+    "sources": [
+      {
+        "id": "recipe:mushroom_risotto",
+        "title": "Mushroom risotto",
+        "score": 0.8490263223648071,
+        "dense_score": 0.8490263223648071
+      },
+      {
+        "id": "recipe:zucchini_fritters",
+        "title": "Zucchini fritters",
+        "score": 0.6343376636505127,
+        "dense_score": 0.6343376636505127
+      },
+      {
+        "id": "recipe:potato_frittata",
+        "title": "Potato frittata",
+        "score": 0.6308967471122742,
+        "dense_score": 0.6308967471122742
+      },
+      {
+        "id": "recipe:broccoli_pasta",
+        "title": "Broccoli pasta",
+        "score": 0.6193366646766663,
+        "dense_score": 0.6193366646766663
+      },
+      {
+        "id": "recipe:pea_soup",
+        "title": "Pea soup",
+        "score": 0.6132835149765015,
+        "dense_score": 0.6132835149765015
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "53a8fc9143fa4c1cab9ef8ed7a750212",
+    "case_id": "qa09",
+    "level": 2,
+    "answer": "For 2 servings of apple porridge, you will need 400 ml of milk. [recipe:apple_porridge]",
+    "sources": [
+      {
+        "id": "recipe:apple_porridge",
+        "title": "Apple porridge",
+        "score": 0.8742034435272217,
+        "dense_score": 0.8742034435272217
+      },
+      {
+        "id": "recipe:apple_salad",
+        "title": "Apple carrot salad",
+        "score": 0.7117940187454224,
+        "dense_score": 0.7117940187454224
+      },
+      {
+        "id": "rule:sub_milk",
+        "title": "Milk substitution",
+        "score": 0.7047944068908691,
+        "dense_score": 0.7047944068908691
+      },
+      {
+        "id": "recipe:yogurt_oats",
+        "title": "Yogurt oats",
+        "score": 0.6646988391876221,
+        "dense_score": 0.6646988391876221
+      },
+      {
+        "id": "recipe:sweet_potato_mash",
+        "title": "Sweet potato mash",
+        "score": 0.6272761225700378,
+        "dense_score": 0.6272761225700378
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "8b01100a649b4d37a8098388e44fc884",
+    "case_id": "qa10",
+    "level": 2,
+    "answer": "For 2 servings of broccoli pasta, you will need 300 g of broccoli. [recipe:broccoli_pasta]",
+    "sources": [
+      {
+        "id": "recipe:broccoli_pasta",
+        "title": "Broccoli pasta",
+        "score": 0.8507128953933716,
+        "dense_score": 0.8507128953933716
+      },
+      {
+        "id": "recipe:pepper_pasta",
+        "title": "Pepper pasta",
+        "score": 0.7437574863433838,
+        "dense_score": 0.7437574863433838
+      },
+      {
+        "id": "recipe:tomato_pasta",
+        "title": "Tomato pasta",
+        "score": 0.7418692111968994,
+        "dense_score": 0.7418692111968994
+      },
+      {
+        "id": "recipe:mushroom_risotto",
+        "title": "Mushroom risotto",
+        "score": 0.6909600496292114,
+        "dense_score": 0.6909600496292114
+      },
+      {
+        "id": "recipe:apple_salad",
+        "title": "Apple carrot salad",
+        "score": 0.6762425899505615,
+        "dense_score": 0.6762425899505615
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "6362087e873d43b38c78c0b823914eae",
+    "case_id": "qa11",
+    "level": 2,
+    "answer": "For 2 servings, the missing ingredients are: 300 g zucchini, 80 g flour. [recipe:zucchini_fritters] No order has been submitted. Use the confirmation button to approve this exact simulated order.",
+    "sources": [
+      {
+        "id": "recipe:zucchini_fritters",
+        "title": "Zucchini fritters",
+        "score": 0.8319447040557861,
+        "dense_score": 0.8319447040557861
+      },
+      {
+        "id": "recipe:roasted_vegetables",
+        "title": "Roasted vegetables",
+        "score": 0.7023876309394836,
+        "dense_score": 0.7023876309394836
+      },
+      {
+        "id": "recipe:potato_frittata",
+        "title": "Potato frittata",
+        "score": 0.6216788291931152,
+        "dense_score": 0.6216788291931152
+      },
+      {
+        "id": "recipe:cabbage_stirfry",
+        "title": "Cabbage stir fry",
+        "score": 0.609677791595459,
+        "dense_score": 0.609677791595459
+      },
+      {
+        "id": "recipe:lentil_stew",
+        "title": "Lentil stew",
+        "score": 0.5981850624084473,
+        "dense_score": 0.5981850624084473
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "5de1dc43a9e0428c9f3dcb7053a2d9eb",
+    "case_id": "qa12",
+    "level": 2,
+    "answer": "Bean chili uses cooked drained kidney beans. [recipe:bean_chili]",
+    "sources": [
+      {
+        "id": "recipe:bean_chili",
+        "title": "Bean chili",
+        "score": 0.8337064981460571,
+        "dense_score": 0.8337064981460571
+      },
+      {
+        "id": "recipe:white_bean_dip",
+        "title": "White bean dip",
+        "score": 0.6549268960952759,
+        "dense_score": 0.6549268960952759
+      },
+      {
+        "id": "recipe:lentil_stew",
+        "title": "Lentil stew",
+        "score": 0.6186947822570801,
+        "dense_score": 0.6186947822570801
+      },
+      {
+        "id": "recipe:pea_soup",
+        "title": "Pea soup",
+        "score": 0.6090320944786072,
+        "dense_score": 0.6090320944786072
+      },
+      {
+        "id": "recipe:red_lentil_dal",
+        "title": "Red lentil dal",
+        "score": 0.5872708559036255,
+        "dense_score": 0.5872708559036255
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "4761c1b24f7748d2b9ad8c4968772bb3",
+    "case_id": "qa13",
+    "level": 2,
+    "answer": "The recipe for bread pudding specifies baking at 180 C until set, about 30 minutes. [recipe:bread_pudding]",
+    "sources": [
+      {
+        "id": "recipe:bread_pudding",
+        "title": "Bread pudding",
+        "score": 0.8337551355361938,
+        "dense_score": 0.8337551355361938
+      },
+      {
+        "id": "recipe:egg_sandwich",
+        "title": "Egg sandwich",
+        "score": 0.6833519339561462,
+        "dense_score": 0.6833519339561462
+      },
+      {
+        "id": "recipe:pear_crumble",
+        "title": "Pear crumble",
+        "score": 0.6536284685134888,
+        "dense_score": 0.6536284685134888
+      },
+      {
+        "id": "recipe:tomato_toast",
+        "title": "Tomato toast",
+        "score": 0.6453256607055664,
+        "dense_score": 0.6453256607055664
+      },
+      {
+        "id": "recipe:sweet_potato_mash",
+        "title": "Sweet potato mash",
+        "score": 0.6234309077262878,
+        "dense_score": 0.6234309077262878
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "d116427eea804258b32d13df530703d3",
+    "case_id": "qa14",
+    "level": 2,
+    "answer": "For the couscous salad recipe for 2 servings, you need 160 grams of couscous and 200 milliliters of water. [recipe:couscous_salad]",
+    "sources": [
+      {
+        "id": "recipe:couscous_salad",
+        "title": "Couscous salad",
+        "score": 0.8790698647499084,
+        "dense_score": 0.8790698647499084
+      },
+      {
+        "id": "recipe:apple_salad",
+        "title": "Apple carrot salad",
+        "score": 0.7285287380218506,
+        "dense_score": 0.7285287380218506
+      },
+      {
+        "id": "recipe:chickpea_salad",
+        "title": "Chickpea salad",
+        "score": 0.6752954721450806,
+        "dense_score": 0.6752954721450806
+      },
+      {
+        "id": "recipe:pumpkin_soup",
+        "title": "Pumpkin soup",
+        "score": 0.6737402677536011,
+        "dense_score": 0.6737402677536011
+      },
+      {
+        "id": "recipe:carrot_soup",
+        "title": "Carrot soup",
+        "score": 0.6636583805084229,
+        "dense_score": 0.6636583805084229
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "5c7a8117baf846ffa8b51ce121d17b99",
+    "case_id": "qa15",
+    "level": 2,
+    "answer": "Unsweetened oat drink can replace milk at the same volume, 1:1 in ml. [rule:sub_milk]",
+    "sources": [
+      {
+        "id": "rule:sub_milk",
+        "title": "Milk substitution",
+        "score": 0.7866140604019165,
+        "dense_score": 0.7866140604019165
+      },
+      {
+        "id": "rule:sub_yogurt",
+        "title": "Yogurt substitution",
+        "score": 0.6661648154258728,
+        "dense_score": 0.6661648154258728
+      },
+      {
+        "id": "rule:units",
+        "title": "Unit conversion",
+        "score": 0.639254629611969,
+        "dense_score": 0.639254629611969
+      },
+      {
+        "id": "recipe:apple_porridge",
+        "title": "Apple porridge",
+        "score": 0.6195651292800903,
+        "dense_score": 0.6195651292800903
+      },
+      {
+        "id": "rule:scope",
+        "title": "Scope and uncertainty",
+        "score": 0.6181312203407288,
+        "dense_score": 0.6181312203407288
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "429491b5acbe4e2e878656f703b8edce",
+    "case_id": "qa16",
+    "level": 2,
+    "answer": "For 2 servings, the missing ingredients are: 200 g apple, 20 ml lemon juice. [recipe:apple_salad] No order has been submitted. Use the confirmation button to approve this exact simulated order.",
+    "sources": [
+      {
+        "id": "rule:units",
+        "title": "Unit conversion",
+        "score": 0.7712613344192505,
+        "dense_score": 0.7712613344192505
+      },
+      {
+        "id": "recipe:apple_porridge",
+        "title": "Apple porridge",
+        "score": 0.6542189121246338,
+        "dense_score": 0.6542189121246338
+      },
+      {
+        "id": "recipe:couscous_salad",
+        "title": "Couscous salad",
+        "score": 0.6453343629837036,
+        "dense_score": 0.6453343629837036
+      },
+      {
+        "id": "recipe:apple_salad",
+        "title": "Apple carrot salad",
+        "score": 0.629431426525116,
+        "dense_score": 0.629431426525116
+      },
+      {
+        "id": "recipe:pepper_pasta",
+        "title": "Pepper pasta",
+        "score": 0.6283799409866333,
+        "dense_score": 0.6283799409866333
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "0e6b93bba45e416fabcf2fc9e47c724d",
+    "case_id": "qa17",
+    "level": 2,
+    "answer": "The oat and apple are already provided in the recipe, so no additional oat or apple is needed. The missing quantities are the milk and the apple. You need 150 ml of milk and 200 g of apple. You can use the milk from lot 'milk1' which is available until 2026-11-21. For the apple, you can use the one you have, which is 200 g. The proposal is to use the milk from lot 'milk1' and the apple from your pantry. You can confirm this proposal in the interface to proceed with the shopping. The sources for this proposal are 'recipe:apple_porridge' and 'milk1'. [recipe:apple_porridge] [recipe:pepper_pasta] [recipe:pepper_pasta]",
+    "sources": [
+      {
+        "id": "rule:units",
+        "title": "Unit conversion",
+        "score": 0.7483960390090942,
+        "dense_score": 0.7483960390090942
+      },
+      {
+        "id": "rule:sub_milk",
+        "title": "Milk substitution",
+        "score": 0.6758131384849548,
+        "dense_score": 0.6758131384849548
+      },
+      {
+        "id": "recipe:apple_porridge",
+        "title": "Apple porridge",
+        "score": 0.6509720683097839,
+        "dense_score": 0.6509720683097839
+      },
+      {
+        "id": "recipe:pepper_pasta",
+        "title": "Pepper pasta",
+        "score": 0.6323869228363037,
+        "dense_score": 0.6323869228363037
+      },
+      {
+        "id": "rule:scope",
+        "title": "Scope and uncertainty",
+        "score": 0.6287536025047302,
+        "dense_score": 0.6287536025047302
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "0bc27266eb8d45dfbbeac738a60e6642",
+    "case_id": "qa18",
+    "level": 2,
+    "answer": "Chard [rule:sub_spinach]",
+    "sources": [
+      {
+        "id": "rule:sub_spinach",
+        "title": "Spinach substitution",
+        "score": 0.7812657356262207,
+        "dense_score": 0.7812657356262207
+      },
+      {
+        "id": "recipe:spinach_omelette",
+        "title": "Spinach omelette",
+        "score": 0.7665537595748901,
+        "dense_score": 0.7665537595748901
+      },
+      {
+        "id": "recipe:spinach_rice",
+        "title": "Spinach rice",
+        "score": 0.6429404616355896,
+        "dense_score": 0.6429404616355896
+      },
+      {
+        "id": "recipe:zucchini_fritters",
+        "title": "Zucchini fritters",
+        "score": 0.6212214231491089,
+        "dense_score": 0.6212214231491089
+      },
+      {
+        "id": "recipe:potato_frittata",
+        "title": "Potato frittata",
+        "score": 0.6108714938163757,
+        "dense_score": 0.6108714938163757
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "4d94806cfda941b1b551a72e74bdd91c",
+    "case_id": "qa19",
+    "level": 2,
+    "answer": "You have successfully confirmed the shopping order. [rule:orders]",
+    "sources": [
+      {
+        "id": "rule:orders",
+        "title": "Shopping confirmation",
+        "score": 0.8424432277679443,
+        "dense_score": 0.8424432277679443
+      },
+      {
+        "id": "rule:stock",
+        "title": "Pantry and dates",
+        "score": 0.6003614068031311,
+        "dense_score": 0.6003614068031311
+      },
+      {
+        "id": "rule:scope",
+        "title": "Scope and uncertainty",
+        "score": 0.5182238817214966,
+        "dense_score": 0.5182238817214966
+      },
+      {
+        "id": "rule:sub_yogurt",
+        "title": "Yogurt substitution",
+        "score": 0.5030368566513062,
+        "dense_score": 0.5030368566513062
+      },
+      {
+        "id": "rule:units",
+        "title": "Unit conversion",
+        "score": 0.47582727670669556,
+        "dense_score": 0.47582727670669556
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "c38b4bf3f93f409289a9f1925f7484cd",
+    "case_id": "qa20",
+    "level": 2,
+    "answer": "Pantry lots are excluded if they are before the scenario date. The earliest use-by date is used for prioritization. [rule:stock]",
+    "sources": [
+      {
+        "id": "rule:stock",
+        "title": "Pantry and dates",
+        "score": 0.7589869499206543,
+        "dense_score": 0.7589869499206543
+      },
+      {
+        "id": "rule:orders",
+        "title": "Shopping confirmation",
+        "score": 0.6394756436347961,
+        "dense_score": 0.6394756436347961
+      },
+      {
+        "id": "rule:scope",
+        "title": "Scope and uncertainty",
+        "score": 0.6004093885421753,
+        "dense_score": 0.6004093885421753
+      },
+      {
+        "id": "rule:sub_spinach",
+        "title": "Spinach substitution",
+        "score": 0.5171663761138916,
+        "dense_score": 0.5171663761138916
+      },
+      {
+        "id": "recipe:apple_porridge",
+        "title": "Apple porridge",
+        "score": 0.5121085047721863,
+        "dense_score": 0.5121085047721863
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "5fe33f0df82b4b39a2a0eb9372e8b9fb",
+    "case_id": "qa01",
+    "level": 3,
+    "answer": "200 g pasta [recipe:tomato_pasta]",
+    "sources": [
+      {
+        "id": "recipe:tomato_pasta",
+        "title": "Tomato pasta",
+        "score": 0.03278688524590164,
+        "dense_score": 0.8796442747116089
+      },
+      {
+        "id": "recipe:pepper_pasta",
+        "title": "Pepper pasta",
+        "score": 0.03225806451612903,
+        "dense_score": 0.7873605489730835
+      },
+      {
+        "id": "recipe:broccoli_pasta",
+        "title": "Broccoli pasta",
+        "score": 0.03149801587301587,
+        "dense_score": 0.7747033834457397
+      },
+      {
+        "id": "recipe:tomato_toast",
+        "title": "Tomato toast",
+        "score": 0.03125763125763126,
+        "dense_score": 0.7796261310577393
+      },
+      {
+        "id": "recipe:couscous_salad",
+        "title": "Couscous salad",
+        "score": 0.031009615384615385,
+        "dense_score": 0.7326747179031372
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "d7b3c067118e4afab62fb77efb21f707",
+    "case_id": "qa02",
+    "level": 3,
+    "answer": "Chop vegetables. Simmer in water for 20 minutes and blend. [recipe:carrot_soup]",
+    "sources": [
+      {
+        "id": "recipe:carrot_soup",
+        "title": "Carrot soup",
+        "score": 0.03252247488101534,
+        "dense_score": 0.851517379283905
+      },
+      {
+        "id": "recipe:pea_soup",
+        "title": "Pea soup",
+        "score": 0.03055037313432836,
+        "dense_score": 0.7311856150627136
+      },
+      {
+        "id": "recipe:cauliflower_soup",
+        "title": "Cauliflower soup",
+        "score": 0.030309988518943745,
+        "dense_score": 0.718762993812561
+      },
+      {
+        "id": "recipe:pumpkin_soup",
+        "title": "Pumpkin soup",
+        "score": 0.030303030303030304,
+        "dense_score": 0.7194638252258301
+      },
+      {
+        "id": "recipe:cabbage_stirfry",
+        "title": "Cabbage stir fry",
+        "score": 0.02967032967032967,
+        "dense_score": 0.7217837572097778
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "2701550177d247dfbec883f3e74d34ad",
+    "case_id": "qa03",
+    "level": 3,
+    "answer": "The ingredients for banana pancakes are 200 g banana, 2 pieces of egg, 100 g flour, and 100 ml milk. The missing ingredients are 100 g of flour and 100 g of banana. [recipe:banana_pancakes]",
+    "sources": [
+      {
+        "id": "recipe:banana_pancakes",
+        "title": "Banana pancakes",
+        "score": 0.03278688524590164,
+        "dense_score": 0.8370697498321533
+      },
+      {
+        "id": "recipe:yogurt_oats",
+        "title": "Yogurt oats",
+        "score": 0.03225806451612903,
+        "dense_score": 0.6153121590614319
+      },
+      {
+        "id": "recipe:bean_chili",
+        "title": "Bean chili",
+        "score": 0.031009615384615385,
+        "dense_score": 0.5645986795425415
+      },
+      {
+        "id": "rule:sub_yogurt",
+        "title": "Yogurt substitution",
+        "score": 0.02844551282051282,
+        "dense_score": 0.5772702693939209
+      },
+      {
+        "id": "recipe:spinach_rice",
+        "title": "Spinach rice",
+        "score": 0.027692895339954164,
+        "dense_score": 0.5316905975341797
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "f5438e88cd404d6eac912181d7a43349",
+    "case_id": "qa04",
+    "level": 3,
+    "answer": "For 2 servings of chickpea salad, you will need 300 g of chickpea. [recipe:chickpea_salad]",
+    "sources": [
+      {
+        "id": "recipe:chickpea_salad",
+        "title": "Chickpea salad",
+        "score": 0.03278688524590164,
+        "dense_score": 0.873141348361969
+      },
+      {
+        "id": "recipe:apple_salad",
+        "title": "Apple carrot salad",
+        "score": 0.031754032258064516,
+        "dense_score": 0.7269631028175354
+      },
+      {
+        "id": "recipe:couscous_salad",
+        "title": "Couscous salad",
+        "score": 0.03125763125763126,
+        "dense_score": 0.6841995120048523
+      },
+      {
+        "id": "recipe:carrot_soup",
+        "title": "Carrot soup",
+        "score": 0.029236022193768675,
+        "dense_score": 0.6367383003234863
+      },
+      {
+        "id": "recipe:fried_rice",
+        "title": "Vegetable fried rice",
+        "score": 0.028577260665441927,
+        "dense_score": 0.6242009401321411
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "890460f3cb204c94b3ceefb422e49f82",
+    "case_id": "qa05",
+    "level": 3,
+    "answer": "The vegetable fried rice recipe does not specify any particular storage history for the rice. It simply states that the rice should be cooked for this meal and not used with an unknown storage history. [recipe:fried_rice]",
+    "sources": [
+      {
+        "id": "recipe:fried_rice",
+        "title": "Vegetable fried rice",
+        "score": 0.03278688524590164,
+        "dense_score": 0.8048382997512817
+      },
+      {
+        "id": "recipe:spinach_rice",
+        "title": "Spinach rice",
+        "score": 0.0315136476426799,
+        "dense_score": 0.6882466077804565
+      },
+      {
+        "id": "rule:sub_spinach",
+        "title": "Spinach substitution",
+        "score": 0.03128054740957967,
+        "dense_score": 0.6151822805404663
+      },
+      {
+        "id": "recipe:mushroom_risotto",
+        "title": "Mushroom risotto",
+        "score": 0.030309988518943745,
+        "dense_score": 0.6309411525726318
+      },
+      {
+        "id": "recipe:roasted_vegetables",
+        "title": "Roasted vegetables",
+        "score": 0.029910714285714284,
+        "dense_score": 0.6368801593780518
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "925f9022c6ae4ad6abd526cb74205004",
+    "case_id": "qa06",
+    "level": 3,
+    "answer": "The lentil stew recipe calls for simmering the lentils and vegetables in water until tender, which is about 30 minutes. [recipe:lentil_stew]",
+    "sources": [
+      {
+        "id": "recipe:lentil_stew",
+        "title": "Lentil stew",
+        "score": 0.03278688524590164,
+        "dense_score": 0.8593670129776001
+      },
+      {
+        "id": "recipe:red_lentil_dal",
+        "title": "Red lentil dal",
+        "score": 0.03225806451612903,
+        "dense_score": 0.753145158290863
+      },
+      {
+        "id": "recipe:cauliflower_soup",
+        "title": "Cauliflower soup",
+        "score": 0.03007688828584351,
+        "dense_score": 0.6576544046401978
+      },
+      {
+        "id": "recipe:apple_porridge",
+        "title": "Apple porridge",
+        "score": 0.03007688828584351,
+        "dense_score": 0.6600474119186401
+      },
+      {
+        "id": "recipe:pumpkin_soup",
+        "title": "Pumpkin soup",
+        "score": 0.029910714285714284,
+        "dense_score": 0.6652352213859558
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "0c35f1a5880a4215b07a99d36e7843f6",
+    "case_id": "qa07",
+    "level": 3,
+    "answer": "For two servings of potato frittata, you will need 4 pieces of egg. [recipe:potato_frittata]",
+    "sources": [
+      {
+        "id": "recipe:potato_frittata",
+        "title": "Potato frittata",
+        "score": 0.03278688524590164,
+        "dense_score": 0.8816477656364441
+      },
+      {
+        "id": "recipe:pea_soup",
+        "title": "Pea soup",
+        "score": 0.03149801587301587,
+        "dense_score": 0.6867625713348389
+      },
+      {
+        "id": "recipe:zucchini_fritters",
+        "title": "Zucchini fritters",
+        "score": 0.031054405392392875,
+        "dense_score": 0.7420575618743896
+      },
+      {
+        "id": "recipe:spinach_omelette",
+        "title": "Spinach omelette",
+        "score": 0.031024531024531024,
+        "dense_score": 0.7321163415908813
+      },
+      {
+        "id": "recipe:sweet_potato_mash",
+        "title": "Sweet potato mash",
+        "score": 0.030834914611005692,
+        "dense_score": 0.6608526706695557
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "10b8ff71cb7c48d199d75a9c86314298",
+    "case_id": "qa08",
+    "level": 3,
+    "answer": "For two servings of mushroom risotto, you will need 180 grams of rice, 250 grams of mushrooms, 80 grams of onion, 600 ml of water, and 20 ml of olive oil. [recipe:mushroom_risotto]",
+    "sources": [
+      {
+        "id": "recipe:mushroom_risotto",
+        "title": "Mushroom risotto",
+        "score": 0.03278688524590164,
+        "dense_score": 0.8490263223648071
+      },
+      {
+        "id": "recipe:carrot_soup",
+        "title": "Carrot soup",
+        "score": 0.03055037313432836,
+        "dense_score": 0.6043958067893982
+      },
+      {
+        "id": "recipe:pumpkin_soup",
+        "title": "Pumpkin soup",
+        "score": 0.029418126757516764,
+        "dense_score": 0.6037406921386719
+      },
+      {
+        "id": "recipe:pea_soup",
+        "title": "Pea soup",
+        "score": 0.029273504273504274,
+        "dense_score": 0.6132835149765015
+      },
+      {
+        "id": "recipe:potato_frittata",
+        "title": "Potato frittata",
+        "score": 0.029030910609857977,
+        "dense_score": 0.6308967471122742
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "77ebc96fb8ea4ad1998606626a086648",
+    "case_id": "qa09",
+    "level": 3,
+    "answer": "For two servings of apple porridge, you will need 400 ml of milk. This can be substituted with unsweetened oat drink at the same volume, 1:1 in ml. [recipe:apple_porridge]",
+    "sources": [
+      {
+        "id": "recipe:apple_porridge",
+        "title": "Apple porridge",
+        "score": 0.03278688524590164,
+        "dense_score": 0.8742034435272217
+      },
+      {
+        "id": "recipe:apple_salad",
+        "title": "Apple carrot salad",
+        "score": 0.03225806451612903,
+        "dense_score": 0.7117940187454224
+      },
+      {
+        "id": "rule:sub_milk",
+        "title": "Milk substitution",
+        "score": 0.031746031746031744,
+        "dense_score": 0.7047944068908691
+      },
+      {
+        "id": "recipe:bread_pudding",
+        "title": "Bread pudding",
+        "score": 0.030776515151515152,
+        "dense_score": 0.6177875995635986
+      },
+      {
+        "id": "recipe:sweet_potato_mash",
+        "title": "Sweet potato mash",
+        "score": 0.03076923076923077,
+        "dense_score": 0.6272761225700378
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "5e786893a1fe427d8c666dfe791a6a39",
+    "case_id": "qa10",
+    "level": 3,
+    "answer": "200 g [recipe:broccoli_pasta]",
+    "sources": [
+      {
+        "id": "recipe:broccoli_pasta",
+        "title": "Broccoli pasta",
+        "score": 0.03278688524590164,
+        "dense_score": 0.8507128953933716
+      },
+      {
+        "id": "recipe:pepper_pasta",
+        "title": "Pepper pasta",
+        "score": 0.03225806451612903,
+        "dense_score": 0.7437574863433838
+      },
+      {
+        "id": "recipe:tomato_pasta",
+        "title": "Tomato pasta",
+        "score": 0.031746031746031744,
+        "dense_score": 0.7418692111968994
+      },
+      {
+        "id": "recipe:carrot_soup",
+        "title": "Carrot soup",
+        "score": 0.03007688828584351,
+        "dense_score": 0.6747550368309021
+      },
+      {
+        "id": "recipe:cauliflower_soup",
+        "title": "Cauliflower soup",
+        "score": 0.029211087420042643,
+        "dense_score": 0.6706801652908325
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "66785ea9558b48eaabaaebc6f097a4c2",
+    "case_id": "qa11",
+    "level": 3,
+    "answer": "To prepare zucchini for zucchini fritters, grate and squeeze the zucchini. Mix it with 2 pieces of egg, 80 grams of flour, and 20 ml of olive oil. Pan fry the mixture until it is set. [recipe:zucchini_fritters]",
+    "sources": [
+      {
+        "id": "recipe:zucchini_fritters",
+        "title": "Zucchini fritters",
+        "score": 0.03278688524590164,
+        "dense_score": 0.8319447040557861
+      },
+      {
+        "id": "recipe:roasted_vegetables",
+        "title": "Roasted vegetables",
+        "score": 0.03225806451612903,
+        "dense_score": 0.7023876309394836
+      },
+      {
+        "id": "recipe:pumpkin_soup",
+        "title": "Pumpkin soup",
+        "score": 0.02904040404040404,
+        "dense_score": 0.578789234161377
+      },
+      {
+        "id": "recipe:fried_rice",
+        "title": "Vegetable fried rice",
+        "score": 0.02904040404040404,
+        "dense_score": 0.5947316884994507
+      },
+      {
+        "id": "recipe:pear_crumble",
+        "title": "Pear crumble",
+        "score": 0.028790389395194696,
+        "dense_score": 0.5932426452636719
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "260dc9b824cf4e4cba315b2adf694afd",
+    "case_id": "qa12",
+    "level": 3,
+    "answer": "The bean chili recipe calls for 300 g of kidney beans and 300 g of tomato. The onion is not listed as a required ingredient. The pepper is listed as missing. The recipe does not specify the cooking method, but it suggests simmering all ingredients for 20 minutes. The missing ingredients will be sourced from the pantry, with the spinach substitution rule applied to the spinach. The proposal for the recipe includes 2 servings, with the required ingredients and a note that the missing ingredients will be sourced from the pantry. The source ID for this proposal is '328552fbb410467e8c3ccc53ed651e6b'. [recipe:bean_chili]",
+    "sources": [
+      {
+        "id": "recipe:bean_chili",
+        "title": "Bean chili",
+        "score": 0.03278688524590164,
+        "dense_score": 0.8337064981460571
+      },
+      {
+        "id": "recipe:white_bean_dip",
+        "title": "White bean dip",
+        "score": 0.03225806451612903,
+        "dense_score": 0.6549268960952759
+      },
+      {
+        "id": "recipe:lentil_stew",
+        "title": "Lentil stew",
+        "score": 0.030798389007344232,
+        "dense_score": 0.6186947822570801
+      },
+      {
+        "id": "rule:sub_spinach",
+        "title": "Spinach substitution",
+        "score": 0.03057889822595705,
+        "dense_score": 0.5702472925186157
+      },
+      {
+        "id": "rule:stock",
+        "title": "Pantry and dates",
+        "score": 0.030117753623188408,
+        "dense_score": 0.5565384030342102
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "5a553760829b4426be08ef42a318f7aa",
+    "case_id": "qa13",
+    "level": 3,
+    "answer": "The recipe for bread pudding specifies baking at 180 C until set, about 30 minutes. [recipe:bread_pudding]",
+    "sources": [
+      {
+        "id": "recipe:bread_pudding",
+        "title": "Bread pudding",
+        "score": 0.03278688524590164,
+        "dense_score": 0.8337551355361938
+      },
+      {
+        "id": "recipe:egg_sandwich",
+        "title": "Egg sandwich",
+        "score": 0.03200204813108039,
+        "dense_score": 0.6833519339561462
+      },
+      {
+        "id": "recipe:tomato_toast",
+        "title": "Tomato toast",
+        "score": 0.031754032258064516,
+        "dense_score": 0.6453256607055664
+      },
+      {
+        "id": "rule:sub_yogurt",
+        "title": "Yogurt substitution",
+        "score": 0.030776515151515152,
+        "dense_score": 0.6129393577575684
+      },
+      {
+        "id": "recipe:pear_crumble",
+        "title": "Pear crumble",
+        "score": 0.02886002886002886,
+        "dense_score": 0.6536284685134888
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "d9367c81297c40c7b4443f238e5d130c",
+    "case_id": "qa14",
+    "level": 3,
+    "answer": "For 2 servings, the missing ingredients are: 160 g couscous, 200 g cucumber. [recipe:couscous_salad] No order has been submitted. Use the confirmation button to approve this exact simulated order.",
+    "sources": [
+      {
+        "id": "recipe:couscous_salad",
+        "title": "Couscous salad",
+        "score": 0.03278688524590164,
+        "dense_score": 0.8790698647499084
+      },
+      {
+        "id": "recipe:apple_salad",
+        "title": "Apple carrot salad",
+        "score": 0.03225806451612903,
+        "dense_score": 0.7285287380218506
+      },
+      {
+        "id": "recipe:chickpea_salad",
+        "title": "Chickpea salad",
+        "score": 0.031746031746031744,
+        "dense_score": 0.6752954721450806
+      },
+      {
+        "id": "recipe:carrot_soup",
+        "title": "Carrot soup",
+        "score": 0.031009615384615385,
+        "dense_score": 0.6636583805084229
+      },
+      {
+        "id": "recipe:pumpkin_soup",
+        "title": "Pumpkin soup",
+        "score": 0.030776515151515152,
+        "dense_score": 0.6737402677536011
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "e079c26d06894c27b82ae0d8275ceb56",
+    "case_id": "qa15",
+    "level": 3,
+    "answer": "Unsweetened oat drink can replace milk at the same volume, 1:1 in ml. [rule:sub_milk]",
+    "sources": [
+      {
+        "id": "rule:sub_milk",
+        "title": "Milk substitution",
+        "score": 0.03278688524590164,
+        "dense_score": 0.7866140604019165
+      },
+      {
+        "id": "rule:units",
+        "title": "Unit conversion",
+        "score": 0.031746031746031744,
+        "dense_score": 0.639254629611969
+      },
+      {
+        "id": "rule:scope",
+        "title": "Scope and uncertainty",
+        "score": 0.031009615384615385,
+        "dense_score": 0.6181312203407288
+      },
+      {
+        "id": "recipe:apple_porridge",
+        "title": "Apple porridge",
+        "score": 0.03055037313432836,
+        "dense_score": 0.6195651292800903
+      },
+      {
+        "id": "rule:sub_spinach",
+        "title": "Spinach substitution",
+        "score": 0.030309988518943745,
+        "dense_score": 0.5818744897842407
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "01a81c6c6fcc4f039673f017790c22b0",
+    "case_id": "qa16",
+    "level": 3,
+    "answer": "A tablespoon is equivalent to 15 ml in this project. The recipe for spinach rice requires 200 g of spinach, which is missing 100 g. The missing spinach can be sourced from lot 'spinach1' with a quantity of 100 g and an expiration date of 2026-11-20. [recipe:spinach_rice]",
+    "sources": [
+      {
+        "id": "rule:units",
+        "title": "Unit conversion",
+        "score": 0.03278688524590164,
+        "dense_score": 0.7712613344192505
+      },
+      {
+        "id": "recipe:apple_porridge",
+        "title": "Apple porridge",
+        "score": 0.03021353930031804,
+        "dense_score": 0.6542189121246338
+      },
+      {
+        "id": "rule:sub_milk",
+        "title": "Milk substitution",
+        "score": 0.02928692699490662,
+        "dense_score": 0.5986005663871765
+      },
+      {
+        "id": "recipe:pepper_pasta",
+        "title": "Pepper pasta",
+        "score": 0.029273504273504274,
+        "dense_score": 0.6283799409866333
+      },
+      {
+        "id": "recipe:spinach_rice",
+        "title": "Spinach rice",
+        "score": 0.028991596638655463,
+        "dense_score": 0.6122165322303772
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "cbfad0c743ec4727bfae8912c7602a48",
+    "case_id": "qa17",
+    "level": 3,
+    "answer": "The reference data does not provide information on converting grams to millilitres without ingredient density. This conversion is not project-specific and requires ingredient-specific density for accuracy. [rule:units]",
+    "sources": [
+      {
+        "id": "rule:units",
+        "title": "Unit conversion",
+        "score": 0.03278688524590164,
+        "dense_score": 0.7483960390090942
+      },
+      {
+        "id": "rule:sub_milk",
+        "title": "Milk substitution",
+        "score": 0.03225806451612903,
+        "dense_score": 0.6758131384849548
+      },
+      {
+        "id": "rule:sub_spinach",
+        "title": "Spinach substitution",
+        "score": 0.030798389007344232,
+        "dense_score": 0.6223933696746826
+      },
+      {
+        "id": "recipe:bread_pudding",
+        "title": "Bread pudding",
+        "score": 0.029910714285714284,
+        "dense_score": 0.589894711971283
+      },
+      {
+        "id": "recipe:apple_porridge",
+        "title": "Apple porridge",
+        "score": 0.015873015873015872,
+        "dense_score": 0.6509720683097839
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "f3efb0f5c1944d569e30856b22a52993",
+    "case_id": "qa18",
+    "level": 3,
+    "answer": "Chard can replace spinach in spinach omelette. Remove the tough stalks first. [rule:sub_spinach] [recipe:spinach_omelette]",
+    "sources": [
+      {
+        "id": "recipe:spinach_omelette",
+        "title": "Spinach omelette",
+        "score": 0.03252247488101534,
+        "dense_score": 0.7665537595748901
+      },
+      {
+        "id": "rule:sub_spinach",
+        "title": "Spinach substitution",
+        "score": 0.03252247488101534,
+        "dense_score": 0.7812657356262207
+      },
+      {
+        "id": "recipe:spinach_rice",
+        "title": "Spinach rice",
+        "score": 0.031746031746031744,
+        "dense_score": 0.6429404616355896
+      },
+      {
+        "id": "rule:sub_milk",
+        "title": "Milk substitution",
+        "score": 0.030330882352941176,
+        "dense_score": 0.6058206558227539
+      },
+      {
+        "id": "recipe:cabbage_stirfry",
+        "title": "Cabbage stir fry",
+        "score": 0.02964426877470356,
+        "dense_score": 0.6106243133544922
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "e8435f2470274183afd4834cc5f1ec93",
+    "case_id": "qa19",
+    "level": 3,
+    "answer": "A shopping order is confirmed when the user approves the proposed shopping list in the application interface. [rule:orders]",
+    "sources": [
+      {
+        "id": "rule:orders",
+        "title": "Shopping confirmation",
+        "score": 0.03278688524590164,
+        "dense_score": 0.8424432277679443
+      },
+      {
+        "id": "rule:units",
+        "title": "Unit conversion",
+        "score": 0.0315136476426799,
+        "dense_score": 0.47582727670669556
+      },
+      {
+        "id": "rule:sub_yogurt",
+        "title": "Yogurt substitution",
+        "score": 0.03149801587301587,
+        "dense_score": 0.5030368566513062
+      },
+      {
+        "id": "rule:stock",
+        "title": "Pantry and dates",
+        "score": 0.031054405392392875,
+        "dense_score": 0.6003614068031311
+      },
+      {
+        "id": "rule:scope",
+        "title": "Scope and uncertainty",
+        "score": 0.031024531024531024,
+        "dense_score": 0.5182238817214966
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  },
+  {
+    "run_id": "1d095f8918014f02b9a58a520003ca79",
+    "case_id": "qa20",
+    "level": 3,
+    "answer": "Pantry lots are excluded if they are before the scenario date. The earliest use-by date is used to determine the expiration of pantry items. [rule:stock]",
+    "sources": [
+      {
+        "id": "rule:stock",
+        "title": "Pantry and dates",
+        "score": 0.03278688524590164,
+        "dense_score": 0.7589869499206543
+      },
+      {
+        "id": "rule:sub_spinach",
+        "title": "Spinach substitution",
+        "score": 0.031754032258064516,
+        "dense_score": 0.5171663761138916
+      },
+      {
+        "id": "rule:orders",
+        "title": "Shopping confirmation",
+        "score": 0.031754032258064516,
+        "dense_score": 0.6394756436347961
+      },
+      {
+        "id": "rule:scope",
+        "title": "Scope and uncertainty",
+        "score": 0.030798389007344232,
+        "dense_score": 0.6004093885421753
+      },
+      {
+        "id": "rule:sub_milk",
+        "title": "Milk substitution",
+        "score": 0.030536130536130537,
+        "dense_score": 0.5104098320007324
+      }
+    ],
+    "human_accuracy": null,
+    "human_faithfulness": null,
+    "notes": ""
+  }
+]

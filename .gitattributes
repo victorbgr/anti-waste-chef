@@ -1,0 +1,5 @@
+# Preserve the exact bytes used by the recorded source/data fingerprint.
+* -text
+*.png binary
+*.pdf binary
+*.mp4 binary
