@@ -1,0 +1,10 @@
+{
+  "video_decode": "PASS",
+  "frames": 6580,
+  "duration_s": 274.25,
+  "report_pages": 4,
+  "scenes": 10,
+  "video_sha256": "fa1b1a2eacdd7600529e0e3df2897b9cfbdfa895f96864859697fa69b2de0922",
+  "screens_visually_reviewed": true,
+  "all_report_pages_visually_reviewed": true
+}

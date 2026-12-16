@@ -9,24 +9,24 @@ Cette grille indique où examiner les exigences. La conformité d’un composant
 | Découpage justifié | 37 chunks entiers, 30 recettes + 7 règles ; README et rapport |
 | Embeddings denses réels | `chef/retrieval.py`, FastEmbed BGE-small 384 dimensions, normalisation et cosinus |
 | Pas de troncature du corpus | Audit du tokenizer BGE : maximum 75 tokens, limite du modèle 512 |
-| Citations | Sources sélectionnées par le modèle dans un schéma contraint, IDs validés et rendus par l’application |
-| Abstention | Prompt ancré ; 5 cas dédiés ; règle textuelle explicite, limites documentées |
-| Trois outils décrits en JSON | `chef/tools.py`, constante `SCHEMAS` |
+| Citations | IDs validés aux niveaux documentaires ; niveau 3 : chaque phrase du plan est affichée avec sa source exacte |
+| Abstention | Périmètre explicite et prompt ancré ; 5 cas dédiés ; texte évalué sans rejeter un ratio documenté ; limites déclarées |
+| Au moins trois outils décrits en JSON (quatre présents) | `chef/tools.py`, constante `SCHEMAS` |
 | Au moins un outil qui agit | `submit_order`, écriture dans SQLite |
 | Classification des effets | Champ `effect` des schémas + tableau README |
 | Confirmation explicite | `Tools.approve`, inaccessible au dispatcher ; bouton dédié dans `app.py` |
 | Validation des règles métier par code | Decimal, unités, portions, dates, session, proposition immuable et idempotence |
 | Boucle bornée et remontée des erreurs | `chef/engine.py`, limites d’étapes et tokens ; sorties d’erreurs renvoyées au modèle |
 | Composant sans framework | Boucle d’agent, dispatch/validation, calculateur, BM25, RRF et évaluation en Python |
-| Au moins 40 cas | `tests.jsonl` : répartition 20 / 5 / 10 / 5 |
+| Au moins 40 cas | `tests.jsonl` inchangé : 20 / 5 / 10 / 5 ; 8 cas supplémentaires séparés, dont 4 stocks anti-gaspillage |
 | Recherche : Recall@5 et MRR | `eval.py`, IDs attendus indépendants des résultats |
-| Exactitude et fidélité | Rubriques numériques/lexicales et fidélité proxy, limitations explicites ; aucun score humain inventé |
+| Exactitude et fidélité | Rubriques de relations/négations ; audit indépendant phrase/source exacte, borne prudente explicitée ; aucun score humain inventé |
 | Succès sur état final | Oracles indépendants ; lecture du SQL et comparaison exacte des quantités |
 | pass^3 | Trois graines pour chacune des 10 tâches ; les trois doivent réussir |
 | Tokens et latence | Usage du serveur et horloge monotone ; prompts répétés comptabilisés |
-| Une extension | Dense + BM25 et fusion RRF uniquement au niveau 3 |
+| Une extension | Plan explicite de preuves/actions puis exécution contrôlée, uniquement au niveau 3 ; recherche dense identique |
 | Mesure de l’extension contre le niveau 2 | Même modèle, corpus, cas, outils et règles ; absence de gain conservée si observée |
-| Choix d’extension motivé par les échecs | Diagnostic contrastif séparé : `egg_sandwich` est classé deuxième par le dense. L’hybride est évalué comme candidat pour les identifiants exacts, mais ne corrige pas ce défaut et dégrade le MRR de 0,95 à 0,85. Résultat négatif conservé, sans prétendre améliorer le système. |
+| Choix d’extension motivé par les échecs | Traces initiales qa19/qa11 : contradiction avec la source et action non demandée. Routage corrigé en commun ; plan de preuves/actions mesuré contre le niveau 2 ; voir docs/REVISION.md. |
 | Traces JSONL | `results/benchmark/raw.jsonl` ; traces et confirmations de l’interface dans `results/live/` |
 | Une commande d’évaluation | `python eval.py`, serveur et dépendances installés ; README pour reprendre ou conserver les résultats livrés |
 | README, requirements, exemple d’environnement | `README.md`, `requirements.txt`, `.env.example` |

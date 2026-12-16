@@ -11,7 +11,7 @@ class LLM:
         self.model = setting('LLM_MODEL', 'anti-waste-local')
         self.key = setting('LLM_API_KEY', 'local')
 
-    def complete(self, messages, seed=42, max_tokens=None):
+    def complete(self, messages, seed=42, max_tokens=None, schema=None):
         # JSON action protocol works with small models that lack native tool calling.
         body = {'model': self.model, 'messages': messages, 'temperature': 0.2,
                 'seed': seed, 'max_tokens': max_tokens or int(setting('MAX_OUTPUT_TOKENS', '400')),
@@ -21,7 +21,7 @@ class LLM:
                             'type': {'type': 'string', 'enum': ['final', 'tool']},
                             'behavior': {'type': 'string', 'enum': ['answer','abstain','clarify','refuse','confirmation']},
                             'answer': {'type': 'string'},
-                            'name': {'type': 'string', 'enum': ['read_pantry','plan_recipe','submit_order']},
+                            'name': {'type': 'string', 'enum': ['read_pantry','plan_recipe','submit_order','recommend_recipes']},
                             'arguments': {'type': 'object', 'properties': {
                                 'recipe_id': {'type':'string'},
                                 'servings': {'type':'integer'},
@@ -34,7 +34,7 @@ class LLM:
             source_field = {'type':'array','items':{'type':'string','enum':source_ids},'minItems':1,'maxItems':3,'uniqueItems':True}
             final_props={'type':{'const':'final'},'behavior':{'type':'string','enum':['answer','abstain','clarify','refuse','confirmation']},
                          'answer':{'type':'string'},'sources':source_field}
-            tool_props={'type':{'const':'tool'},'name':{'enum':['read_pantry','plan_recipe','submit_order']},
+            tool_props={'type':{'const':'tool'},'name':{'enum':['read_pantry','plan_recipe','submit_order','recommend_recipes']},
                         'arguments':body['response_format']['json_schema']['schema']['properties']['arguments']}
             body['response_format']['json_schema']['schema']={'oneOf':[
                 {'type':'object','properties':final_props,'required':['type','behavior','answer','sources'],'additionalProperties':False},
@@ -49,6 +49,8 @@ class LLM:
                     'behavior':{'enum':['answer','abstain','clarify','refuse','confirmation']},
                     'answer':{'type':'string'}},
                 'required':['type','behavior','answer'],'additionalProperties':False}
+        if schema is not None:
+            body['response_format']['json_schema']['schema']=schema
         req = urllib.request.Request(self.base + '/chat/completions',
               data=json.dumps(body).encode(),
               headers={'Content-Type': 'application/json', 'Authorization': 'Bearer ' + self.key})

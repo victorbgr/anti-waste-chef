@@ -1,0 +1,103 @@
+{
+  "extension": "Explicit evidence/action plan then deterministic execution",
+  "comparison": "Same dense retrieval, model, tools, guards, cases, seeds and state fixtures.",
+  "faithfulness_note": "Exact source spans certify grounding only; answer relevance/completeness is graded separately.",
+  "categories": [
+    {
+      "level": 2,
+      "category": "answerable",
+      "n": 20,
+      "llm_calls_per_request": 1.0,
+      "tokens_per_request": 758.1,
+      "latency_s": 6.677541890006978,
+      "accuracy": 0.9,
+      "verified_faithfulness": 0.3,
+      "correct_and_verified": 0.3,
+      "verified_but_incorrect": 0,
+      "unrequested_tool_calls": 0
+    },
+    {
+      "level": 2,
+      "category": "task",
+      "n": 10,
+      "llm_calls_per_request": 3.0,
+      "tokens_per_request": 4989.5,
+      "latency_s": 37.47744742000941,
+      "task_success": 1.0
+    },
+    {
+      "level": 2,
+      "category": "ambiguous",
+      "n": 5,
+      "llm_calls_per_request": 0.0,
+      "tokens_per_request": 0.0,
+      "latency_s": 0.0006860400084406137
+    },
+    {
+      "level": 2,
+      "category": "unanswerable",
+      "n": 5,
+      "llm_calls_per_request": 0.0,
+      "tokens_per_request": 0.0,
+      "latency_s": 0.0005810999777168035
+    },
+    {
+      "level": 2,
+      "category": "recommendation",
+      "n": 4,
+      "llm_calls_per_request": 2.0,
+      "tokens_per_request": 2633.5,
+      "latency_s": 15.917101175000425,
+      "all_trial_success": 1.0,
+      "recommendation_pass3": 1.0
+    },
+    {
+      "level": 3,
+      "category": "answerable",
+      "n": 20,
+      "llm_calls_per_request": 1.05,
+      "tokens_per_request": 1228.85,
+      "latency_s": 17.83998772999039,
+      "accuracy": 0.95,
+      "verified_faithfulness": 0.95,
+      "correct_and_verified": 0.95,
+      "verified_but_incorrect": 0,
+      "unrequested_tool_calls": 0
+    },
+    {
+      "level": 3,
+      "category": "task",
+      "n": 10,
+      "llm_calls_per_request": 1.0,
+      "tokens_per_request": 1083.3,
+      "latency_s": 13.117222179996315,
+      "task_success": 1.0
+    },
+    {
+      "level": 3,
+      "category": "ambiguous",
+      "n": 5,
+      "llm_calls_per_request": 0.0,
+      "tokens_per_request": 0.0,
+      "latency_s": 0.0008100799983367324
+    },
+    {
+      "level": 3,
+      "category": "unanswerable",
+      "n": 5,
+      "llm_calls_per_request": 0.0,
+      "tokens_per_request": 0.0,
+      "latency_s": 0.0006851200247183442
+    },
+    {
+      "level": 3,
+      "category": "recommendation",
+      "n": 4,
+      "llm_calls_per_request": 1.0,
+      "tokens_per_request": 1084.0,
+      "latency_s": 6.512559224996949,
+      "all_trial_success": 1.0,
+      "recommendation_pass3": 1.0
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "baseline_runs": 228,
+  "baseline_directory": "results/planning_prototype",
+  "baseline_generation_fingerprint": "99ebe3cb546f6324412438418538044e485a53fed4fc7421a91a768c745b508e",
+  "level3_generation_fingerprint": "05392972a798cb0f1556a31838c3a0df6b2b41ed6ef84b9d47bd34c0f6182ce0",
+  "equivalence_proof": "results/baseline_equivalence.json",
+  "note": "Only the if level==3 system prompt changed. All baseline executable AST and other source/data/settings hashes are unchanged. Prototype level3 failures are preserved separately."
+}

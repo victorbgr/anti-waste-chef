@@ -6,6 +6,7 @@ import math
 import sqlite3
 import time
 import uuid
+from datetime import date
 from decimal import Decimal
 from .config import DATA
 
@@ -15,7 +16,9 @@ SCHEMAS = [
  {'name':'plan_recipe','effect':'read','description':'Calculate exact needs and missing quantities; prepare an immutable shopping proposal. Requires recipe ID and integer serving count.',
   'parameters':{'type':'object','properties':{'recipe_id':{'type':'string'},'servings':{'type':'integer','minimum':1,'maximum':20}},'required':['recipe_id','servings'],'additionalProperties':False}},
  {'name':'submit_order','effect':'write','description':'Request submission of a proposal. Returns awaiting_confirmation until the user approves that exact proposal in the interface.',
-  'parameters':{'type':'object','properties':{'proposal_id':{'type':'string'}},'required':['proposal_id'],'additionalProperties':False}}
+  'parameters':{'type':'object','properties':{'proposal_id':{'type':'string'}},'required':['proposal_id'],'additionalProperties':False}},
+ {'name':'recommend_recipes','effect':'read','description':'Rank recipes for the requested servings using non-expired pantry lots, urgency within 3 days, and missing ingredient lines. Does not create a shopping proposal.',
+  'parameters':{'type':'object','properties':{'servings':{'type':'integer','minimum':1,'maximum':20}},'required':['servings'],'additionalProperties':False}}
 ]
 
 def canonical(quantity, unit):
@@ -52,6 +55,13 @@ class Tools:
                 'note':'Synthetic scenario. Water is treated as unlimited tap water.'}
 
     def plan_recipe(self, recipe_id, servings):
+        payload=self._calculate(recipe_id,servings)
+        pid=uuid.uuid4().hex
+        self.proposals[pid]={'payload':copy.deepcopy(payload),'fingerprint':self.fingerprint(),
+                             'created':time.time(),'owner':self.owner}
+        return {'proposal_id':pid,**payload,'status':'proposal_only','source_id':'recipe:'+recipe_id}
+
+    def _calculate(self, recipe_id, servings):
         if type(servings) is not int or not 1<=servings<=20:
             raise ValueError('Servings must be an integer from 1 to 20.')
         if recipe_id not in self.recipes:
@@ -82,10 +92,43 @@ class Tools:
                          'missing':float(remaining),'allocations':allocations})
         payload={'recipe_id':recipe_id,'servings':servings,'ingredients':rows,
                  'missing':[{'name':r['name'],'quantity':r['missing'],'unit':r['unit']} for r in rows if r['missing']>0]}
-        pid=uuid.uuid4().hex
-        self.proposals[pid]={'payload':copy.deepcopy(payload),'fingerprint':self.fingerprint(),
-                             'created':time.time(),'owner':self.owner}
-        return {'proposal_id':pid,**payload,'status':'proposal_only','source_id':'recipe:'+recipe_id}
+        return payload
+
+    def recommend_recipes(self, servings):
+        """Dimensionless urgency: used fraction of each lot / (days remaining + 1).
+
+        Only lots within three days vote. Ties prefer fewer missing ingredient
+        lines, then a larger fraction of available requirements, then recipe ID.
+        This is a declared product policy, not a nutritional/food-safety model.
+        """
+        stock=self.read_pantry()
+        lots={p['id']:p for p in stock['lots']}
+        today=date.fromisoformat(stock['scenario_date'])
+        ranked=[]
+        for rid in self.recipes:
+            plan=self._calculate(rid,servings)
+            used=[]
+            urgency=0.
+            coverage=0.
+            for row in plan['ingredients']:
+                if row['name']!='water' and row['required']:
+                    coverage+=1-row['missing']/row['required']
+                for a in row['allocations']:
+                    lot=lots[a['lot_id']]
+                    qty,_=canonical(lot['quantity'],lot['unit'])
+                    days=(date.fromisoformat(lot['use_by'])-today).days
+                    contribution=float(Decimal(str(a['quantity']))/qty)/(days+1) if days<=3 and qty else 0.
+                    urgency+=contribution
+                    if contribution:
+                        used.append({**a,'name':row['name'],'unit':row['unit'],'days_remaining':days,
+                                     'urgency_contribution':contribution})
+            ranked.append({'recipe_id':rid,'source_id':'recipe:'+rid,'servings':servings,
+                           'urgency_score':round(urgency,8),'missing_lines':len(plan['missing']),
+                           'coverage_score':round(coverage/max(1,sum(r['name']!='water' for r in plan['ingredients'])),8),'urgent_allocations':used,'missing':plan['missing']})
+        ranked.sort(key=lambda r:(-r['urgency_score'],r['missing_lines'],-r['coverage_score'],r['recipe_id']))
+        return {'scenario_date':stock['scenario_date'],'horizon_days':3,'ranking_policy':'urgency_fraction_then_missing_lines_then_coverage_then_id',
+                'candidates':ranked[:3],'excluded_lots':stock['excluded_lots'],
+                'note':'Read-only recommendation; no proposal, reservation or order created.'}
 
     def approve(self, proposal_id):
         """Called exclusively by the explicit UI button / scripted user event in eval."""
@@ -131,4 +174,4 @@ class Tools:
             raise ValueError('Unknown tool.')
         validate(args,schema['parameters'])
         return {'read_pantry':self.read_pantry,'plan_recipe':self.plan_recipe,
-                'submit_order':self.submit_order}[name](**args)
+                'submit_order':self.submit_order,'recommend_recipes':self.recommend_recipes}[name](**args)

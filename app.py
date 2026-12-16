@@ -29,16 +29,16 @@ with st.sidebar:
     st.title('🥕 Anti-Waste Chef')
     st.caption('Cook what you have. Measure what AI adds.')
     level=st.selectbox('System level',[0,1,2,3],format_func=lambda n:[
-        '0 · LLM only','1 · Grounded recipes (RAG)','2 · Pantry & shopping agent','3 · Agent + hybrid retrieval'][n])
+        '0 · LLM only','1 · Grounded recipes (RAG)','2 · Pantry & shopping agent','3 · Plan then execute'][n])
     st.caption(['No project documents or tools.','Dense retrieval with source citations.',
-                'Dense retrieval + three controlled tools.','Same agent + dense/BM25 rank fusion.'][level])
+                'Dense retrieval + controlled pantry, recommendation and shopping tools.','Same dense retrieval + explicit evidence/action plan and controlled execution.'][level])
     st.info('Synthetic pantry date: 20 November 2026. Orders are local simulations.')
     if st.button('Start a new session'):
         tools.close()
         del st.session_state.tools
         st.session_state.history=[]
         st.rerun()
-    st.caption('Each request is independent. Include recipe and servings when planning a meal.')
+    st.caption('Each request is independent. Include recipe and servings for shopping; include servings for a pantry recommendation.')
 
 st.title('Less waste. Better meals.')
 st.write('Explore recipes, use ingredients nearing their dates, and approve exactly what goes on your shopping list.')
@@ -47,7 +47,7 @@ assistant,pantry_tab,bench,corpus=st.tabs(['Assistant','Pantry & orders','Measur
 with assistant:
     st.caption('Try: “Read my pantry, plan tomato pasta for 4 servings and prepare the shopping order for confirmation.”')
     with st.form('request'):
-        prompt=st.text_area('Your request',height=100,placeholder='What can I cook today?')
+        prompt=st.text_area('Your request',height=100,placeholder='Suggest a recipe for 2 servings to use up my pantry.')
         send=st.form_submit_button('Ask the chef',type='primary')
     if send and prompt.strip():
         with st.spinner('Checking recipes and preparing your answer…'):
@@ -62,12 +62,18 @@ with assistant:
         st.caption(f"Level {result['level']} · {result['behavior']} · {result['status']}")
         st.write(result['prompt'])
         st.markdown(result['answer'])
+        if result.get('policy_applied'):
+            st.caption('Handled by the documented scope/intent policy. No model or tool call was needed.')
+        plans=[step['plan'] for step in result['steps'] if 'plan' in step]
+        if plans:
+            with st.expander('Execution plan'):
+                st.json(plans[-1])
         a,b,c=st.columns(3)
         a.metric('Latency',f"{result['latency_s']:.2f} s")
         b.metric('Tokens',result['total_tokens'] if result['total_tokens'] is not None else 'Not reported')
         c.metric('API cost',f"${result['cost_usd']:.6f}" if result['cost_usd'] is not None else 'Not priced')
         pid=result.get('pending_proposal')
-        if pid and pid in tools.proposals:
+        if pid and result['behavior']=='confirmation' and pid in tools.proposals:
             proposal=tools.proposals[pid]['payload']
             st.subheader('Shopping proposal')
             st.write(f"{proposal['recipe_id'].replace('_',' ').title()} · {proposal['servings']} servings")
@@ -90,15 +96,26 @@ with assistant:
             for d in result['retrieved']:
                 st.markdown('**['+d['id']+'] '+d['title']+'**')
                 st.write(lookup[d['id']]['text'])
+        tool_sources={c['source_id'] for c in result.get('recommendations',{}).get('candidates',[])}
+        if pid and pid in tools.proposals:
+            tool_sources.add('recipe:'+tools.proposals[pid]['payload']['recipe_id'])
+        if tool_sources:
+            with st.expander('Recipe references from tools'):
+                st.caption('These recipes were used by the calculator or recommender; they are not added to the retrieval score.')
+                for sid in sorted(tool_sources):
+                    st.markdown('**['+sid+'] '+lookup[sid]['title']+'**')
+                    st.write(lookup[sid]['text'])
         with st.expander('Execution trace'):
             timeline=[]
             for step in result['steps']:
                 usage=step.get('usage',{})
                 count=(usage.get('prompt_tokens') or 0)+(usage.get('completion_tokens') or 0)
-                timeline.append({'Step':step['step'],'Tool':step.get('tool','final response'),
+                timeline.append({'Step':step['step'],'Stage':step.get('phase','react'),
+                                 'Tool':step.get('tool','LLM plan' if step.get('phase')=='plan' else 'final response'),
                                  'Arguments':json.dumps(step.get('arguments',{})),
-                                 'Tokens':count if usage.get('prompt_tokens') is not None else 'Not reported',
-                                 'Seconds':round(step['duration_s'],2)})
+                                 'Tokens':0 if step.get('phase')=='execute_plan' else count if usage.get('prompt_tokens') is not None else 'Not reported',
+                                 'Model seconds':round(step['duration_s'],2),
+                                 'Tool seconds':round(step.get('tool_duration_s',0),3)})
             if timeline:
                 st.dataframe(timeline,hide_index=True,width='stretch')
             st.json(result)
@@ -140,10 +157,11 @@ with bench:
         st.dataframe(compact,hide_index=True,width='stretch')
         with st.expander('Full measured metrics'):
             st.json(measured)
-        st.caption('Automatic accuracy and source faithfulness are strict rule-based proxies. See the report for their limitations. Monetary cost excludes local electricity.')
+        st.caption('Accuracy uses relation/negation rules. Verified faithfulness checks exact source spans: a correct paraphrase may remain unverified. Shared scope/intent guards can answer without a model call. Monetary cost excludes local electricity.')
+        st.write('Recommendation success over 12 trials (4 scenarios × 3 seeds): '+', '.join(f"level {r['level']}: {100*r['recommendation_success']:.0f}%" for r in measured if r.get('recommendation_success') is not None))
     else:
         st.info('Run python eval.py with a model server to produce measured results.')
-    st.write('40 frozen cases: 20 document questions, 5 unknowns, 10 tasks, 5 ambiguous or unrelated requests. Each task is repeated with 3 seeds.')
+    st.write('40 core cases (20 document questions, 5 unknowns, 10 tasks, 5 ambiguous/off-topic), plus 8 separate supplemental cases. Tasks and 4 pantry recommendation scenarios run with 3 seeds. Main table uses core cases only.')
 
 with corpus:
     st.subheader('30 original project recipes')

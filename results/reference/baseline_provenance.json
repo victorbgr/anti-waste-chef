@@ -1,0 +1,8 @@
+{
+  "baseline_runs": 228,
+  "baseline_directory": "results/planning_prototype",
+  "baseline_generation_fingerprint": "99ebe3cb546f6324412438418538044e485a53fed4fc7421a91a768c745b508e",
+  "level3_generation_fingerprint": "90909c12b7c77f0fc1000a2dc31a9952871f3aa843bdc535af0594c3364ab4c9",
+  "equivalence_proof": "results/baseline_equivalence.json",
+  "note": "Only level3 system prompt and its planning-only function bodies changed: shared role restored and whole small source context retained. All baseline executable AST and other source/data/settings hashes are unchanged. Both partial level3 prototypes are preserved separately."
+}

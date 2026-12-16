@@ -1,0 +1,29 @@
+{
+  "fingerprint": "05392972a798cb0f1556a31838c3a0df6b2b41ed6ef84b9d47bd34c0f6182ce0",
+  "model": "anti-waste-local",
+  "base_url": "http://127.0.0.1:8081/v1",
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "python": "3.12.16",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "started_utc": "2026-12-16T21:21:52Z",
+  "scope": "full",
+  "levels": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "settings": {
+    "MAX_STEPS": "7",
+    "MAX_TOTAL_TOKENS": "60000",
+    "MAX_OUTPUT_TOKENS": "400"
+  },
+  "temperature": 0.2,
+  "rubric": "v2: relational/negation-aware rules; visible denial; exact-span claim verification (conservative lower bound); visible clarification/refusal; exact task/recommendation state.",
+  "extension": "Explicit evidence/action plan then deterministic execution; dense retrieval at all grounded levels."
+}

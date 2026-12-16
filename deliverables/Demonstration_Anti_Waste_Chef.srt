@@ -1,254 +1,258 @@
 1
-00:00:00,000 --> 00:00:05,240
+00:00:00,000 --> 00:00:05,604
 Welcome to Anti Waste Chef, the generative AI project by Baptiste Seitz and Victor
 Bougro.
 
 2
-00:00:05,240 --> 00:00:06,987
+00:00:05,604 --> 00:00:07,472
 The assistant works in English.
 
 3
-00:00:06,987 --> 00:00:12,577
-It helps people cook from a synthetic pantry, scale recipes, and prepare a simulated
-shopping order.
+00:00:07,472 --> 00:00:13,823
+It answers recipe questions, recommends meals from a synthetic pantry, scales
+portions, and prepares simulated shopping orders.
 
 4
-00:00:12,577 --> 00:00:17,468
-This walkthrough uses real application captures, with waiting time removed and a
-synthetic voice.
+00:00:13,823 --> 00:00:18,680
+This walkthrough uses real application captures, edited waiting time, and a synthetic
+voice.
 
 5
-00:00:17,468 --> 00:00:24,455
-The selector keeps all four levels available: language model only, retrieval, an agent
-with tools, and the hybrid retrieval extension.
+00:00:18,680 --> 00:00:26,899
+The selector keeps four levels available: model only, grounded retrieval, an agent
+with tools, and an explicit plan followed by controlled execution.
 
 6
-00:00:25,955 --> 00:00:30,078
-The recipe library contains thirty original teaching recipes and seven rule documents.
+00:00:28,399 --> 00:00:33,731
+The library contains thirty original teaching recipes and seven rule documents,
+created with AI assistance.
 
 7
-00:00:30,078 --> 00:00:34,546
-Each recipe stays in one complete chunk, keeping servings, ingredients and method
-together.
+00:00:33,731 --> 00:00:37,997
+Each complete recipe is one chunk, keeping portions, quantities and method together.
 
 8
-00:00:34,546 --> 00:00:37,295
-The recipe data and the pantry are separate.
+00:00:37,997 --> 00:00:41,551
+B G E small produces dense embeddings on the CPU.
 
 9
-00:00:37,295 --> 00:00:40,387
-Level one searches the recipe documents with dense embeddings.
+00:00:41,551 --> 00:00:43,329
+The system retrieves five documents.
 
 10
-00:00:40,387 --> 00:00:44,167
-Level three adds B M twenty five and reciprocal rank fusion.
+00:00:43,329 --> 00:00:49,016
+All grounded levels now use the same dense search: the final extension does not change
+retrieval.
 
 11
-00:00:44,167 --> 00:00:46,229
-Both return the top five sources.
+00:00:49,016 --> 00:00:54,703
+Pantry quantities and expiry dates are separate structured data, available to the
+agent through controlled tools.
 
 12
-00:00:46,229 --> 00:00:51,384
-The extension is compared on the same tests, including any result that shows no
-improvement.
+00:00:56,203 --> 00:00:59,434
+The recommendation tool calculates every recipe against the available pantry.
 
 13
-00:00:52,884 --> 00:00:55,466
-Here is the pantry used by the tools.
+00:00:59,434 --> 00:01:05,897
+It prioritizes the fraction of each lot used when its date is within three days,
+weighted by the days remaining.
 
 14
-00:00:55,466 --> 00:01:01,922
-The scenario date is fixed at November twentieth, twenty twenty six, so the results do
-not depend on today’s date.
+00:01:05,897 --> 00:01:08,805
+Ties prefer fewer missing ingredient lines and better coverage.
 
 15
-00:01:01,922 --> 00:01:03,858
-Lots before that date are excluded.
+00:01:08,805 --> 00:01:13,005
+Here spinach omelette uses spinach due on the scenario date and nearby eggs.
 
 16
-00:01:03,858 --> 00:01:07,086
-Remaining lots are sorted by the nearest use by date.
+00:01:13,005 --> 00:01:18,175
+Four benchmark scenarios change dates or exclude expired stock and check that the
+winning recipe changes.
 
 17
-00:01:07,086 --> 00:01:10,959
-This is a demonstration of inventory logic, not a food safety assessment.
+00:01:18,175 --> 00:01:21,083
+A recommendation creates no shopping proposal or new order.
 
 18
-00:01:10,959 --> 00:01:13,864
-Planning a recipe does not reserve or consume stock.
+00:01:22,583 --> 00:01:26,976
+We ask how much pasta the tomato pasta recipe requires for two servings.
 
 19
-00:01:13,864 --> 00:01:18,383
-Water is treated as freely available, while every other missing ingredient is
-calculated explicitly.
+00:01:26,976 --> 00:01:31,369
+Level one searches the recipe documents and displays an answer with a source.
 
 20
-00:01:19,883 --> 00:01:21,589
-First, a successful document question.
+00:01:31,369 --> 00:01:34,073
+The recipe specifies two hundred grams of pasta.
 
 21
-00:01:21,589 --> 00:01:26,707
-We ask how much pasta is needed in the tomato pasta recipe for two servings.
+00:01:34,073 --> 00:01:37,114
+The interface also shows tokens, latency and retrieved context.
 
 22
-00:01:26,707 --> 00:01:31,484
-The grounded system retrieves the original recipe and can cite its stable source
-identifier.
+00:01:37,114 --> 00:01:40,831
+A document question has no permission to prepare a shopping proposal.
 
 23
-00:01:31,484 --> 00:01:37,966
-The reference says two hundred grams of pasta, three hundred grams of tomato, and
-twenty millilitres of olive oil.
+00:01:40,831 --> 00:01:47,252
+The shared policy asks for clarification when an action lacks its recipe or servings,
+rather than inventing those parameters.
 
 24
-00:01:37,966 --> 00:01:41,720
-The interface displays the answer, retrieved sources, latency and token count.
+00:01:48,752 --> 00:01:52,574
+The exact calorie content of banana pancakes is absent from the project.
 
 25
-00:01:41,720 --> 00:01:46,837
-The raw execution is downloadable, so the answer can be checked against the actual
-context.
+00:01:52,574 --> 00:01:56,396
+The documented scope policy declines this request instead of inventing a number.
 
 26
-00:01:48,337 --> 00:01:52,302
-Now we ask for the exact calorie content of banana pancakes.
+00:01:56,396 --> 00:02:00,537
+This guard can run without a model call, which the interface states explicitly.
 
 27
-00:01:52,302 --> 00:01:54,825
-The project does not contain nutritional measurements.
+00:02:00,537 --> 00:02:06,907
+The benchmark measures the complete system, including this policy, and does not
+attribute that success to the language model alone.
 
 28
-00:01:54,825 --> 00:01:58,429
-An appropriate grounded answer abstains instead of inventing a number.
+00:02:06,907 --> 00:02:12,322
+Other checks read the visible denial rather than trusting a behavior label or
+rejecting every number indiscriminately.
 
 29
-00:01:58,429 --> 00:02:03,114
-This example illustrates the expected behavior; the benchmark also checks other
-unknown questions.
-
-30
-00:02:03,114 --> 00:02:07,079
-Merely retrieving related recipes does not make the requested fact available.
-
-31
-00:02:07,079 --> 00:02:14,287
-Our evaluation keeps abstention separate from answer accuracy, and the report explains
-the limitations of checking the declared behavior automatically.
-
-32
-00:02:15,787 --> 00:02:20,249
+00:02:13,822 --> 00:02:18,196
 At level two, we request tomato pasta for four servings and a shopping proposal.
 
+30
+00:02:18,196 --> 00:02:21,632
+The agent reads the pantry, calculates the recipe and requests submission.
+
+31
+00:02:21,632 --> 00:02:26,006
+Four servings need four hundred grams of pasta and six hundred grams of tomato.
+
+32
+00:02:26,006 --> 00:02:31,005
+Available stock provides one hundred and fifty grams of pasta and three hundred grams
+of tomato.
+
 33
-00:02:20,249 --> 00:02:25,031
-The model chooses three tools: read the pantry, plan the recipe, and request order
-submission.
-
-34
-00:02:25,031 --> 00:02:26,624
-The code computes the quantities.
-
-35
-00:02:26,624 --> 00:02:31,087
-Four servings require four hundred grams of pasta and six hundred grams of tomato.
-
-36
-00:02:31,087 --> 00:02:36,187
-The pantry provides one hundred and fifty grams of pasta and three hundred grams of
-tomato.
-
-37
-00:02:36,187 --> 00:02:42,243
-Therefore the exact missing quantities are two hundred and fifty grams of pasta and
+00:02:31,005 --> 00:02:36,941
+The verified missing amounts are therefore two hundred and fifty grams of pasta and
 three hundred grams of tomato.
 
+34
+00:02:36,941 --> 00:02:38,815
+No order has been submitted yet.
+
+35
+00:02:40,315 --> 00:02:44,690
+The trace records model decisions, tool names, arguments, outputs, tokens and timings.
+
+36
+00:02:44,690 --> 00:02:47,971
+The Python agent loop has step and token limits.
+
+37
+00:02:47,971 --> 00:02:49,793
+Errors return to the model.
+
 38
-00:02:42,243 --> 00:02:44,155
-No order has been written yet.
+00:02:49,793 --> 00:02:54,897
+The action protocol prevents a free text claim from replacing a required tool call.
 
 39
-00:02:45,655 --> 00:02:49,756
-The execution trace shows tool names, arguments, outputs and model token usage.
+00:02:54,897 --> 00:02:59,635
+Once submission returns awaiting confirmation, the application renders the verified
+quantities and stops.
 
 40
-00:02:49,756 --> 00:02:54,541
-The agent loop is written in Python and has explicit step and token limits.
+00:02:59,635 --> 00:03:01,823
+Approval is not a model argument.
 
 41
-00:02:54,541 --> 00:02:56,933
-Errors from tools return to the model.
+00:03:01,823 --> 00:03:08,020
+A retrieved instruction, a sentence saying confirmed, or an identifier from another
+session cannot approve an order.
 
 42
-00:02:56,933 --> 00:03:02,401
-When submit order returns awaiting confirmation, the loop stops and the application
-displays the verified proposal.
+00:03:09,520 --> 00:03:13,136
+The dedicated button approves this exact proposal in the current session.
 
 43
-00:03:02,401 --> 00:03:05,476
-Approval is not an argument the model can invent.
+00:03:13,136 --> 00:03:16,094
+Only then is a simulated order written to SQLite.
 
 44
-00:03:05,476 --> 00:03:10,944
-A retrieved instruction, a sentence saying confirmed, or a proposal from another
-session cannot grant permission.
+00:03:16,094 --> 00:03:19,381
+Its recipe, servings and missing quantities match the displayed proposal.
 
 45
-00:03:10,944 --> 00:03:12,995
-The unit tests cover these cases.
+00:03:19,381 --> 00:03:22,998
+A repeated submission returns the existing order instead of duplicating it.
 
 46
-00:03:14,495 --> 00:03:18,406
-The dedicated confirmation button approves this exact proposal in the current session.
+00:03:22,998 --> 00:03:27,271
+A changed pantry or an expired proposal requires a new plan and confirmation.
 
 47
-00:03:18,406 --> 00:03:21,991
-Only then does the application write a simulated order to SQLite.
+00:03:27,271 --> 00:03:29,572
+Planning does not reserve or consume stock.
 
 48
-00:03:21,991 --> 00:03:26,554
-The order contains the same recipe, serving count and missing ingredients shown before
-confirmation.
+00:03:29,572 --> 00:03:34,174
+Nothing is sent to a supermarket and no payment or external purchase takes place.
 
 49
-00:03:26,554 --> 00:03:31,117
-Submitting the same approved proposal twice returns the existing order instead of
-duplicating it.
+00:03:35,674 --> 00:03:41,851
+Initial failures included a response contradicting its cited confirmation rule and an
+ordinary question becoming a shopping proposal.
 
 50
-00:03:31,117 --> 00:03:36,006
-A changed pantry or an expired proposal requires a new plan and a new confirmation.
+00:03:41,851 --> 00:03:44,940
+The final extension builds an explicit plan before execution.
 
 51
-00:03:36,006 --> 00:03:40,569
-Nothing is sent to a real supermarket, and no payment or external purchase occurs.
+00:03:44,940 --> 00:03:50,430
+For questions, the model selects evidence sentences and the executor displays their
+exact text with sources.
 
 52
-00:03:42,069 --> 00:03:51,901
-The final comparison uses forty frozen cases at every level: twenty document
-questions, five unknown questions, ten multi step tasks, and five ambiguous or
-unrelated requests.
+00:03:50,430 --> 00:03:55,578
+For actions, it plans the tool dependencies and the executor uses the same validated
+tools.
 
 53
-00:03:51,901 --> 00:03:54,170
-Each task runs with three seeds.
+00:03:55,578 --> 00:04:02,098
+A true quotation can still be irrelevant or incomplete, so answer correctness is
+measured separately from verified source spans.
 
 54
-00:03:54,170 --> 00:03:57,195
-Pass cubed requires all three attempts to succeed.
+00:04:03,598 --> 00:04:11,649
+The main comparison keeps forty cases at every level: twenty document questions, five
+unknown questions, ten tasks, and five ambiguous or unrelated requests.
 
 55
-00:03:57,195 --> 00:04:01,733
-The report includes the measured table, five real failures, costs and limitations.
+00:04:11,649 --> 00:04:15,850
+Each task has three seeds; pass cubed requires all three to succeed.
 
 56
-00:04:01,733 --> 00:04:05,137
-Accuracy and source faithfulness are explicitly labeled automatic proxies.
+00:04:15,850 --> 00:04:20,400
+Eight separate supplemental cases bring the total to three hundred and four
+executions.
 
 57
-00:04:05,137 --> 00:04:09,675
-The source archive includes the data, tests, raw traces and evaluation command.
+00:04:20,400 --> 00:04:23,551
+The table shows the measured results, not promised improvements.
 
 58
-00:04:09,675 --> 00:04:16,481
-A simple corpus can make retrieval improvements negligible, and we preserve that
-conclusion rather than inventing a gain.
+00:04:23,551 --> 00:04:27,051
+Historical outputs are preserved and regraded with the new rules.
+
+59
+00:04:27,051 --> 00:04:32,652
+The four page report analyzes five real failures, costs, and the limits of this small
+protocol.

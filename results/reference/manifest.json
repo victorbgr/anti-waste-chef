@@ -1,5 +1,5 @@
 {
-  "fingerprint": "c41936ba235c1c004f18300b8c2669b56905e52e011637779d5ce1b125ba0bc1",
+  "fingerprint": "7e7f82a86291bf7ad630a6da3124982a6ffc13be72fc8ec8cc02757e1001adfd",
   "model": "anti-waste-local",
   "base_url": "http://127.0.0.1:8081/v1",
   "embedding_model": "BAAI/bge-small-en-v1.5",
@@ -10,7 +10,7 @@
     43,
     44
   ],
-  "started_utc": "2026-12-15T12:13:20Z",
+  "started_utc": "2026-12-16T21:27:11Z",
   "scope": "full",
   "levels": [
     0,
@@ -24,5 +24,23 @@
     "MAX_OUTPUT_TOKENS": "400"
   },
   "temperature": 0.2,
-  "rubric": "Frozen numeric/keyword accuracy; text-or-label denial without numeric claim for unknowns; exact task state."
+  "rubric": "v2: relational/negation-aware rules; visible denial; exact-span claim verification (conservative lower bound); visible clarification/refusal; exact task/recommendation state.",
+  "extension": "Explicit evidence/action plan then deterministic execution; dense retrieval at all grounded levels.",
+  "generation_fingerprint": "90909c12b7c77f0fc1000a2dc31a9952871f3aa843bdc535af0594c3364ab4c9",
+  "grading_update": "2.1: accept plural piece(s) of egg and contextually sufficient short answers; original metrics/evaluator preserved. No model output, latency, usage, tool trace or action state changed.",
+  "baseline_provenance": {
+    "baseline_runs": 228,
+    "baseline_directory": "results/planning_prototype",
+    "baseline_generation_fingerprint": "99ebe3cb546f6324412438418538044e485a53fed4fc7421a91a768c745b508e",
+    "level3_generation_fingerprint": "90909c12b7c77f0fc1000a2dc31a9952871f3aa843bdc535af0594c3364ab4c9",
+    "equivalence_proof": "results/baseline_equivalence.json",
+    "note": "Only level3 system prompt and its planning-only function bodies changed: shared role restored and whole small source context retained. All baseline executable AST and other source/data/settings hashes are unchanged. Both partial level3 prototypes are preserved separately."
+  },
+  "generation_fingerprints_by_level": {
+    "0": "99ebe3cb546f6324412438418538044e485a53fed4fc7421a91a768c745b508e",
+    "1": "99ebe3cb546f6324412438418538044e485a53fed4fc7421a91a768c745b508e",
+    "2": "99ebe3cb546f6324412438418538044e485a53fed4fc7421a91a768c745b508e",
+    "3": "90909c12b7c77f0fc1000a2dc31a9952871f3aa843bdc535af0594c3364ab4c9"
+  },
+  "regraded_utc": "2026-12-16T21:37:32Z"
 }

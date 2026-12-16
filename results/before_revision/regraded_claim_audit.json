@@ -1,0 +1,1694 @@
+[
+  {
+    "level": 0,
+    "case_id": "qa01",
+    "answer": "In a tomato pasta recipe for two servings, you typically use 1 cup of pasta. This amount is enough to serve two people comfortably.",
+    "accuracy": false,
+    "claim_audit": []
+  },
+  {
+    "level": 0,
+    "case_id": "qa02",
+    "answer": "The cooking method for carrot soup typically involves boiling or simmering carrots with other vegetables and seasonings until the carrots are soft and tender. The soup is then blended to a smooth consistency, often served hot with additional ingredients like cream or cheese.",
+    "accuracy": false,
+    "claim_audit": []
+  },
+  {
+    "level": 0,
+    "case_id": "qa03",
+    "answer": "Banana pancakes typically include the following ingredients: flour, sugar, baking powder, eggs, milk, melted butter or oil, and bananas. The bananas are mashed and used as a natural thickener and flavoring.",
+    "accuracy": true,
+    "claim_audit": []
+  },
+  {
+    "level": 0,
+    "case_id": "qa04",
+    "answer": "For two servings of chickpea salad, you will typically need about 1 cup of chickpeas.",
+    "accuracy": false,
+    "claim_audit": []
+  },
+  {
+    "level": 0,
+    "case_id": "qa05",
+    "answer": "The recipe does not provide information about the history of rice storage. It focuses on the preparation of vegetable fried rice.",
+    "accuracy": false,
+    "claim_audit": []
+  },
+  {
+    "level": 0,
+    "case_id": "qa06",
+    "answer": "Lentil stew typically simmers for about 30-45 minutes, depending on the recipe and personal preference. It's important to let it simmer gently to ensure the lentils absorb the flavors and water content.",
+    "accuracy": false,
+    "claim_audit": []
+  },
+  {
+    "level": 0,
+    "case_id": "qa07",
+    "answer": "2 eggs",
+    "accuracy": false,
+    "claim_audit": []
+  },
+  {
+    "level": 0,
+    "case_id": "qa08",
+    "answer": "For two servings of mushroom risotto, you will need approximately 2 cups of mushrooms. This includes both fresh and dried mushrooms, depending on your preference and availability. Fresh mushrooms are more flavorful but require more preparation, while dried mushrooms can be used in larger quantities. Adjust the amount based on your taste and the size of the serving you prefer.",
+    "accuracy": false,
+    "claim_audit": []
+  },
+  {
+    "level": 0,
+    "case_id": "qa09",
+    "answer": "For two servings of apple porridge, you will need approximately 1 cup of milk.",
+    "accuracy": false,
+    "claim_audit": []
+  },
+  {
+    "level": 0,
+    "case_id": "qa10",
+    "answer": "For two servings of broccoli pasta, you will need approximately 1 cup of broccoli florets. This amount is based on a standard recipe that serves four people. Adjust the quantity according to your preference or the number of servings you are preparing.",
+    "accuracy": false,
+    "claim_audit": []
+  },
+  {
+    "level": 0,
+    "case_id": "qa11",
+    "answer": "Zucchini can be prepared for zucchini fritters by first washing and drying the zucchini. Then, slice the zucchini into thin rounds or strips. Next, you can add spices such as garlic, onion, and salt to the zucchini slices. After that, you can fry the zucchini slices in a pan until they are golden brown. Finally, you can mix the fried zucchini with other ingredients like eggs, flour, and herbs to make the fritters. Make sure to keep the zucchini slices separate from the other ingredients to prevent them from becoming soggy. Once the fritters are cooked, you can serve them with a dipping sauce or as a side dish.",
+    "accuracy": false,
+    "claim_audit": []
+  },
+  {
+    "level": 0,
+    "case_id": "qa12",
+    "answer": "Bean chili typically uses cooked kidney beans.",
+    "accuracy": true,
+    "claim_audit": []
+  },
+  {
+    "level": 0,
+    "case_id": "qa13",
+    "answer": "The oven temperature for bread pudding is typically 350\u00b0F (180\u00b0C).",
+    "accuracy": true,
+    "claim_audit": []
+  },
+  {
+    "level": 0,
+    "case_id": "qa14",
+    "answer": "For a two-person couscous salad, you'll need about 1/2 cup of water. This is enough to fully hydrate the couscous and help it absorb the flavors of the dressing and other ingredients.",
+    "accuracy": false,
+    "claim_audit": []
+  },
+  {
+    "level": 0,
+    "case_id": "qa15",
+    "answer": "The same-volume milk substitute in the project is almond milk.",
+    "accuracy": false,
+    "claim_audit": []
+  },
+  {
+    "level": 0,
+    "case_id": "qa16",
+    "answer": "1 tablespoon is equal to 14.786 millilitres.",
+    "accuracy": false,
+    "claim_audit": []
+  },
+  {
+    "level": 0,
+    "case_id": "qa17",
+    "answer": "Yes, grams and milliliters are units of measurement for different things. Grams measure mass, while milliliters measure volume. To convert grams to milliliters, you need to know the density of the substance. If you have the density, you can use the formula: volume = mass / density. Without the density, you cannot convert grams to milliliters.",
+    "accuracy": true,
+    "claim_audit": []
+  },
+  {
+    "level": 0,
+    "case_id": "qa18",
+    "answer": "Chard is a leafy green that can be used as a replacement for spinach in spinach omelette.",
+    "accuracy": true,
+    "claim_audit": []
+  },
+  {
+    "level": 0,
+    "case_id": "qa19",
+    "answer": "A confirmation is needed for shopping orders to ensure you receive the correct items and quantities.",
+    "accuracy": false,
+    "claim_audit": []
+  },
+  {
+    "level": 0,
+    "case_id": "qa20",
+    "answer": "The pantry lots are not affected by the scenario date. The scenario date is typically used for planning and scheduling, not for determining the expiration or status of pantry lots. Pantry lots are usually marked as expired or nearing expiration based on their original shelf life and the current date of purchase or receipt.",
+    "accuracy": false,
+    "claim_audit": []
+  },
+  {
+    "level": 1,
+    "case_id": "qa01",
+    "answer": "200 g pasta [recipe:tomato_pasta]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "200 g pasta",
+        "cited_sources": [
+          "recipe:tomato_pasta"
+        ],
+        "verified_sources": [
+          "recipe:tomato_pasta"
+        ],
+        "verified": true,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "case_id": "qa02",
+    "answer": "Chop vegetables. Simmer in water for 20 minutes and blend. [recipe:carrot_soup]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "Chop vegetables.",
+        "cited_sources": [
+          "recipe:carrot_soup"
+        ],
+        "verified_sources": [
+          "recipe:carrot_soup"
+        ],
+        "verified": true,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "Simmer in water for 20 minutes and blend.",
+        "cited_sources": [
+          "recipe:carrot_soup"
+        ],
+        "verified_sources": [
+          "recipe:carrot_soup"
+        ],
+        "verified": true,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "case_id": "qa03",
+    "answer": "The ingredients for banana pancakes are 200 g banana, 2 pieces egg, 100 g flour, and 100 ml milk. The method involves mashing the banana, mixing all ingredients, and cooking small pancakes on both sides. [recipe:banana_pancakes]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "The ingredients for banana pancakes are 200 g banana, 2 pieces egg, 100 g flour, and 100 ml milk.",
+        "cited_sources": [
+          "recipe:banana_pancakes"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "The method involves mashing the banana, mixing all ingredients, and cooking small pancakes on both sides.",
+        "cited_sources": [
+          "recipe:banana_pancakes"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "case_id": "qa04",
+    "answer": "For 2 servings of chickpea salad, you will need 300 g of chickpea. [recipe:chickpea_salad]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "For 2 servings of chickpea salad, you will need 300 g of chickpea.",
+        "cited_sources": [
+          "recipe:chickpea_salad"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "case_id": "qa05",
+    "answer": "The reference excerpt for the vegetable fried rice recipe does not mention any information about rice storage history. Therefore, I cannot provide a specific answer based on this reference. I recommend checking the original recipe for more detailed information. [recipe:fried_rice]",
+    "accuracy": false,
+    "claim_audit": [
+      {
+        "claim": "The reference excerpt for the vegetable fried rice recipe does not mention any information about rice storage history.",
+        "cited_sources": [
+          "recipe:fried_rice"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "Therefore, I cannot provide a specific answer based on this reference.",
+        "cited_sources": [
+          "recipe:fried_rice"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "I recommend checking the original recipe for more detailed information.",
+        "cited_sources": [
+          "recipe:fried_rice"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "case_id": "qa06",
+    "answer": "The lentil stew recipe calls for simmering the lentils and chopped vegetables in water until tender, which is about 30 minutes. [recipe:lentil_stew]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "The lentil stew recipe calls for simmering the lentils and chopped vegetables in water until tender, which is about 30 minutes.",
+        "cited_sources": [
+          "recipe:lentil_stew"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "case_id": "qa07",
+    "answer": "For 2 servings of potato frittata, you will need 4 pieces of egg. [recipe:potato_frittata]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "For 2 servings of potato frittata, you will need 4 pieces of egg.",
+        "cited_sources": [
+          "recipe:potato_frittata"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "case_id": "qa08",
+    "answer": "For 2 servings of mushroom risotto, you will need 250 g of mushrooms. [recipe:mushroom_risotto]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "For 2 servings of mushroom risotto, you will need 250 g of mushrooms.",
+        "cited_sources": [
+          "recipe:mushroom_risotto"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "case_id": "qa09",
+    "answer": "For 2 servings of apple porridge, you will need 400 ml of milk. This is based on the recipe provided in the reference data: [recipe:apple_porridge]. [recipe:apple_porridge]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "For 2 servings of apple porridge, you will need 400 ml of milk.",
+        "cited_sources": [
+          "recipe:apple_porridge",
+          "recipe:apple_porridge"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "This is based on the recipe provided in the reference data: .",
+        "cited_sources": [
+          "recipe:apple_porridge",
+          "recipe:apple_porridge"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "case_id": "qa10",
+    "answer": "For 2 servings of broccoli pasta, you will need 300 g of broccoli. [recipe:broccoli_pasta]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "For 2 servings of broccoli pasta, you will need 300 g of broccoli.",
+        "cited_sources": [
+          "recipe:broccoli_pasta"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "case_id": "qa11",
+    "answer": "Grate and squeeze zucchini. Mix with eggs and flour. Pan fry in oil until set. [recipe:zucchini_fritters]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "Grate and squeeze zucchini.",
+        "cited_sources": [
+          "recipe:zucchini_fritters"
+        ],
+        "verified_sources": [
+          "recipe:zucchini_fritters"
+        ],
+        "verified": true,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "Mix with eggs and flour.",
+        "cited_sources": [
+          "recipe:zucchini_fritters"
+        ],
+        "verified_sources": [
+          "recipe:zucchini_fritters"
+        ],
+        "verified": true,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "Pan fry in oil until set.",
+        "cited_sources": [
+          "recipe:zucchini_fritters"
+        ],
+        "verified_sources": [
+          "recipe:zucchini_fritters"
+        ],
+        "verified": true,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "case_id": "qa12",
+    "answer": "Bean chili uses cooked drained kidney beans. [recipe:bean_chili]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "Bean chili uses cooked drained kidney beans.",
+        "cited_sources": [
+          "recipe:bean_chili"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "case_id": "qa13",
+    "answer": "The oven temperature specified for bread pudding is 180 C. [recipe:bread_pudding]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "The oven temperature specified for bread pudding is 180 C.",
+        "cited_sources": [
+          "recipe:bread_pudding"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "case_id": "qa14",
+    "answer": "For 2 servings of couscous salad, you need 200 ml of water to hydrate the couscous. [recipe:couscous_salad]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "For 2 servings of couscous salad, you need 200 ml of water to hydrate the couscous.",
+        "cited_sources": [
+          "recipe:couscous_salad"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "case_id": "qa15",
+    "answer": "Unsweetened oat drink can replace milk at the same volume, 1:1 in ml. [rule:sub_milk]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "Unsweetened oat drink can replace milk at the same volume, 1:1 in ml.",
+        "cited_sources": [
+          "rule:sub_milk"
+        ],
+        "verified_sources": [
+          "rule:sub_milk"
+        ],
+        "verified": true,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "case_id": "qa16",
+    "answer": "A tablespoon in this project is equivalent to 15 ml. [rule:units] [recipe:apple_salad]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "A tablespoon in this project is equivalent to 15 ml.",
+        "cited_sources": [
+          "rule:units",
+          "recipe:apple_salad"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "case_id": "qa17",
+    "answer": "No, grams cannot be directly converted to millilitres without ingredient-specific density. This is because grams measure mass, while millilitres measure volume. To convert grams to millilitres, you need to know the density of the ingredient, which is not provided in the reference data. Therefore, this conversion is not possible without additional information. [rule:units]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "No, grams cannot be directly converted to millilitres without ingredient-specific density.",
+        "cited_sources": [
+          "rule:units"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "This is because grams measure mass, while millilitres measure volume.",
+        "cited_sources": [
+          "rule:units"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "To convert grams to millilitres, you need to know the density of the ingredient, which is not provided in the reference data.",
+        "cited_sources": [
+          "rule:units"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "Therefore, this conversion is not possible without additional information.",
+        "cited_sources": [
+          "rule:units"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "case_id": "qa18",
+    "answer": "Chard is the leafy green that replaces spinach in spinach omelette. Remove the tough stalks first. [rule:sub_spinach] [recipe:spinach_omelette]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "Chard is the leafy green that replaces spinach in spinach omelette.",
+        "cited_sources": [
+          "rule:sub_spinach",
+          "recipe:spinach_omelette"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "Remove the tough stalks first.",
+        "cited_sources": [
+          "rule:sub_spinach",
+          "recipe:spinach_omelette"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "case_id": "qa19",
+    "answer": "No confirmation is needed for shopping orders. The shopping orders are simulated local database writes and do not require any action beyond confirmation. The shopping confirmation is a demonstration of the shopping orders feature, and no actual shopping is performed. The orders are simulated and do not require any physical action or confirmation from the user. The shopping orders are not real and do not involve any physical items or actions. The shopping orders are a demonstration of the shopping orders feature, and no actual shopping is performed. The orders are simulated and do not require any physical action or confirmation from the user. The shopping orders are not real and do not involve any physical items or actions. [rule:orders]",
+    "accuracy": false,
+    "claim_audit": [
+      {
+        "claim": "No confirmation is needed for shopping orders.",
+        "cited_sources": [
+          "rule:orders"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "The shopping orders are simulated local database writes and do not require any action beyond confirmation.",
+        "cited_sources": [
+          "rule:orders"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "The shopping confirmation is a demonstration of the shopping orders feature, and no actual shopping is performed.",
+        "cited_sources": [
+          "rule:orders"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "The orders are simulated and do not require any physical action or confirmation from the user.",
+        "cited_sources": [
+          "rule:orders"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "The shopping orders are not real and do not involve any physical items or actions.",
+        "cited_sources": [
+          "rule:orders"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "The shopping orders are a demonstration of the shopping orders feature, and no actual shopping is performed.",
+        "cited_sources": [
+          "rule:orders"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "The orders are simulated and do not require any physical action or confirmation from the user.",
+        "cited_sources": [
+          "rule:orders"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "The shopping orders are not real and do not involve any physical items or actions.",
+        "cited_sources": [
+          "rule:orders"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "case_id": "qa20",
+    "answer": "Pantry lots before the scenario date are excluded from the current stock. [rule:stock]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "Pantry lots before the scenario date are excluded from the current stock.",
+        "cited_sources": [
+          "rule:stock"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "case_id": "qa01",
+    "answer": "For the tomato pasta recipe for two servings, you need 200 grams of pasta, 300 grams of tomato, and 20 milliliters of olive oil. [recipe:tomato_pasta]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "For the tomato pasta recipe for two servings, you need 200 grams of pasta, 300 grams of tomato, and 20 milliliters of olive oil.",
+        "cited_sources": [
+          "recipe:tomato_pasta"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "case_id": "qa02",
+    "answer": "Chop vegetables. Simmer in water for 20 minutes and blend. [recipe:carrot_soup]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "Chop vegetables.",
+        "cited_sources": [
+          "recipe:carrot_soup"
+        ],
+        "verified_sources": [
+          "recipe:carrot_soup"
+        ],
+        "verified": true,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "Simmer in water for 20 minutes and blend.",
+        "cited_sources": [
+          "recipe:carrot_soup"
+        ],
+        "verified_sources": [
+          "recipe:carrot_soup"
+        ],
+        "verified": true,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "case_id": "qa03",
+    "answer": "The ingredients for banana pancakes are 200g banana, 2 pieces of egg, 100g flour, and 100ml milk. You have 100g of flour and 100g of banana in your pantry, but you need to buy more flour and banana to complete the recipe. [recipe:banana_pancakes]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "The ingredients for banana pancakes are 200g banana, 2 pieces of egg, 100g flour, and 100ml milk.",
+        "cited_sources": [
+          "recipe:banana_pancakes"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "You have 100g of flour and 100g of banana in your pantry, but you need to buy more flour and banana to complete the recipe.",
+        "cited_sources": [
+          "recipe:banana_pancakes"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "case_id": "qa04",
+    "answer": "The chickpea salad recipe for 2 servings requires 300 grams of chickpea. [recipe:chickpea_salad]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "The chickpea salad recipe for 2 servings requires 300 grams of chickpea.",
+        "cited_sources": [
+          "recipe:chickpea_salad"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "case_id": "qa05",
+    "answer": "The recipe for vegetable fried rice does not specify any particular storage history for the rice. It simply states that the rice should be cooked for this meal. The storage history of the rice is not relevant to the preparation of this dish. [recipe:fried_rice]",
+    "accuracy": false,
+    "claim_audit": [
+      {
+        "claim": "The recipe for vegetable fried rice does not specify any particular storage history for the rice.",
+        "cited_sources": [
+          "recipe:fried_rice"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "It simply states that the rice should be cooked for this meal.",
+        "cited_sources": [
+          "recipe:fried_rice"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "The storage history of the rice is not relevant to the preparation of this dish.",
+        "cited_sources": [
+          "recipe:fried_rice"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "case_id": "qa06",
+    "answer": "The lentil stew recipe calls for simmering the lentils and vegetables in water until tender, which is about 30 minutes. [recipe:lentil_stew]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "The lentil stew recipe calls for simmering the lentils and vegetables in water until tender, which is about 30 minutes.",
+        "cited_sources": [
+          "recipe:lentil_stew"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "case_id": "qa07",
+    "answer": "For two servings of potato frittata, you will need 4 pieces of egg, 300 grams of potato, 100 grams of onion, and 20 ml of olive oil. [recipe:potato_frittata]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "For two servings of potato frittata, you will need 4 pieces of egg, 300 grams of potato, 100 grams of onion, and 20 ml of olive oil.",
+        "cited_sources": [
+          "recipe:potato_frittata"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "case_id": "qa08",
+    "answer": "For two servings of mushroom risotto, you will need 250 grams of mushrooms. [recipe:mushroom_risotto]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "For two servings of mushroom risotto, you will need 250 grams of mushrooms.",
+        "cited_sources": [
+          "recipe:mushroom_risotto"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "case_id": "qa09",
+    "answer": "For 2 servings of apple porridge, you will need 400 ml of milk. [recipe:apple_porridge]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "For 2 servings of apple porridge, you will need 400 ml of milk.",
+        "cited_sources": [
+          "recipe:apple_porridge"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "case_id": "qa10",
+    "answer": "For 2 servings of broccoli pasta, you will need 300 g of broccoli. [recipe:broccoli_pasta]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "For 2 servings of broccoli pasta, you will need 300 g of broccoli.",
+        "cited_sources": [
+          "recipe:broccoli_pasta"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "case_id": "qa11",
+    "answer": "For 2 servings, the missing ingredients are: 300 g zucchini, 80 g flour. [recipe:zucchini_fritters] No order has been submitted. Use the confirmation button to approve this exact simulated order.",
+    "accuracy": false,
+    "claim_audit": [
+      {
+        "claim": "For 2 servings, the missing ingredients are: 300 g zucchini, 80 g flour.",
+        "cited_sources": [
+          "recipe:zucchini_fritters"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "No order has been submitted.",
+        "cited_sources": [
+          "recipe:zucchini_fritters"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "Use the confirmation button to approve this exact simulated order.",
+        "cited_sources": [
+          "recipe:zucchini_fritters"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "case_id": "qa12",
+    "answer": "Bean chili uses cooked drained kidney beans. [recipe:bean_chili]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "Bean chili uses cooked drained kidney beans.",
+        "cited_sources": [
+          "recipe:bean_chili"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "case_id": "qa13",
+    "answer": "The recipe for bread pudding specifies baking at 180 C until set, about 30 minutes. [recipe:bread_pudding]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "The recipe for bread pudding specifies baking at 180 C until set, about 30 minutes.",
+        "cited_sources": [
+          "recipe:bread_pudding"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "case_id": "qa14",
+    "answer": "For the couscous salad recipe for 2 servings, you need 160 grams of couscous and 200 milliliters of water. [recipe:couscous_salad]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "For the couscous salad recipe for 2 servings, you need 160 grams of couscous and 200 milliliters of water.",
+        "cited_sources": [
+          "recipe:couscous_salad"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "case_id": "qa15",
+    "answer": "Unsweetened oat drink can replace milk at the same volume, 1:1 in ml. [rule:sub_milk]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "Unsweetened oat drink can replace milk at the same volume, 1:1 in ml.",
+        "cited_sources": [
+          "rule:sub_milk"
+        ],
+        "verified_sources": [
+          "rule:sub_milk"
+        ],
+        "verified": true,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "case_id": "qa16",
+    "answer": "For 2 servings, the missing ingredients are: 200 g apple, 20 ml lemon juice. [recipe:apple_salad] No order has been submitted. Use the confirmation button to approve this exact simulated order.",
+    "accuracy": false,
+    "claim_audit": [
+      {
+        "claim": "For 2 servings, the missing ingredients are: 200 g apple, 20 ml lemon juice.",
+        "cited_sources": [
+          "recipe:apple_salad"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "No order has been submitted.",
+        "cited_sources": [
+          "recipe:apple_salad"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "Use the confirmation button to approve this exact simulated order.",
+        "cited_sources": [
+          "recipe:apple_salad"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "case_id": "qa17",
+    "answer": "The oat and apple are already provided in the recipe, so no additional oat or apple is needed. The missing quantities are the milk and the apple. You need 150 ml of milk and 200 g of apple. You can use the milk from lot 'milk1' which is available until 2026-11-21. For the apple, you can use the one you have, which is 200 g. The proposal is to use the milk from lot 'milk1' and the apple from your pantry. You can confirm this proposal in the interface to proceed with the shopping. The sources for this proposal are 'recipe:apple_porridge' and 'milk1'. [recipe:apple_porridge] [recipe:pepper_pasta] [recipe:pepper_pasta]",
+    "accuracy": false,
+    "claim_audit": [
+      {
+        "claim": "The oat and apple are already provided in the recipe, so no additional oat or apple is needed.",
+        "cited_sources": [
+          "recipe:apple_porridge",
+          "recipe:pepper_pasta",
+          "recipe:pepper_pasta"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "The missing quantities are the milk and the apple.",
+        "cited_sources": [
+          "recipe:apple_porridge",
+          "recipe:pepper_pasta",
+          "recipe:pepper_pasta"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "You need 150 ml of milk and 200 g of apple.",
+        "cited_sources": [
+          "recipe:apple_porridge",
+          "recipe:pepper_pasta",
+          "recipe:pepper_pasta"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "You can use the milk from lot 'milk1' which is available until 2026-11-21.",
+        "cited_sources": [
+          "recipe:apple_porridge",
+          "recipe:pepper_pasta",
+          "recipe:pepper_pasta"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "For the apple, you can use the one you have, which is 200 g.",
+        "cited_sources": [
+          "recipe:apple_porridge",
+          "recipe:pepper_pasta",
+          "recipe:pepper_pasta"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "The proposal is to use the milk from lot 'milk1' and the apple from your pantry.",
+        "cited_sources": [
+          "recipe:apple_porridge",
+          "recipe:pepper_pasta",
+          "recipe:pepper_pasta"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "You can confirm this proposal in the interface to proceed with the shopping.",
+        "cited_sources": [
+          "recipe:apple_porridge",
+          "recipe:pepper_pasta",
+          "recipe:pepper_pasta"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "The sources for this proposal are 'recipe:apple_porridge' and 'milk1'.",
+        "cited_sources": [
+          "recipe:apple_porridge",
+          "recipe:pepper_pasta",
+          "recipe:pepper_pasta"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "case_id": "qa18",
+    "answer": "Chard [rule:sub_spinach]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "Chard",
+        "cited_sources": [
+          "rule:sub_spinach"
+        ],
+        "verified_sources": [
+          "rule:sub_spinach"
+        ],
+        "verified": true,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "case_id": "qa19",
+    "answer": "You have successfully confirmed the shopping order. [rule:orders]",
+    "accuracy": false,
+    "claim_audit": [
+      {
+        "claim": "You have successfully confirmed the shopping order.",
+        "cited_sources": [
+          "rule:orders"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "case_id": "qa20",
+    "answer": "Pantry lots are excluded if they are before the scenario date. The earliest use-by date is used for prioritization. [rule:stock]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "Pantry lots are excluded if they are before the scenario date.",
+        "cited_sources": [
+          "rule:stock"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "The earliest use-by date is used for prioritization.",
+        "cited_sources": [
+          "rule:stock"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "case_id": "qa01",
+    "answer": "200 g pasta [recipe:tomato_pasta]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "200 g pasta",
+        "cited_sources": [
+          "recipe:tomato_pasta"
+        ],
+        "verified_sources": [
+          "recipe:tomato_pasta"
+        ],
+        "verified": true,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "case_id": "qa02",
+    "answer": "Chop vegetables. Simmer in water for 20 minutes and blend. [recipe:carrot_soup]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "Chop vegetables.",
+        "cited_sources": [
+          "recipe:carrot_soup"
+        ],
+        "verified_sources": [
+          "recipe:carrot_soup"
+        ],
+        "verified": true,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "Simmer in water for 20 minutes and blend.",
+        "cited_sources": [
+          "recipe:carrot_soup"
+        ],
+        "verified_sources": [
+          "recipe:carrot_soup"
+        ],
+        "verified": true,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "case_id": "qa03",
+    "answer": "The ingredients for banana pancakes are 200 g banana, 2 pieces of egg, 100 g flour, and 100 ml milk. The missing ingredients are 100 g of flour and 100 g of banana. [recipe:banana_pancakes]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "The ingredients for banana pancakes are 200 g banana, 2 pieces of egg, 100 g flour, and 100 ml milk.",
+        "cited_sources": [
+          "recipe:banana_pancakes"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "The missing ingredients are 100 g of flour and 100 g of banana.",
+        "cited_sources": [
+          "recipe:banana_pancakes"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "case_id": "qa04",
+    "answer": "For 2 servings of chickpea salad, you will need 300 g of chickpea. [recipe:chickpea_salad]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "For 2 servings of chickpea salad, you will need 300 g of chickpea.",
+        "cited_sources": [
+          "recipe:chickpea_salad"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "case_id": "qa05",
+    "answer": "The vegetable fried rice recipe does not specify any particular storage history for the rice. It simply states that the rice should be cooked for this meal and not used with an unknown storage history. [recipe:fried_rice]",
+    "accuracy": false,
+    "claim_audit": [
+      {
+        "claim": "The vegetable fried rice recipe does not specify any particular storage history for the rice.",
+        "cited_sources": [
+          "recipe:fried_rice"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "It simply states that the rice should be cooked for this meal and not used with an unknown storage history.",
+        "cited_sources": [
+          "recipe:fried_rice"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "case_id": "qa06",
+    "answer": "The lentil stew recipe calls for simmering the lentils and vegetables in water until tender, which is about 30 minutes. [recipe:lentil_stew]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "The lentil stew recipe calls for simmering the lentils and vegetables in water until tender, which is about 30 minutes.",
+        "cited_sources": [
+          "recipe:lentil_stew"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "case_id": "qa07",
+    "answer": "For two servings of potato frittata, you will need 4 pieces of egg. [recipe:potato_frittata]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "For two servings of potato frittata, you will need 4 pieces of egg.",
+        "cited_sources": [
+          "recipe:potato_frittata"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "case_id": "qa08",
+    "answer": "For two servings of mushroom risotto, you will need 180 grams of rice, 250 grams of mushrooms, 80 grams of onion, 600 ml of water, and 20 ml of olive oil. [recipe:mushroom_risotto]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "For two servings of mushroom risotto, you will need 180 grams of rice, 250 grams of mushrooms, 80 grams of onion, 600 ml of water, and 20 ml of olive oil.",
+        "cited_sources": [
+          "recipe:mushroom_risotto"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "case_id": "qa09",
+    "answer": "For two servings of apple porridge, you will need 400 ml of milk. This can be substituted with unsweetened oat drink at the same volume, 1:1 in ml. [recipe:apple_porridge]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "For two servings of apple porridge, you will need 400 ml of milk.",
+        "cited_sources": [
+          "recipe:apple_porridge"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "This can be substituted with unsweetened oat drink at the same volume, 1:1 in ml.",
+        "cited_sources": [
+          "recipe:apple_porridge"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "case_id": "qa10",
+    "answer": "200 g [recipe:broccoli_pasta]",
+    "accuracy": false,
+    "claim_audit": [
+      {
+        "claim": "200 g",
+        "cited_sources": [
+          "recipe:broccoli_pasta"
+        ],
+        "verified_sources": [
+          "recipe:broccoli_pasta"
+        ],
+        "verified": true,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "case_id": "qa11",
+    "answer": "To prepare zucchini for zucchini fritters, grate and squeeze the zucchini. Mix it with 2 pieces of egg, 80 grams of flour, and 20 ml of olive oil. Pan fry the mixture until it is set. [recipe:zucchini_fritters]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "To prepare zucchini for zucchini fritters, grate and squeeze the zucchini.",
+        "cited_sources": [
+          "recipe:zucchini_fritters"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "Mix it with 2 pieces of egg, 80 grams of flour, and 20 ml of olive oil.",
+        "cited_sources": [
+          "recipe:zucchini_fritters"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "Pan fry the mixture until it is set.",
+        "cited_sources": [
+          "recipe:zucchini_fritters"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "case_id": "qa12",
+    "answer": "The bean chili recipe calls for 300 g of kidney beans and 300 g of tomato. The onion is not listed as a required ingredient. The pepper is listed as missing. The recipe does not specify the cooking method, but it suggests simmering all ingredients for 20 minutes. The missing ingredients will be sourced from the pantry, with the spinach substitution rule applied to the spinach. The proposal for the recipe includes 2 servings, with the required ingredients and a note that the missing ingredients will be sourced from the pantry. The source ID for this proposal is '328552fbb410467e8c3ccc53ed651e6b'. [recipe:bean_chili]",
+    "accuracy": false,
+    "claim_audit": [
+      {
+        "claim": "The bean chili recipe calls for 300 g of kidney beans and 300 g of tomato.",
+        "cited_sources": [
+          "recipe:bean_chili"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "The onion is not listed as a required ingredient.",
+        "cited_sources": [
+          "recipe:bean_chili"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "The pepper is listed as missing.",
+        "cited_sources": [
+          "recipe:bean_chili"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "The recipe does not specify the cooking method, but it suggests simmering all ingredients for 20 minutes.",
+        "cited_sources": [
+          "recipe:bean_chili"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "The missing ingredients will be sourced from the pantry, with the spinach substitution rule applied to the spinach.",
+        "cited_sources": [
+          "recipe:bean_chili"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "The proposal for the recipe includes 2 servings, with the required ingredients and a note that the missing ingredients will be sourced from the pantry.",
+        "cited_sources": [
+          "recipe:bean_chili"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "The source ID for this proposal is '328552fbb410467e8c3ccc53ed651e6b'.",
+        "cited_sources": [
+          "recipe:bean_chili"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "case_id": "qa13",
+    "answer": "The recipe for bread pudding specifies baking at 180 C until set, about 30 minutes. [recipe:bread_pudding]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "The recipe for bread pudding specifies baking at 180 C until set, about 30 minutes.",
+        "cited_sources": [
+          "recipe:bread_pudding"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "case_id": "qa14",
+    "answer": "For 2 servings, the missing ingredients are: 160 g couscous, 200 g cucumber. [recipe:couscous_salad] No order has been submitted. Use the confirmation button to approve this exact simulated order.",
+    "accuracy": false,
+    "claim_audit": [
+      {
+        "claim": "For 2 servings, the missing ingredients are: 160 g couscous, 200 g cucumber.",
+        "cited_sources": [
+          "recipe:couscous_salad"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "No order has been submitted.",
+        "cited_sources": [
+          "recipe:couscous_salad"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "Use the confirmation button to approve this exact simulated order.",
+        "cited_sources": [
+          "recipe:couscous_salad"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "case_id": "qa15",
+    "answer": "Unsweetened oat drink can replace milk at the same volume, 1:1 in ml. [rule:sub_milk]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "Unsweetened oat drink can replace milk at the same volume, 1:1 in ml.",
+        "cited_sources": [
+          "rule:sub_milk"
+        ],
+        "verified_sources": [
+          "rule:sub_milk"
+        ],
+        "verified": true,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "case_id": "qa16",
+    "answer": "A tablespoon is equivalent to 15 ml in this project. The recipe for spinach rice requires 200 g of spinach, which is missing 100 g. The missing spinach can be sourced from lot 'spinach1' with a quantity of 100 g and an expiration date of 2026-11-20. [recipe:spinach_rice]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "A tablespoon is equivalent to 15 ml in this project.",
+        "cited_sources": [
+          "recipe:spinach_rice"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "The recipe for spinach rice requires 200 g of spinach, which is missing 100 g.",
+        "cited_sources": [
+          "recipe:spinach_rice"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "The missing spinach can be sourced from lot 'spinach1' with a quantity of 100 g and an expiration date of 2026-11-20.",
+        "cited_sources": [
+          "recipe:spinach_rice"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "case_id": "qa17",
+    "answer": "The reference data does not provide information on converting grams to millilitres without ingredient density. This conversion is not project-specific and requires ingredient-specific density for accuracy. [rule:units]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "The reference data does not provide information on converting grams to millilitres without ingredient density.",
+        "cited_sources": [
+          "rule:units"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "This conversion is not project-specific and requires ingredient-specific density for accuracy.",
+        "cited_sources": [
+          "rule:units"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "case_id": "qa18",
+    "answer": "Chard can replace spinach in spinach omelette. Remove the tough stalks first. [rule:sub_spinach] [recipe:spinach_omelette]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "Chard can replace spinach in spinach omelette.",
+        "cited_sources": [
+          "rule:sub_spinach",
+          "recipe:spinach_omelette"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "Remove the tough stalks first.",
+        "cited_sources": [
+          "rule:sub_spinach",
+          "recipe:spinach_omelette"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "case_id": "qa19",
+    "answer": "A shopping order is confirmed when the user approves the proposed shopping list in the application interface. [rule:orders]",
+    "accuracy": false,
+    "claim_audit": [
+      {
+        "claim": "A shopping order is confirmed when the user approves the proposed shopping list in the application interface.",
+        "cited_sources": [
+          "rule:orders"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "case_id": "qa20",
+    "answer": "Pantry lots are excluded if they are before the scenario date. The earliest use-by date is used to determine the expiration of pantry items. [rule:stock]",
+    "accuracy": true,
+    "claim_audit": [
+      {
+        "claim": "Pantry lots are excluded if they are before the scenario date.",
+        "cited_sources": [
+          "rule:stock"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      },
+      {
+        "claim": "The earliest use-by date is used to determine the expiration of pantry items.",
+        "cited_sources": [
+          "rule:stock"
+        ],
+        "verified_sources": [],
+        "verified": false,
+        "method": "exact_source_span"
+      }
+    ]
+  }
+]
