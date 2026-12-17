@@ -1,5 +1,7 @@
 # Comprendre et présenter le projet
 
+> Support historique de compréhension v1.1 ; aucune présentation orale n'est prévue. Pour l'extension active, consulter AMELIORATIONS_V1_2.md et le rapport révisé. L'essai hybride décrit plus bas est archivé et n'est pas le niveau 3 courant.
+
 ## Le message principal
 
 Nous comparons quatre systèmes avec le même modèle et les mêmes scénarios. Le RAG apporte les connaissances du corpus. Les outils apportent un état vérifiable et des calculs exacts. La confirmation reste contrôlée par l’application. Une technique supplémentaire n’a d’intérêt que si les mesures montrent son apport ; l’absence de gain de l’hybride doit être expliquée honnêtement.

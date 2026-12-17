@@ -126,7 +126,7 @@ def main():
     manifest['settings']={k:setting(k,v) for k,v in [('MAX_STEPS','7'),('MAX_TOTAL_TOKENS','60000'),('MAX_OUTPUT_TOKENS','400')]}
     manifest['temperature']=0.2
     manifest['rubric']='v2: relational/negation-aware rules; visible denial; exact-span claim verification (conservative lower bound); visible clarification/refusal; exact task/recommendation state.'
-    manifest['extension']='Explicit evidence/action plan then deterministic execution; dense retrieval at all grounded levels.'
+    manifest['extension']='Adaptive DAG planning, independent read waves and bounded replanning; N2 comparison uses sequential ReAct with the same capabilities and validators.'
     raw=out/'raw.jsonl'
     rows=[]
     if args.resume and raw.exists():

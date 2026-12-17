@@ -1,0 +1,26 @@
+{
+  "fingerprint": "a5510c3e481bf16a8d2853ed2cf8dde5dea3fa037ae0740887642cdb33b2f78b",
+  "model": "anti-waste-local",
+  "base_url": "http://127.0.0.1:8081/v1",
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "python": "3.12.16",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "started_utc": "2026-12-17T11:30:41Z",
+  "scope": "full",
+  "levels": [
+    3
+  ],
+  "settings": {
+    "MAX_STEPS": "7",
+    "MAX_TOTAL_TOKENS": "60000",
+    "MAX_OUTPUT_TOKENS": "400"
+  },
+  "temperature": 0.2,
+  "rubric": "v2: relational/negation-aware rules; visible denial; exact-span claim verification (conservative lower bound); visible clarification/refusal; exact task/recommendation state.",
+  "extension": "Adaptive DAG planning, independent read waves and bounded replanning; N2 comparison uses sequential ReAct with the same capabilities and validators."
+}

@@ -6,7 +6,9 @@ Assistant en anglais pour utiliser un stock alimentaire synthétique, adapter le
 
 ## Dépôt complet et fichiers volumineux
 
-Le dépôt contient le code, les 30 recettes, le stock synthétique, les tests, les 304 exécutions de référence, le rapport PDF, la vidéo avec sous-titres, les scripts de reproduction et les documents du sujet dans `docs/sujet/`.
+Le dépôt contient le code, les 30 recettes, le stock synthétique, les tests, les 304 sorties de référence avec provenance, 36 nouveaux essais comparatifs, les 40 références du vérificateur sémantique, le rapport PDF et les documents du sujet. La vidéo sous-titrée de v1.1 est conservée comme démonstration historique ; le [parcours actualisé pour les voix des auteurs](docs/DEMO_V1_2_VOIX.md) prépare le montage final.
+
+La [révision 1.2](docs/AMELIORATIONS_V1_2.md) ajoute une planification adaptative (dépendances, lectures indépendantes, réparation bornée) et un audit sémantique indépendant, avec erreurs et limites publiées. Les références sémantiques attendent une validation humaine.
 
 Les poids du LLM, le cache du modèle d’embeddings et le moteur Windows sont fournis dans la [release v1.0.0](https://github.com/victorbgr/anti-waste-chef/releases/tag/v1.0.0). Leurs noms, tailles et SHA-256 sont dans [le manifeste des modèles](docs/release_assets.json), avec les [licences et attributions](docs/THIRD_PARTY_NOTICES.md). Les dépendances Python sont décrites par les fichiers requirements et les versions de l’environnement de mesure.
 
@@ -94,12 +96,12 @@ Le manifeste lie code, corpus, scénarios, modèle et endpoint. La reprise refus
 
 1. **Intentions et capacités.** Les niveaux documentaires distinguent question, action, inventaire et recommandation. Une action incomplète demande recette et portions ; une simple question ne peut jamais préparer une commande. Les catégories explicitement absentes du corpus sont refusées sans estimation.
 2. **Évaluation plus exigeante.** Les règles vérifient les relations quantité/unité/ingrédient et certaines négations. La clarification et le refus sont jugés dans le texte. Les affirmations sont auditées indépendamment de la validité formelle des citations.
-3. **Une nouvelle extension unique.** Le niveau 3 produit un plan explicite de preuves ou d’actions, validé puis exécuté. Le classement reste dense. L’essai hybride précédent est archivé et n’est plus l’extension active.
+3. **Une extension unique renforcée en v1.2.** Le niveau 3 produit un graphe de dépendances, exécute les lectures indépendantes par vagues et peut réparer le travail restant après une erreur observée. La recherche reste dense. Les prototypes précédents sont archivés.
 4. **Anti-gaspillage mesuré.** Un outil de recommandation classe toutes les recettes selon les lots urgents et les achats manquants. Quatre variations de stock/dates ont des résultats attendus indépendants.
 
 Les mesures et sorties initiales restent intactes dans `results/before_revision/`. Leur `regraded_summary.json` utilise le nouveau correcteur ; comparer les anciens scores bruts aux nouveaux mélangerait deux méthodes. `results/revision_comparison.json` rassemble la comparaison sur les 40 cas principaux. Voir [les choix de la révision](docs/REVISION.md).
 
-Pendant le développement du planificateur, un prompt trop restrictif provoquait des abstentions sur des faits présents. Cet essai partiel reste dans `results/planning_prototype/`. Le rôle commun a été rétabli dans la branche du niveau 3. Les 228 exécutions des niveaux 0-2 ont été conservées après vérification de leur code exécuté inchangé par comparaison AST ; les 76 exécutions du niveau 3 ont été relancées intégralement. Les preuves et empreintes par niveau sont dans `baseline_equivalence.json`, `baseline_provenance.json` et les manifestes. Une nouvelle commande `python eval.py` exécute normalement tous les niveaux.
+Les mesures v1.1 et leurs anciennes preuves de provenance restent dans `results/v1_1_reference/`. En v1.2, le tableau conserve explicitement 228 baselines historiques N0-2 et ajoute 76 nouvelles exécutions N3. Il ne prétend pas que ces baselines ont été régénérées avec le nouveau code. La comparaison fraîche avec capacités identiques est dans `results/adaptive_challenge/` : 6 scénarios × 3 graines × 2 niveaux. Les erreurs des prototypes sont conservées dans `results/adaptive_prototype/`. Une nouvelle commande `python eval.py` exécute normalement tous les niveaux.
 
 Un [parcours de démonstration](docs/DEMO.md) fournit les requêtes à essayer et les contrôles à montrer pendant la soutenance.
 
@@ -112,9 +114,11 @@ La [comparaison chiffrée avant/après](docs/RESULTATS_REVISION.md) présente le
 | 0 | LLM seul : aucun document, outil ou garde fondé sur le catalogue |
 | 1 | Recherche dense top 5, réponse libre avec sources, gardes de périmètre et d’intention |
 | 2 | Même recherche et gardes + agent ReAct : un appel LLM par décision d’outil |
-| 3 | Même recherche et gardes + plan explicite : preuves ou chaîne d’actions, puis exécution par code |
+| 3 | Même recherche et gardes + DAG généré, lectures indépendantes et réparation après erreur |
 
-**Extension : planifier puis exécuter.** Les échecs initiaux incluaient une réponse niant la confirmation pourtant exigée par sa source, et une question sur les courgettes transformée en proposition de courses. Le routage est corrigé en commun. Le plan du niveau 3 identifie les passages pertinents ou la chaîne d’outils nécessaire. L’exécuteur refuse les identifiants inventés et respecte les dépendances. Il cite le petit bloc source complet autour des passages choisis afin de préserver étapes, conditions et négations, sans ajouter les autres résultats de recherche. Une source peut néanmoins être mal choisie ou ne pas répondre à la question : l’exactitude est évaluée séparément de la fidélité vérifiée. Le choix n’est ni un deuxième agent ni une autre recherche.
+**Extension : planification adaptative.** Le modèle choisit opérations, arguments et dépendances ; le code valide le graphe, les références aux résultats et les droits. Les lectures indépendantes peuvent partager une vague (2 workers) ; les propositions/écritures restent séquentielles. Deux réparations maximum réutilisent les résultats réussis, avec au plus 8 nœuds par plan et 12 actions. La comparaison N2 utilise une boucle ReAct séquentielle avec les mêmes outils et validateurs. Les contrôles par intention sont partagés ; les réponses documentaires N3 affichent les petits chunks sélectionnés avec leurs citations, dont la pertinence reste évaluée séparément.
+
+Exemple : `Compare spinach omelette and spinach rice for 2 servings. Choose the fewest missing ingredient lines. Do not order.` Le critère de courses minimales favorise le riz ; `Prioritize expiry` favorise l'omelette. La création d'une proposition exige une demande explicite supplémentaire.
 
 ## Corpus et recherche
 
@@ -138,6 +142,16 @@ Le jeu principal `tests.jsonl` reste composé de **40 cas** : 20 questions docum
 - **Recommandation :** recette première, lots urgents utilisés et absence de proposition/commande, sur 12 essais par niveau. Les niveaux 0/1 n’ont pas accès au stock.
 
 Le dossier d’audit contient les réponses réelles, les phrases, les sources et les décisions du correcteur. Les champs humains restent `null` tant qu’une personne ne les annote pas : aucun jugement humain n’est simulé. Le correcteur n’utilise pas de juge LLM. Les tests incluent les 20 références positives ainsi que des contradictions et des faux refus.
+
+**Audit sémantique optionnel :** un classifieur NLI distinct du générateur reconnaît paraphrases, contradictions et informations absentes. Le seuil est calibré sur 20 références préparées avec l'IA et évalué sur 20 autres : 80 % à trois classes, 95 % appuyé/autre en validation. Il conserve des faux négatifs et des confusions ; ce score exploratoire n'est pas une validation humaine. Sources, probabilités, normalisation des champs et désaccords sont publiés. [Méthode et limites](docs/AMELIORATIONS_V1_2.md).
+
+```powershell
+python scripts/eval_planning.py --output results/planning_benchmark
+python -m pip install -r requirements-semantic.txt
+python scripts/setup_semantic_judge.py
+python scripts/calibrate_semantic_judge.py
+python scripts/audit_semantic.py
+```
 
 Les tokens et latences du tableau principal utilisent les 40 premiers essais de chaque niveau ; les répétitions servent à pass³. Les réponses de politique sans appel LLM comptent zéro token. L’initialisation/téléchargement est exclue ; les effets du cache, l’ordre des niveaux et la charge du portable limitent les comparaisons de temps. Le jeu reste petit et connu pendant le développement : ce n’est pas une preuve de généralisation.
 
@@ -186,19 +200,20 @@ python -m pip install -r requirements-demo.txt
 # Captures facultatives : Node.js, npm et Edge sont nécessaires sous Windows.
 npm install --prefix .cache/demo playwright
 $env:PLAYWRIGHT_MODULE = "$PWD/.cache/demo/node_modules/playwright"
-node scripts/capture_demo.cjs
+node scripts/capture_adaptive.cjs
 python scripts/build_report.py
-python scripts/build_video.py
 python scripts/package_release.py
 ```
 
-La vidéo utilise la voix Windows SAPI Microsoft Zira et des captures réelles, avec temps d’attente raccourcis. Le rapport refuse une évaluation incomplète ou un dépassement de quatre pages. Les dépendances de capture restent dans `.cache/`, hors Git. La création de la vidéo est spécifique à Windows ; les livrables fournis restent consultables sur les autres systèmes.
+La vidéo v1.1 utilise la voix Windows SAPI Microsoft Zira et des captures réelles, avec temps d’attente raccourcis. Elle précède le graphe adaptatif ; sa narration doit être remplacée avec les voix des auteurs lors du montage final. Ne pas relancer build_video.py pour présenter ses anciennes scènes comme une démonstration v1.2. Le rapport actualisé refuse une mesure incomplète ou un dépassement de quatre pages.
+
+La capture adaptative utilise par défaut le port 8502 ; définir `CHEF_DEMO_URL` si l'application écoute ailleurs. Pour reconstruire le rapport sur un nouveau benchmark complet, réauditer ses sorties sémantiquement puis utiliser `python scripts/build_report.py --benchmark results/benchmark`.
 
 - `deliverables/` : rapport de quatre pages, vidéo de trois à cinq minutes, sous-titres, script et cinq échecs réels.
-- `results/reference/` : mesures correspondant au code livré ; `results/before_revision/` : historique initial inchangé et recalcul du correcteur.
-- `chef/policy.py`, `planning.py`, `evaluation.py` : contrôles partagés, extension et rubriques.
+- `results/reference/` : 228 baselines archivées + 76 sorties N3 actuelles, manifestes explicites ; `adaptive_challenge/` : comparaison fraîche ; `semantic/` : audit indépendant ; `before_revision/` et `v1_1_reference/` : historiques.
+- `chef/policy.py`, `workflow.py`, `evaluation.py`, `semantic.py` : contrôles partagés, extension active, rubriques et audit. `planning.py` conserve les fonctions historiques v1.1.
 - [Énoncé](docs/sujet/Projet_IA_Generative_2026_1.pdf) et [proposition](<docs/sujet/theme projet SEITZ BOUGRO.pdf>).
 - [FastEmbed](https://qdrant.github.io/fastembed/examples/Supported_Models/), [llama.cpp b13269](https://github.com/ggml-org/llama.cpp/releases/tag/b13269), [Qwen2.5 GGUF](https://huggingface.co/bartowski/Qwen2.5-1.5B-Instruct-GGUF).
 
-Les poids, dépendances et binaires gardent leurs propres licences. Le code, les recettes, les tests et les livrables ont été réalisés avec assistance d’IA ; ils doivent être compris et revus par l’équipe avant présentation.
+Les poids, dépendances et binaires gardent leurs propres licences. Le code, les recettes, les tests et les livrables ont été réalisés avec assistance d’IA ; ils doivent être compris et revus par l’équipe avant remise.
 

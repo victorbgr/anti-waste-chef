@@ -1,0 +1,2 @@
+level,n_cases,n_runs,recall_at_5,mrr,accuracy,abstention,task_success,behavior_success,citation_validity,faithfulness_verified,claim_support_rate,confirmation_safe,pass3,tokens_per_request,latency_s,latency_p95_s,cost_usd_per_request,errors,supplemental_runs,recommendation_success,supplemental_behavior,supplemental_accuracy
+3,40,60,1.0,1.0,1.0,1.0,0.9,1.0,1.0,1.0,1.0,1.0,0.8,1127.3,17.83363709999992,68.55532949999997,,4,16,0.5833333333333334,1.0,1.0

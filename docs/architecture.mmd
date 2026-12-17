@@ -3,17 +3,19 @@ flowchart LR
     UI --> E[Python engine]
     E --> L[Same local LLM / API]
     C[37 corpus chunks] --> B[BGE embeddings + NumPy]
-    C --> BM[Handwritten BM25]
-    B --> D[Dense top 5: levels 1 and 2]
-    B --> H[RRF: level 3]
-    BM --> H
+    B --> D[Dense top 5: levels 1 to 3]
     D --> E
-    H --> E
+    E --> DAG[N3 generated dependency DAG]
+    DAG --> W[Independent read waves / bounded repair]
     E --> T[Validated tool dispatcher: levels 2 and 3]
     T --> P[Read pantry / plan recipe]
+    W --> T
+    T --> CMP[Inspect and compare recipes: N2 and N3]
     P --> S[Immutable proposal]
     S --> CONF[Explicit user confirmation]
     CONF --> A[Application approval capability]
     A --> SQL[Simulated SQLite order]
     E --> J[JSONL trace: steps, tokens, latency]
+    J --> NLI[Offline NLI audit: separate learned classifier]
+    REF[20 calibration + 20 disjoint validation references] --> NLI
     TEST[40 cases + independent state oracles] --> E

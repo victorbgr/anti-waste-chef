@@ -95,31 +95,6 @@ def test_contextually_sufficient_short_answers_and_plural_units(case_id,text):
 def test_opposite_meaning_is_not_a_positive_keyword_hit(case_id,text):
     assert not correct({'id':case_id},text)
 
-def test_plan_executes_dependencies_once_without_approving():
-    t=Tools()
-    model=ScriptedLLM([json.dumps({'type':'plan','steps':['read_pantry','plan_recipe','submit_order']})])
-    r=Engine(DummyRetrieval(),model).run('Plan tomato pasta for 4 servings and submit for my confirmation.',3,t)
-    assert r['behavior']=='confirmation' and r['status']=='ok'
-    assert [s['tool'] for s in r['steps'] if 'tool' in s]==['read_pantry','plan_recipe','submit_order']
-    assert sum('raw' in s for s in r['steps'])==1
-    assert r['total_tokens']==20 and not t.orders() and not t.approved
-    assert {x['name']:x['quantity'] for x in t.proposals[r['pending_proposal']]['payload']['missing']}=={'pasta':250,'tomato':300}
-    t.close()
-
-def test_invalid_action_plan_is_returned_for_repair_before_any_action():
-    t=Tools()
-    class Planner(ScriptedLLM):
-        def complete(self,messages,seed=42,schema=None):
-            if len(messages)>3:
-                assert 'Invalid plan' in messages[-1]['content']
-                assert not t.proposals and not t.orders()
-            return super().complete(messages,seed=seed,schema=schema)
-    model=Planner([json.dumps({'type':'plan','steps':['read_pantry','approve','submit_order']}),
-                   json.dumps({'type':'plan','steps':['read_pantry','plan_recipe','submit_order']})])
-    r=Engine(DummyRetrieval(),model).run('Plan tomato pasta for 4 servings.',3,t)
-    assert r['behavior']=='confirmation' and 'protocol_error' in r['steps'][0]
-    assert not t.orders();t.close()
-
 def test_evidence_keeps_later_method_steps_and_conditions():
     docs=[{'id':'recipe:soup','text':'Chop vegetables. Simmer for 20 minutes and blend. Do not use expired ingredients.'},
           {'id':'recipe:other','text':'Unrelated recipe.'}]

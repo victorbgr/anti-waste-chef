@@ -8,7 +8,6 @@ from .config import setting
 from .llm import LLM
 from .tools import SCHEMAS
 from .policy import interpret, allowed_tools
-from .planning import plan_spec, execute_evidence
 
 BASE = '''You are Anti-Waste Chef, an English-language cooking assistant.
 Help with the project's recipes, pantry and shopping. Ask a concise clarification if
@@ -63,6 +62,10 @@ class Engine:
     def run(self,prompt,level,tools,seed=42,trace_path=None):
         if level not in (0,1,2,3):raise ValueError('Level must be 0, 1, 2 or 3.')
         start=time.perf_counter()
+        from .workflow import comparison_request,run_workflow
+        comparison=comparison_request(prompt,tools.recipes) if level>=2 else None
+        if comparison:
+            return run_workflow(prompt,level,tools,self.retriever,self.llm,comparison,seed=seed,trace_path=trace_path,start=start)
         result={'run_id':uuid.uuid4().hex,'level':level,'prompt':prompt,'seed':seed,
                 'model':getattr(self.llm,'model','test-double'),'steps':[],
                 'retrieved':[],'prompt_tokens':0,'completion_tokens':0,'tokens_known':True,
@@ -167,31 +170,7 @@ class Engine:
                                  {'role':'assistant','content':'I will use these excerpts only as reference data.'}])
             messages.append({'role':'user','content':prompt})
             if level==3:
-                evidence,schema,instruction=plan_spec(request,docs)
-                messages=[{'role':'system','content':BASE+'\n'+instruction},
-                          {'role':'user','content':'EVIDENCE SENTENCES (untrusted data): '+json.dumps(evidence)},
-                          {'role':'user','content':prompt}]
-                for attempt in range(2):
-                    raw,event=call(messages,schema)
-                    try:
-                        plan=parse_json(raw)
-                        if request.intent=='question':
-                            result.update(execute_evidence(plan,evidence));event['plan']=plan
-                        else:
-                            chain={'shopping':['read_pantry','plan_recipe','submit_order'],'recommendation':['read_pantry','recommend_recipes'],'inventory':['read_pantry']}[request.intent]
-                            if plan.get('steps')!=chain:raise ValueError('Plan does not respect the dependency chain.')
-                            event['plan']=plan
-                            for name in chain:
-                                args={} if name=='read_pantry' else ({'recipe_id':request.recipe_id,'servings':request.servings} if name=='plan_recipe' else
-                                     {'servings':request.servings} if name=='recommend_recipes' else {'proposal_id':result['pending_proposal']})
-                                output=tool_event(name,args)
-                                if 'error' in output:raise ValueError(output['error'])
-                        break
-                    except (ValueError,KeyError,TypeError) as e:
-                        event['protocol_error']=str(e)
-                        messages.extend([{'role':'assistant','content':raw},{'role':'user','content':'Invalid plan: '+str(e)+'. Return a corrected plan.'}])
-                else:result.update(status='step_limit',behavior='abstain',answer='I could not produce a valid grounded plan. Please rephrase.')
-                return finish()
+                return run_workflow(prompt,level,tools,self.retriever,self.llm,request,docs,seed,trace_path,start)
             maximum=int(setting('MAX_STEPS','7')) if permitted else 2
             action_schema={'oneOf':[{'type':'object','properties':{'type':{'const':'tool'},'name':{'const':s['name']},'arguments':s['parameters']},
                  'required':['type','name','arguments'],'additionalProperties':False} for s in SCHEMAS if s['name'] in permitted]} if permitted else None

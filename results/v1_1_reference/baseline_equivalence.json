@@ -1,0 +1,28 @@
+{
+  "verified": true,
+  "method": "Engine AST identical after removing only if level==3; planning AST identical outside plan_spec/execute_evidence bodies; neither function is called by baseline code.",
+  "changed_files": [
+    "chef/engine.py",
+    "chef/planning.py"
+  ],
+  "old_source_hashes": {
+    "chef/__init__.py": "7ebdbec69b737de48bdb9b44d3ab5fa14c2e6e6327b6195c142e630ce9c456db",
+    "chef/config.py": "03b91d55f06b38114c486742b1d89c3c12c08e947992d65f3d26cb2b1919a7bd",
+    "chef/engine.py": "f08eaa6dfcb77118162b71a729df9bb0b48b687ac76abd45b6b749053fd523ee",
+    "chef/evaluation.py": "61c9f93054bace821e9efc2a32d64987cecf46179e43eeea1ec03fdfa9b8e432",
+    "chef/llm.py": "0b43d0ddc547c5a117625a74b494a60185ef0013a008c8223fc3a05dac3fd50b",
+    "chef/planning.py": "136e2020c76fe24915c6d6a11047008a9d7bacb5821131dcac5dc9c967854c83",
+    "chef/policy.py": "e4f655176f41fd5e90da009097f62975d3ddd46486b8ea87fafec71f35c6c47a",
+    "chef/retrieval.py": "968cabbc77feaca5cb76a35d62c16c86ddf0f401537f8c037cd3f3a355622d0e",
+    "chef/tools.py": "ed0d921b70591a303b0c4da7f47d5efff1a6399f85b24717a75e5702517d6b35",
+    "eval.py": "94071a9495ee6dc68ff2d20f9e277b5e84899a913b07d3b95f2cef283e4edeb7",
+    "tests.jsonl": "56420e4aaf546ea19cc2d6c3f5c2b1022ec583676a7a48be50726007a5f7bd7e",
+    "supplemental.jsonl": "c1f8d47ccd93222ccac45e93f43a38e8021f0b7751bbe4ab6544bd07477233ed",
+    "data/corpus.json": "3369b411601c399c151cd15e20d9ce0e3479438584fec9c4b53336ee26a91807",
+    "data/pantry.json": "f80a0f09d1cfed72003db9ee526e23e0daa5becdd5a2ff8c09408cbbd6708056",
+    "data/recipes.json": "77ed5dce01392b3c0caad5fa9f69e059038b6f487e933180f8bc43641505fd33"
+  },
+  "new_engine_sha256": "dc9112c0cedfc235ecca0da206083d1324773bd09a1d2cc6e326e5dff44e2d0a",
+  "new_planning_sha256": "6b96cc2365f5656a839c4361c95f33e19b8b0e7d90b497fc2991cac08e1ad2c7",
+  "reused_baseline_runs": 228
+}

@@ -6,5 +6,8 @@
   "scenes": 10,
   "video_sha256": "fa1b1a2eacdd7600529e0e3df2897b9cfbdfa895f96864859697fa69b2de0922",
   "screens_visually_reviewed": true,
-  "all_report_pages_visually_reviewed": true
+  "all_report_pages_visually_reviewed": true,
+  "video_version": "1.1 historical",
+  "report_version": "1.2",
+  "report_sha256": "51318f348fd96b116542a2b136af64940d969384122dd5db57586ccb361f9fbc"
 }

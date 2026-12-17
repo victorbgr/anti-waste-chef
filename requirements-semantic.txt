@@ -1,0 +1,4 @@
+# Optional independent evaluator. Generation and unit tests need only requirements.txt.
+onnxruntime>=1.20,<2
+tokenizers>=0.21,<1
+truststore>=0.10,<1

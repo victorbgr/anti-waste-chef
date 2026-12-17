@@ -1,0 +1,26 @@
+{
+  "fingerprint": "3d950eba7fec9b849befa910901a88c69f47c2649ceb5dd6a447173daaed6c0c",
+  "trials": 3,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "model": "anti-waste-local",
+  "base_url": "http://127.0.0.1:8081/v1",
+  "temperature": 0.2,
+  "settings": {
+    "MAX_TOTAL_TOKENS": "60000"
+  },
+  "limits": {
+    "N2_sequential_turns": 10,
+    "N2_output_tokens_per_turn": 400,
+    "N3_plan_attempts": 3,
+    "N3_output_tokens_per_plan": 1100,
+    "total_actions": 12,
+    "read_workers": 2
+  },
+  "protocol": "6 fixed scenarios: urgency/missing_lines, read-only/proposal, declared identical one-shot fault. Same tools/validation for N2 sequential ReAct and N3 adaptive DAG.",
+  "limitations": "Exploratory developer-authored challenge, two recipes in a small synthetic pantry; not a general benchmark.",
+  "started_utc": "2026-12-17T12:07:09Z"
+}

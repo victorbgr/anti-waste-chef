@@ -1,5 +1,7 @@
 # Résultats de la révision
 
+> Comparaison historique v1.1. Pour v1.2, consulter [AMELIORATIONS_V1_2.md](AMELIORATIONS_V1_2.md), `results/reference/manifest.json`, `results/adaptive_challenge/` et `results/semantic/`.
+
 Scores principaux sur les mêmes 40 cas. La colonne initiale est recalculée avec le correcteur final : elle ne reprend pas les anciennes rubriques. Les 8 cas supplémentaires restent séparés.
 
 | Mesure | N2 initial, recalculé | N2 corrigé | N3 plan puis exécution |

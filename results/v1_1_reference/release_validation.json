@@ -1,0 +1,19 @@
+{
+  "runs": 240,
+  "unique_cases": 40,
+  "levels": 4,
+  "task_trials_per_level": 30,
+  "source_fingerprint_matches": true,
+  "unapproved_orders": 0,
+  "report_pages": 4,
+  "unit_tests_passed": 22,
+  "test_log": "results/unit_tests.txt",
+  "video_duration_s": 258.06,
+  "video_decode_passed": true,
+  "video_has_h264_and_aac": true,
+  "real_capture_scenes": 9,
+  "extracted_archive_tests_passed": 22,
+  "archive_source_fingerprint_matches": true,
+  "archive_reference_separate": true,
+  "eval_cli_help_works": true
+}

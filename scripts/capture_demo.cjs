@@ -16,7 +16,7 @@ const path=require('node:path');
  await page.getByRole('button',{name:'Start a new session',exact:true}).waitFor();
  if(process.argv.includes('--plan-only')) {
   await page.getByRole('combobox').first().click();
-  await page.getByRole('option',{name:'3 · Plan then execute',exact:true}).click();
+  await page.getByRole('option',{name:'3 · Adaptive planner',exact:true}).click();
   await page.getByRole('textbox',{name:'Your request',exact:true}).fill('How much pasta in the tomato pasta recipe for two servings?');
   await page.getByRole('button',{name:'Ask the chef',exact:true}).click();
   await page.getByText('Execution plan',{exact:true}).first().waitFor({timeout:180000});
@@ -79,7 +79,7 @@ const path=require('node:path');
  await page.screenshot({path:path.join(out,'08_order.png')});
  await page.getByRole('tab',{name:'Assistant',exact:true}).click();
  await page.getByRole('combobox').first().click();
- await page.getByRole('option',{name:'3 · Plan then execute',exact:true}).click();
+ await page.getByRole('option',{name:'3 · Adaptive planner',exact:true}).click();
  await page.getByRole('textbox',{name:'Your request',exact:true}).fill('Suggest a recipe for 2 servings to use up my pantry, prioritizing soon-expiring products. Do not prepare an order.');
  await page.getByRole('button',{name:'Ask the chef',exact:true}).click();
  await page.getByText('Latency',{exact:true}).nth(3).waitFor({timeout:180000});

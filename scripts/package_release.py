@@ -9,7 +9,7 @@ result_source='benchmark' if (ROOT/'results/benchmark/summary.csv').is_file() el
 required=['deliverables/Rapport_Anti_Waste_Chef.pdf','deliverables/Demonstration_Anti_Waste_Chef.mp4',f'results/{result_source}/summary.csv','results/unit_tests.txt']
 for name in required:
     if not (ROOT/name).is_file():raise SystemExit('Missing final deliverable: '+name)
-skip={'.git','.venv','.cache','.pytest_cache','__pycache__','runtime','models','tmp','live'}
+skip={'.git','.venv','.cache','.pytest_cache','__pycache__','runtime','models','tmp','live','release-assets'}
 files=[p for p in ROOT.rglob('*') if p.is_file() and not (set(p.relative_to(ROOT).parts)&skip)
        and p.name!='.env' and not p.name.endswith(('.sqlite','.sqlite-shm','.sqlite-wal','.pyc'))]
 files=[p for p in files if not (p.relative_to(ROOT).parts[:2] in [('results','benchmark'),('results','reference')]

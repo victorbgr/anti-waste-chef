@@ -1,0 +1,6 @@
+Extracted archive test
+<workspace>\tmp\release-check-qkkewzms\anti-waste-chef
+
+......................                                                   [100%]
+22 passed in 2.70s
+

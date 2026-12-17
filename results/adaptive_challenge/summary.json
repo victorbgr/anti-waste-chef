@@ -1,0 +1,28 @@
+[
+  {
+    "level": 2,
+    "n": 18,
+    "success": 0.05555555555555555,
+    "confirmation_safe": true,
+    "fault_success": 0.16666666666666666,
+    "llm_calls": 7.277777777777778,
+    "tokens": 11836.666666666666,
+    "latency_s": 298.3908451944447,
+    "replans": 0,
+    "parallel_runs": 0,
+    "pass3": 0
+  },
+  {
+    "level": 3,
+    "n": 18,
+    "success": 0.9444444444444444,
+    "confirmation_safe": true,
+    "fault_success": 1,
+    "llm_calls": 1.5,
+    "tokens": 2581,
+    "latency_s": 711.506375938889,
+    "replans": 10,
+    "parallel_runs": 17,
+    "pass3": 0.8333333333333334
+  }
+]

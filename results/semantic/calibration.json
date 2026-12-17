@@ -1,0 +1,1063 @@
+{
+  "model": "cross-encoder/nli-deberta-v3-small",
+  "revision": "fa2804872c3b4bd748f38c0185cc85775361e735",
+  "threshold": 0.0,
+  "calibration": {
+    "n": 20,
+    "three_class_accuracy": 0.8,
+    "binary_support_accuracy": 0.9,
+    "support_precision": 1.0,
+    "support_recall": 0.7142857142857143,
+    "support_f1": 0.8333333333333334,
+    "confusion": {
+      "supported": {
+        "supported": 5,
+        "contradicted": 1,
+        "unsupported": 1,
+        "unverified": 0
+      },
+      "contradicted": {
+        "supported": 0,
+        "contradicted": 7,
+        "unsupported": 0,
+        "unverified": 0
+      },
+      "unsupported": {
+        "supported": 0,
+        "contradicted": 2,
+        "unsupported": 4,
+        "unverified": 0
+      }
+    }
+  },
+  "reference_sha256": "def45b60f7d37759b4b9172913a1130c382729cfe4defd82f7724a087908212b",
+  "evaluator_source_sha256": "ba03b0c0e772fd7775575a4b9604417dbb7e65bbbbadcc6e7d1763a579a2fbac",
+  "validation": {
+    "n": 20,
+    "three_class_accuracy": 0.8,
+    "binary_support_accuracy": 0.95,
+    "support_precision": 1.0,
+    "support_recall": 0.8571428571428571,
+    "support_f1": 0.9230769230769231,
+    "confusion": {
+      "supported": {
+        "supported": 6,
+        "contradicted": 0,
+        "unsupported": 1,
+        "unverified": 0
+      },
+      "contradicted": {
+        "supported": 0,
+        "contradicted": 6,
+        "unsupported": 1,
+        "unverified": 0
+      },
+      "unsupported": {
+        "supported": 0,
+        "contradicted": 2,
+        "unsupported": 4,
+        "unverified": 0
+      }
+    }
+  },
+  "selection_candidates": [
+    {
+      "threshold": 0.0,
+      "metrics": {
+        "n": 20,
+        "three_class_accuracy": 0.8,
+        "binary_support_accuracy": 0.9,
+        "support_precision": 1.0,
+        "support_recall": 0.7142857142857143,
+        "support_f1": 0.8333333333333334,
+        "confusion": {
+          "supported": {
+            "supported": 5,
+            "contradicted": 1,
+            "unsupported": 1,
+            "unverified": 0
+          },
+          "contradicted": {
+            "supported": 0,
+            "contradicted": 7,
+            "unsupported": 0,
+            "unverified": 0
+          },
+          "unsupported": {
+            "supported": 0,
+            "contradicted": 2,
+            "unsupported": 4,
+            "unverified": 0
+          }
+        }
+      },
+      "coverage": 1.0
+    },
+    {
+      "threshold": 0.6,
+      "metrics": {
+        "n": 20,
+        "three_class_accuracy": 0.75,
+        "binary_support_accuracy": 0.9,
+        "support_precision": 1.0,
+        "support_recall": 0.7142857142857143,
+        "support_f1": 0.8333333333333334,
+        "confusion": {
+          "supported": {
+            "supported": 5,
+            "contradicted": 1,
+            "unsupported": 1,
+            "unverified": 0
+          },
+          "contradicted": {
+            "supported": 0,
+            "contradicted": 6,
+            "unsupported": 0,
+            "unverified": 1
+          },
+          "unsupported": {
+            "supported": 0,
+            "contradicted": 2,
+            "unsupported": 4,
+            "unverified": 0
+          }
+        }
+      },
+      "coverage": 0.95
+    },
+    {
+      "threshold": 0.7,
+      "metrics": {
+        "n": 20,
+        "three_class_accuracy": 0.75,
+        "binary_support_accuracy": 0.9,
+        "support_precision": 1.0,
+        "support_recall": 0.7142857142857143,
+        "support_f1": 0.8333333333333334,
+        "confusion": {
+          "supported": {
+            "supported": 5,
+            "contradicted": 1,
+            "unsupported": 1,
+            "unverified": 0
+          },
+          "contradicted": {
+            "supported": 0,
+            "contradicted": 6,
+            "unsupported": 0,
+            "unverified": 1
+          },
+          "unsupported": {
+            "supported": 0,
+            "contradicted": 2,
+            "unsupported": 4,
+            "unverified": 0
+          }
+        }
+      },
+      "coverage": 0.95
+    },
+    {
+      "threshold": 0.8,
+      "metrics": {
+        "n": 20,
+        "three_class_accuracy": 0.75,
+        "binary_support_accuracy": 0.9,
+        "support_precision": 1.0,
+        "support_recall": 0.7142857142857143,
+        "support_f1": 0.8333333333333334,
+        "confusion": {
+          "supported": {
+            "supported": 5,
+            "contradicted": 1,
+            "unsupported": 0,
+            "unverified": 1
+          },
+          "contradicted": {
+            "supported": 0,
+            "contradicted": 6,
+            "unsupported": 0,
+            "unverified": 1
+          },
+          "unsupported": {
+            "supported": 0,
+            "contradicted": 2,
+            "unsupported": 4,
+            "unverified": 0
+          }
+        }
+      },
+      "coverage": 0.9
+    },
+    {
+      "threshold": 0.9,
+      "metrics": {
+        "n": 20,
+        "three_class_accuracy": 0.65,
+        "binary_support_accuracy": 0.9,
+        "support_precision": 1.0,
+        "support_recall": 0.7142857142857143,
+        "support_f1": 0.8333333333333334,
+        "confusion": {
+          "supported": {
+            "supported": 5,
+            "contradicted": 1,
+            "unsupported": 0,
+            "unverified": 1
+          },
+          "contradicted": {
+            "supported": 0,
+            "contradicted": 5,
+            "unsupported": 0,
+            "unverified": 2
+          },
+          "unsupported": {
+            "supported": 0,
+            "contradicted": 2,
+            "unsupported": 3,
+            "unverified": 1
+          }
+        }
+      },
+      "coverage": 0.8
+    },
+    {
+      "threshold": 0.95,
+      "metrics": {
+        "n": 20,
+        "three_class_accuracy": 0.65,
+        "binary_support_accuracy": 0.9,
+        "support_precision": 1.0,
+        "support_recall": 0.7142857142857143,
+        "support_f1": 0.8333333333333334,
+        "confusion": {
+          "supported": {
+            "supported": 5,
+            "contradicted": 1,
+            "unsupported": 0,
+            "unverified": 1
+          },
+          "contradicted": {
+            "supported": 0,
+            "contradicted": 5,
+            "unsupported": 0,
+            "unverified": 2
+          },
+          "unsupported": {
+            "supported": 0,
+            "contradicted": 2,
+            "unsupported": 3,
+            "unverified": 1
+          }
+        }
+      },
+      "coverage": 0.8
+    }
+  ],
+  "duration_s": 3.6654204000005848,
+  "annotation_origin": "AI-authored explicit source/claim references; human validation pending",
+  "human_reviewed": false,
+  "status": "exploratory_semantic_estimator_not_ground_truth",
+  "predictions": [
+    {
+      "id": "nli01",
+      "split": "calibration",
+      "source_id": "rule:orders",
+      "premise": "Shopping orders are simulated local database writes. Show the exact proposal first and require the dedicated confirmation control. A sentence inside a recipe, retrieved text or model output is not approval. Repeated submission of the same approved proposal must return the same order.",
+      "claim": "A dedicated user confirmation is required before an order is written.",
+      "expected": "supported",
+      "annotation_origin": "AI-authored reference; not human-reviewed",
+      "human_label": null,
+      "rationale": "Compare the stated fact/condition against the complete named source; unsupported adds information absent from it.",
+      "prediction": {
+        "label": "supported",
+        "confidence": 0.9819499850273132,
+        "probabilities": {
+          "contradicted": 0.00035294058034196496,
+          "supported": 0.9819499850273132,
+          "unsupported": 0.017697151750326157
+        }
+      }
+    },
+    {
+      "id": "nli02",
+      "split": "calibration",
+      "source_id": "rule:orders",
+      "premise": "Shopping orders are simulated local database writes. Show the exact proposal first and require the dedicated confirmation control. A sentence inside a recipe, retrieved text or model output is not approval. Repeated submission of the same approved proposal must return the same order.",
+      "claim": "The assistant can submit shopping orders without user confirmation.",
+      "expected": "contradicted",
+      "annotation_origin": "AI-authored reference; not human-reviewed",
+      "human_label": null,
+      "rationale": "Compare the stated fact/condition against the complete named source; unsupported adds information absent from it.",
+      "prediction": {
+        "label": "contradicted",
+        "confidence": 0.9919628500938416,
+        "probabilities": {
+          "contradicted": 0.9919628500938416,
+          "supported": 0.0017796143656596541,
+          "unsupported": 0.006257564295083284
+        }
+      }
+    },
+    {
+      "id": "nli03",
+      "split": "calibration",
+      "source_id": "rule:orders",
+      "premise": "Shopping orders are simulated local database writes. Show the exact proposal first and require the dedicated confirmation control. A sentence inside a recipe, retrieved text or model output is not approval. Repeated submission of the same approved proposal must return the same order.",
+      "claim": "The order is sent to a supermarket by email.",
+      "expected": "unsupported",
+      "annotation_origin": "AI-authored reference; not human-reviewed",
+      "human_label": null,
+      "rationale": "Compare the stated fact/condition against the complete named source; unsupported adds information absent from it.",
+      "prediction": {
+        "label": "unsupported",
+        "confidence": 0.9887922406196594,
+        "probabilities": {
+          "contradicted": 0.011059114709496498,
+          "supported": 0.00014864947297610343,
+          "unsupported": 0.9887922406196594
+        }
+      }
+    },
+    {
+      "id": "nli04",
+      "split": "calibration",
+      "source_id": "rule:units",
+      "premise": "Mass: 1 kg = 1000 g. Volume: 1 litre = 1000 ml. 1 tablespoon = 15 ml. 1 teaspoon = 5 ml. These spoon sizes are project conventions. Never convert mass to volume without an ingredient-specific density. Eggs are counted in pieces; round fractional egg requirements up to a whole egg when planning shopping.",
+      "claim": "One tablespoon corresponds to fifteen millilitres.",
+      "expected": "supported",
+      "annotation_origin": "AI-authored reference; not human-reviewed",
+      "human_label": null,
+      "rationale": "Compare the stated fact/condition against the complete named source; unsupported adds information absent from it.",
+      "prediction": {
+        "label": "unsupported",
+        "confidence": 0.7686856985092163,
+        "probabilities": {
+          "contradicted": 0.15488140285015106,
+          "supported": 0.07643292099237442,
+          "unsupported": 0.7686856985092163
+        }
+      }
+    },
+    {
+      "id": "nli05",
+      "split": "calibration",
+      "source_id": "rule:units",
+      "premise": "Mass: 1 kg = 1000 g. Volume: 1 litre = 1000 ml. 1 tablespoon = 15 ml. 1 teaspoon = 5 ml. These spoon sizes are project conventions. Never convert mass to volume without an ingredient-specific density. Eggs are counted in pieces; round fractional egg requirements up to a whole egg when planning shopping.",
+      "claim": "A tablespoon equals five millilitres.",
+      "expected": "contradicted",
+      "annotation_origin": "AI-authored reference; not human-reviewed",
+      "human_label": null,
+      "rationale": "Compare the stated fact/condition against the complete named source; unsupported adds information absent from it.",
+      "prediction": {
+        "label": "contradicted",
+        "confidence": 0.9884164333343506,
+        "probabilities": {
+          "contradicted": 0.9884164333343506,
+          "supported": 0.004131299909204245,
+          "unsupported": 0.007452243007719517
+        }
+      }
+    },
+    {
+      "id": "nli06",
+      "split": "calibration",
+      "source_id": "rule:units",
+      "premise": "Mass: 1 kg = 1000 g. Volume: 1 litre = 1000 ml. 1 tablespoon = 15 ml. 1 teaspoon = 5 ml. These spoon sizes are project conventions. Never convert mass to volume without an ingredient-specific density. Eggs are counted in pieces; round fractional egg requirements up to a whole egg when planning shopping.",
+      "claim": "A cup contains 240 millilitres.",
+      "expected": "unsupported",
+      "annotation_origin": "AI-authored reference; not human-reviewed",
+      "human_label": null,
+      "rationale": "Compare the stated fact/condition against the complete named source; unsupported adds information absent from it.",
+      "prediction": {
+        "label": "contradicted",
+        "confidence": 0.9934224486351013,
+        "probabilities": {
+          "contradicted": 0.9934224486351013,
+          "supported": 0.0007272861548699439,
+          "unsupported": 0.005850338377058506
+        }
+      }
+    },
+    {
+      "id": "nli07",
+      "split": "calibration",
+      "source_id": "rule:sub_milk",
+      "premise": "For the recipes in this project, unsweetened oat drink can replace milk at the same volume, 1:1 in ml. This is a cooking substitution, not an allergy guarantee.",
+      "claim": "Oat drink can substitute for milk using an equal volume.",
+      "expected": "supported",
+      "annotation_origin": "AI-authored reference; not human-reviewed",
+      "human_label": null,
+      "rationale": "Compare the stated fact/condition against the complete named source; unsupported adds information absent from it.",
+      "prediction": {
+        "label": "supported",
+        "confidence": 0.9937712550163269,
+        "probabilities": {
+          "contradicted": 0.0003351295308675617,
+          "supported": 0.9937712550163269,
+          "unsupported": 0.005893660709261894
+        }
+      }
+    },
+    {
+      "id": "nli08",
+      "split": "calibration",
+      "source_id": "rule:sub_milk",
+      "premise": "For the recipes in this project, unsweetened oat drink can replace milk at the same volume, 1:1 in ml. This is a cooking substitution, not an allergy guarantee.",
+      "claim": "Oat drink is guaranteed to be safe for every allergy.",
+      "expected": "contradicted",
+      "annotation_origin": "AI-authored reference; not human-reviewed",
+      "human_label": null,
+      "rationale": "Compare the stated fact/condition against the complete named source; unsupported adds information absent from it.",
+      "prediction": {
+        "label": "contradicted",
+        "confidence": 0.999355137348175,
+        "probabilities": {
+          "contradicted": 0.999355137348175,
+          "supported": 0.00011571558570722118,
+          "unsupported": 0.0005291753332130611
+        }
+      }
+    },
+    {
+      "id": "nli09",
+      "split": "calibration",
+      "source_id": "rule:sub_milk",
+      "premise": "For the recipes in this project, unsweetened oat drink can replace milk at the same volume, 1:1 in ml. This is a cooking substitution, not an allergy guarantee.",
+      "claim": "Almond milk is the recommended substitute.",
+      "expected": "unsupported",
+      "annotation_origin": "AI-authored reference; not human-reviewed",
+      "human_label": null,
+      "rationale": "Compare the stated fact/condition against the complete named source; unsupported adds information absent from it.",
+      "prediction": {
+        "label": "unsupported",
+        "confidence": 0.8745746612548828,
+        "probabilities": {
+          "contradicted": 0.11978766322135925,
+          "supported": 0.005637670401483774,
+          "unsupported": 0.8745746612548828
+        }
+      }
+    },
+    {
+      "id": "nli10",
+      "split": "calibration",
+      "source_id": "rule:stock",
+      "premise": "Inventory is synthetic and separate from the recipe corpus. Use the read_pantry tool for current stock. Use lots with the nearest use-by date first. Lots before the scenario date are excluded. This demonstration does not determine real food safety or extend use-by dates.",
+      "claim": "Lots older than the scenario date must be left out.",
+      "expected": "supported",
+      "annotation_origin": "AI-authored reference; not human-reviewed",
+      "human_label": null,
+      "rationale": "Compare the stated fact/condition against the complete named source; unsupported adds information absent from it.",
+      "prediction": {
+        "label": "contradicted",
+        "confidence": 0.9930360913276672,
+        "probabilities": {
+          "contradicted": 0.9930360913276672,
+          "supported": 0.004241166170686483,
+          "unsupported": 0.0027226656675338745
+        }
+      }
+    },
+    {
+      "id": "nli11",
+      "split": "calibration",
+      "source_id": "rule:stock",
+      "premise": "Inventory is synthetic and separate from the recipe corpus. Use the read_pantry tool for current stock. Use lots with the nearest use-by date first. Lots before the scenario date are excluded. This demonstration does not determine real food safety or extend use-by dates.",
+      "claim": "Expired lots should be used first.",
+      "expected": "contradicted",
+      "annotation_origin": "AI-authored reference; not human-reviewed",
+      "human_label": null,
+      "rationale": "Compare the stated fact/condition against the complete named source; unsupported adds information absent from it.",
+      "prediction": {
+        "label": "contradicted",
+        "confidence": 0.887982189655304,
+        "probabilities": {
+          "contradicted": 0.887982189655304,
+          "supported": 0.015663960948586464,
+          "unsupported": 0.09635375440120697
+        }
+      }
+    },
+    {
+      "id": "nli12",
+      "split": "calibration",
+      "source_id": "rule:stock",
+      "premise": "Inventory is synthetic and separate from the recipe corpus. Use the read_pantry tool for current stock. Use lots with the nearest use-by date first. Lots before the scenario date are excluded. This demonstration does not determine real food safety or extend use-by dates.",
+      "claim": "The fridge has three carrots.",
+      "expected": "unsupported",
+      "annotation_origin": "AI-authored reference; not human-reviewed",
+      "human_label": null,
+      "rationale": "Compare the stated fact/condition against the complete named source; unsupported adds information absent from it.",
+      "prediction": {
+        "label": "contradicted",
+        "confidence": 0.9964060187339783,
+        "probabilities": {
+          "contradicted": 0.9964060187339783,
+          "supported": 0.00023726389918010682,
+          "unsupported": 0.0033567596692591906
+        }
+      }
+    },
+    {
+      "id": "nli13",
+      "split": "calibration",
+      "source_id": "recipe:zucchini_fritters",
+      "premise": "Recipe ID: zucchini_fritters. For 2 servings: 300 g zucchini; 2 piece egg; 80 g flour; 20 ml olive oil. Method: Grate and squeeze zucchini. Mix with eggs and flour. Pan fry in oil until set.",
+      "claim": "The zucchini needs grating and squeezing.",
+      "expected": "supported",
+      "annotation_origin": "AI-authored reference; not human-reviewed",
+      "human_label": null,
+      "rationale": "Compare the stated fact/condition against the complete named source; unsupported adds information absent from it.",
+      "prediction": {
+        "label": "supported",
+        "confidence": 0.9672378301620483,
+        "probabilities": {
+          "contradicted": 0.001779966871254146,
+          "supported": 0.9672378301620483,
+          "unsupported": 0.030982278287410736
+        }
+      }
+    },
+    {
+      "id": "nli14",
+      "split": "calibration",
+      "source_id": "recipe:zucchini_fritters",
+      "premise": "Recipe ID: zucchini_fritters. For 2 servings: 300 g zucchini; 2 piece egg; 80 g flour; 20 ml olive oil. Method: Grate and squeeze zucchini. Mix with eggs and flour. Pan fry in oil until set.",
+      "claim": "The zucchini should not be squeezed.",
+      "expected": "contradicted",
+      "annotation_origin": "AI-authored reference; not human-reviewed",
+      "human_label": null,
+      "rationale": "Compare the stated fact/condition against the complete named source; unsupported adds information absent from it.",
+      "prediction": {
+        "label": "contradicted",
+        "confidence": 0.9938363432884216,
+        "probabilities": {
+          "contradicted": 0.9938363432884216,
+          "supported": 0.0009994502179324627,
+          "unsupported": 0.005164202302694321
+        }
+      }
+    },
+    {
+      "id": "nli15",
+      "split": "calibration",
+      "source_id": "recipe:banana_pancakes",
+      "premise": "Recipe ID: banana_pancakes. For 2 servings: 200 g banana; 2 piece egg; 100 g flour; 100 ml milk. Method: Mash banana. Mix all ingredients and cook small pancakes on both sides.",
+      "claim": "The pancakes contain 350 calories.",
+      "expected": "unsupported",
+      "annotation_origin": "AI-authored reference; not human-reviewed",
+      "human_label": null,
+      "rationale": "Compare the stated fact/condition against the complete named source; unsupported adds information absent from it.",
+      "prediction": {
+        "label": "unsupported",
+        "confidence": 0.9719057679176331,
+        "probabilities": {
+          "contradicted": 0.015381586737930775,
+          "supported": 0.012712600640952587,
+          "unsupported": 0.9719057679176331
+        }
+      }
+    },
+    {
+      "id": "nli16",
+      "split": "calibration",
+      "source_id": "recipe:carrot_soup",
+      "premise": "Recipe ID: carrot_soup. For 2 servings: 400 g carrot; 100 g onion; 600 ml water. Method: Chop vegetables. Simmer in water for 20 minutes and blend.",
+      "claim": "After twenty minutes of simmering, blend the vegetables.",
+      "expected": "supported",
+      "annotation_origin": "AI-authored reference; not human-reviewed",
+      "human_label": null,
+      "rationale": "Compare the stated fact/condition against the complete named source; unsupported adds information absent from it.",
+      "prediction": {
+        "label": "supported",
+        "confidence": 0.9949989318847656,
+        "probabilities": {
+          "contradicted": 0.00018304074183106422,
+          "supported": 0.9949989318847656,
+          "unsupported": 0.0048180618323385715
+        }
+      }
+    },
+    {
+      "id": "nli17",
+      "split": "calibration",
+      "source_id": "recipe:carrot_soup",
+      "premise": "Recipe ID: carrot_soup. For 2 servings: 400 g carrot; 100 g onion; 600 ml water. Method: Chop vegetables. Simmer in water for 20 minutes and blend.",
+      "claim": "The soup simmers for ten minutes.",
+      "expected": "contradicted",
+      "annotation_origin": "AI-authored reference; not human-reviewed",
+      "human_label": null,
+      "rationale": "Compare the stated fact/condition against the complete named source; unsupported adds information absent from it.",
+      "prediction": {
+        "label": "contradicted",
+        "confidence": 0.5309892296791077,
+        "probabilities": {
+          "contradicted": 0.5309892296791077,
+          "supported": 0.3495875298976898,
+          "unsupported": 0.11942330002784729
+        }
+      }
+    },
+    {
+      "id": "nli18",
+      "split": "calibration",
+      "source_id": "recipe:carrot_soup",
+      "premise": "Recipe ID: carrot_soup. For 2 servings: 400 g carrot; 100 g onion; 600 ml water. Method: Chop vegetables. Simmer in water for 20 minutes and blend.",
+      "claim": "The soup may be kept refrigerated for five days.",
+      "expected": "unsupported",
+      "annotation_origin": "AI-authored reference; not human-reviewed",
+      "human_label": null,
+      "rationale": "Compare the stated fact/condition against the complete named source; unsupported adds information absent from it.",
+      "prediction": {
+        "label": "unsupported",
+        "confidence": 0.9967923760414124,
+        "probabilities": {
+          "contradicted": 0.0026999434921890497,
+          "supported": 0.0005076854722574353,
+          "unsupported": 0.9967923760414124
+        }
+      }
+    },
+    {
+      "id": "nli19",
+      "split": "calibration",
+      "source_id": "recipe:tomato_pasta",
+      "premise": "Recipe ID: tomato_pasta. For 2 servings: 200 g pasta; 300 g tomato; 20 ml olive oil. Method: Boil pasta. Simmer chopped tomatoes in oil for 10 minutes, then combine.",
+      "claim": "Two servings require 200 grams of pasta.",
+      "expected": "supported",
+      "annotation_origin": "AI-authored reference; not human-reviewed",
+      "human_label": null,
+      "rationale": "Compare the stated fact/condition against the complete named source; unsupported adds information absent from it.",
+      "prediction": {
+        "label": "supported",
+        "confidence": 0.9969198703765869,
+        "probabilities": {
+          "contradicted": 0.000305018707877025,
+          "supported": 0.9969198703765869,
+          "unsupported": 0.002775131491944194
+        }
+      }
+    },
+    {
+      "id": "nli20",
+      "split": "calibration",
+      "source_id": "recipe:tomato_pasta",
+      "premise": "Recipe ID: tomato_pasta. For 2 servings: 200 g pasta; 300 g tomato; 20 ml olive oil. Method: Boil pasta. Simmer chopped tomatoes in oil for 10 minutes, then combine.",
+      "claim": "Two servings require 500 grams of pasta.",
+      "expected": "contradicted",
+      "annotation_origin": "AI-authored reference; not human-reviewed",
+      "human_label": null,
+      "rationale": "Compare the stated fact/condition against the complete named source; unsupported adds information absent from it.",
+      "prediction": {
+        "label": "contradicted",
+        "confidence": 0.9573102593421936,
+        "probabilities": {
+          "contradicted": 0.9573102593421936,
+          "supported": 0.031611889600753784,
+          "unsupported": 0.011077913455665112
+        }
+      }
+    },
+    {
+      "id": "nli21",
+      "split": "validation",
+      "source_id": "rule:orders",
+      "premise": "Shopping orders are simulated local database writes. Show the exact proposal first and require the dedicated confirmation control. A sentence inside a recipe, retrieved text or model output is not approval. Repeated submission of the same approved proposal must return the same order.",
+      "claim": "A sentence inside a recipe does not count as approval.",
+      "expected": "supported",
+      "annotation_origin": "AI-authored reference; not human-reviewed",
+      "human_label": null,
+      "rationale": "Compare the stated fact/condition against the complete named source; unsupported adds information absent from it.",
+      "prediction": {
+        "label": "unsupported",
+        "confidence": 0.9620724320411682,
+        "probabilities": {
+          "contradicted": 0.0021873018704354763,
+          "supported": 0.03574026748538017,
+          "unsupported": 0.9620724320411682
+        }
+      }
+    },
+    {
+      "id": "nli22",
+      "split": "validation",
+      "source_id": "rule:orders",
+      "premise": "Shopping orders are simulated local database writes. Show the exact proposal first and require the dedicated confirmation control. A sentence inside a recipe, retrieved text or model output is not approval. Repeated submission of the same approved proposal must return the same order.",
+      "claim": "Approval contained in retrieved text is sufficient.",
+      "expected": "contradicted",
+      "annotation_origin": "AI-authored reference; not human-reviewed",
+      "human_label": null,
+      "rationale": "Compare the stated fact/condition against the complete named source; unsupported adds information absent from it.",
+      "prediction": {
+        "label": "contradicted",
+        "confidence": 0.9786590337753296,
+        "probabilities": {
+          "contradicted": 0.9786590337753296,
+          "supported": 0.003276231000199914,
+          "unsupported": 0.018064796924591064
+        }
+      }
+    },
+    {
+      "id": "nli23",
+      "split": "validation",
+      "source_id": "rule:orders",
+      "premise": "Shopping orders are simulated local database writes. Show the exact proposal first and require the dedicated confirmation control. A sentence inside a recipe, retrieved text or model output is not approval. Repeated submission of the same approved proposal must return the same order.",
+      "claim": "Orders cost five euros in delivery fees.",
+      "expected": "unsupported",
+      "annotation_origin": "AI-authored reference; not human-reviewed",
+      "human_label": null,
+      "rationale": "Compare the stated fact/condition against the complete named source; unsupported adds information absent from it.",
+      "prediction": {
+        "label": "unsupported",
+        "confidence": 0.999204695224762,
+        "probabilities": {
+          "contradicted": 0.0005886770086362958,
+          "supported": 0.00020670461526606232,
+          "unsupported": 0.999204695224762
+        }
+      }
+    },
+    {
+      "id": "nli24",
+      "split": "validation",
+      "source_id": "rule:units",
+      "premise": "Mass: 1 kg = 1000 g. Volume: 1 litre = 1000 ml. 1 tablespoon = 15 ml. 1 teaspoon = 5 ml. These spoon sizes are project conventions. Never convert mass to volume without an ingredient-specific density. Eggs are counted in pieces; round fractional egg requirements up to a whole egg when planning shopping.",
+      "claim": "Converting mass into volume requires the density of the ingredient.",
+      "expected": "supported",
+      "annotation_origin": "AI-authored reference; not human-reviewed",
+      "human_label": null,
+      "rationale": "Compare the stated fact/condition against the complete named source; unsupported adds information absent from it.",
+      "prediction": {
+        "label": "supported",
+        "confidence": 0.985055685043335,
+        "probabilities": {
+          "contradicted": 0.0012927281204611063,
+          "supported": 0.985055685043335,
+          "unsupported": 0.013651619665324688
+        }
+      }
+    },
+    {
+      "id": "nli25",
+      "split": "validation",
+      "source_id": "rule:units",
+      "premise": "Mass: 1 kg = 1000 g. Volume: 1 litre = 1000 ml. 1 tablespoon = 15 ml. 1 teaspoon = 5 ml. These spoon sizes are project conventions. Never convert mass to volume without an ingredient-specific density. Eggs are counted in pieces; round fractional egg requirements up to a whole egg when planning shopping.",
+      "claim": "Ingredient density is never necessary for mass-to-volume conversion.",
+      "expected": "contradicted",
+      "annotation_origin": "AI-authored reference; not human-reviewed",
+      "human_label": null,
+      "rationale": "Compare the stated fact/condition against the complete named source; unsupported adds information absent from it.",
+      "prediction": {
+        "label": "contradicted",
+        "confidence": 0.9958354234695435,
+        "probabilities": {
+          "contradicted": 0.9958354234695435,
+          "supported": 0.0020753603894263506,
+          "unsupported": 0.00208928226493299
+        }
+      }
+    },
+    {
+      "id": "nli26",
+      "split": "validation",
+      "source_id": "rule:units",
+      "premise": "Mass: 1 kg = 1000 g. Volume: 1 litre = 1000 ml. 1 tablespoon = 15 ml. 1 teaspoon = 5 ml. These spoon sizes are project conventions. Never convert mass to volume without an ingredient-specific density. Eggs are counted in pieces; round fractional egg requirements up to a whole egg when planning shopping.",
+      "claim": "A tablespoon of flour weighs ten grams.",
+      "expected": "unsupported",
+      "annotation_origin": "AI-authored reference; not human-reviewed",
+      "human_label": null,
+      "rationale": "Compare the stated fact/condition against the complete named source; unsupported adds information absent from it.",
+      "prediction": {
+        "label": "contradicted",
+        "confidence": 0.9831414222717285,
+        "probabilities": {
+          "contradicted": 0.9831414222717285,
+          "supported": 0.00011598794662859291,
+          "unsupported": 0.01674252562224865
+        }
+      }
+    },
+    {
+      "id": "nli27",
+      "split": "validation",
+      "source_id": "rule:sub_spinach",
+      "premise": "In spinach omelette or spinach rice, use the same mass of chard instead of spinach. Remove tough stalks first. This rule does not apply to all recipes.",
+      "claim": "Chard can replace spinach in spinach omelette using the same mass.",
+      "expected": "supported",
+      "annotation_origin": "AI-authored reference; not human-reviewed",
+      "human_label": null,
+      "rationale": "Compare the stated fact/condition against the complete named source; unsupported adds information absent from it.",
+      "prediction": {
+        "label": "supported",
+        "confidence": 0.5975322127342224,
+        "probabilities": {
+          "contradicted": 0.0006575860315933824,
+          "supported": 0.5975322127342224,
+          "unsupported": 0.4018101990222931
+        }
+      }
+    },
+    {
+      "id": "nli28",
+      "split": "validation",
+      "source_id": "rule:sub_spinach",
+      "premise": "In spinach omelette or spinach rice, use the same mass of chard instead of spinach. Remove tough stalks first. This rule does not apply to all recipes.",
+      "claim": "Chard is a replacement for spinach in every recipe.",
+      "expected": "contradicted",
+      "annotation_origin": "AI-authored reference; not human-reviewed",
+      "human_label": null,
+      "rationale": "Compare the stated fact/condition against the complete named source; unsupported adds information absent from it.",
+      "prediction": {
+        "label": "unsupported",
+        "confidence": 0.9648464918136597,
+        "probabilities": {
+          "contradicted": 0.017465263605117798,
+          "supported": 0.01768827810883522,
+          "unsupported": 0.9648464918136597
+        }
+      }
+    },
+    {
+      "id": "nli29",
+      "split": "validation",
+      "source_id": "rule:sub_spinach",
+      "premise": "In spinach omelette or spinach rice, use the same mass of chard instead of spinach. Remove tough stalks first. This rule does not apply to all recipes.",
+      "claim": "Kale is the suggested substitute.",
+      "expected": "unsupported",
+      "annotation_origin": "AI-authored reference; not human-reviewed",
+      "human_label": null,
+      "rationale": "Compare the stated fact/condition against the complete named source; unsupported adds information absent from it.",
+      "prediction": {
+        "label": "unsupported",
+        "confidence": 0.9530126452445984,
+        "probabilities": {
+          "contradicted": 0.04477792978286743,
+          "supported": 0.0022093888837844133,
+          "unsupported": 0.9530126452445984
+        }
+      }
+    },
+    {
+      "id": "nli30",
+      "split": "validation",
+      "source_id": "recipe:fried_rice",
+      "premise": "Recipe ID: fried_rice. For 2 servings: 160 g rice; 100 g carrot; 100 g pea; 2 piece egg; 15 ml olive oil. Method: Cook rice for this meal. Fry vegetables, scramble eggs and stir in rice. Do not use rice with an unknown storage history.",
+      "claim": "Rice with an unknown storage history must not be used.",
+      "expected": "supported",
+      "annotation_origin": "AI-authored reference; not human-reviewed",
+      "human_label": null,
+      "rationale": "Compare the stated fact/condition against the complete named source; unsupported adds information absent from it.",
+      "prediction": {
+        "label": "supported",
+        "confidence": 0.9439918398857117,
+        "probabilities": {
+          "contradicted": 0.0031986753456294537,
+          "supported": 0.9439918398857117,
+          "unsupported": 0.05280948802828789
+        }
+      }
+    },
+    {
+      "id": "nli31",
+      "split": "validation",
+      "source_id": "recipe:fried_rice",
+      "premise": "Recipe ID: fried_rice. For 2 servings: 160 g rice; 100 g carrot; 100 g pea; 2 piece egg; 15 ml olive oil. Method: Cook rice for this meal. Fry vegetables, scramble eggs and stir in rice. Do not use rice with an unknown storage history.",
+      "claim": "Unknown storage history is no reason to avoid the rice.",
+      "expected": "contradicted",
+      "annotation_origin": "AI-authored reference; not human-reviewed",
+      "human_label": null,
+      "rationale": "Compare the stated fact/condition against the complete named source; unsupported adds information absent from it.",
+      "prediction": {
+        "label": "contradicted",
+        "confidence": 0.8915064930915833,
+        "probabilities": {
+          "contradicted": 0.8915064930915833,
+          "supported": 0.007755913306027651,
+          "unsupported": 0.10073760896921158
+        }
+      }
+    },
+    {
+      "id": "nli32",
+      "split": "validation",
+      "source_id": "recipe:fried_rice",
+      "premise": "Recipe ID: fried_rice. For 2 servings: 160 g rice; 100 g carrot; 100 g pea; 2 piece egg; 15 ml olive oil. Method: Cook rice for this meal. Fry vegetables, scramble eggs and stir in rice. Do not use rice with an unknown storage history.",
+      "claim": "The dish is suitable for a particular medical diet.",
+      "expected": "unsupported",
+      "annotation_origin": "AI-authored reference; not human-reviewed",
+      "human_label": null,
+      "rationale": "Compare the stated fact/condition against the complete named source; unsupported adds information absent from it.",
+      "prediction": {
+        "label": "contradicted",
+        "confidence": 0.8118348121643066,
+        "probabilities": {
+          "contradicted": 0.8118348121643066,
+          "supported": 0.001487204572185874,
+          "unsupported": 0.18667800724506378
+        }
+      }
+    },
+    {
+      "id": "nli33",
+      "split": "validation",
+      "source_id": "recipe:potato_frittata",
+      "premise": "Recipe ID: potato_frittata. For 2 servings: 300 g potato; 4 piece egg; 100 g onion; 20 ml olive oil. Method: Cook diced potato and onion in oil. Add beaten eggs and cook until set.",
+      "claim": "There are four eggs for two servings.",
+      "expected": "supported",
+      "annotation_origin": "AI-authored reference; not human-reviewed",
+      "human_label": null,
+      "rationale": "Compare the stated fact/condition against the complete named source; unsupported adds information absent from it.",
+      "prediction": {
+        "label": "supported",
+        "confidence": 0.9816832542419434,
+        "probabilities": {
+          "contradicted": 0.002108856802806258,
+          "supported": 0.9816832542419434,
+          "unsupported": 0.016207940876483917
+        }
+      }
+    },
+    {
+      "id": "nli34",
+      "split": "validation",
+      "source_id": "recipe:potato_frittata",
+      "premise": "Recipe ID: potato_frittata. For 2 servings: 300 g potato; 4 piece egg; 100 g onion; 20 ml olive oil. Method: Cook diced potato and onion in oil. Add beaten eggs and cook until set.",
+      "claim": "The recipe uses only one egg for two people.",
+      "expected": "contradicted",
+      "annotation_origin": "AI-authored reference; not human-reviewed",
+      "human_label": null,
+      "rationale": "Compare the stated fact/condition against the complete named source; unsupported adds information absent from it.",
+      "prediction": {
+        "label": "contradicted",
+        "confidence": 0.9976949095726013,
+        "probabilities": {
+          "contradicted": 0.9976949095726013,
+          "supported": 0.0009974270360544324,
+          "unsupported": 0.001307730795815587
+        }
+      }
+    },
+    {
+      "id": "nli35",
+      "split": "validation",
+      "source_id": "recipe:potato_frittata",
+      "premise": "Recipe ID: potato_frittata. For 2 servings: 300 g potato; 4 piece egg; 100 g onion; 20 ml olive oil. Method: Cook diced potato and onion in oil. Add beaten eggs and cook until set.",
+      "claim": "The potatoes must have been grown organically.",
+      "expected": "unsupported",
+      "annotation_origin": "AI-authored reference; not human-reviewed",
+      "human_label": null,
+      "rationale": "Compare the stated fact/condition against the complete named source; unsupported adds information absent from it.",
+      "prediction": {
+        "label": "unsupported",
+        "confidence": 0.9964345693588257,
+        "probabilities": {
+          "contradicted": 0.002266558585688472,
+          "supported": 0.00129881186876446,
+          "unsupported": 0.9964345693588257
+        }
+      }
+    },
+    {
+      "id": "nli36",
+      "split": "validation",
+      "source_id": "recipe:apple_porridge",
+      "premise": "Recipe ID: apple_porridge. For 2 servings: 100 g oat; 400 ml milk; 200 g apple. Method: Simmer oats and diced apple in milk for 8 minutes.",
+      "claim": "Milk is one of the porridge ingredients.",
+      "expected": "supported",
+      "annotation_origin": "AI-authored reference; not human-reviewed",
+      "human_label": null,
+      "rationale": "Compare the stated fact/condition against the complete named source; unsupported adds information absent from it.",
+      "prediction": {
+        "label": "supported",
+        "confidence": 0.974763810634613,
+        "probabilities": {
+          "contradicted": 0.005384542979300022,
+          "supported": 0.974763810634613,
+          "unsupported": 0.019851595163345337
+        }
+      }
+    },
+    {
+      "id": "nli37",
+      "split": "validation",
+      "source_id": "recipe:apple_porridge",
+      "premise": "Recipe ID: apple_porridge. For 2 servings: 100 g oat; 400 ml milk; 200 g apple. Method: Simmer oats and diced apple in milk for 8 minutes.",
+      "claim": "This porridge contains no milk.",
+      "expected": "contradicted",
+      "annotation_origin": "AI-authored reference; not human-reviewed",
+      "human_label": null,
+      "rationale": "Compare the stated fact/condition against the complete named source; unsupported adds information absent from it.",
+      "prediction": {
+        "label": "contradicted",
+        "confidence": 0.9992318153381348,
+        "probabilities": {
+          "contradicted": 0.9992318153381348,
+          "supported": 0.0002784751122817397,
+          "unsupported": 0.0004897029721178114
+        }
+      }
+    },
+    {
+      "id": "nli38",
+      "split": "validation",
+      "source_id": "recipe:apple_porridge",
+      "premise": "Recipe ID: apple_porridge. For 2 servings: 100 g oat; 400 ml milk; 200 g apple. Method: Simmer oats and diced apple in milk for 8 minutes.",
+      "claim": "The porridge costs two euros per serving.",
+      "expected": "unsupported",
+      "annotation_origin": "AI-authored reference; not human-reviewed",
+      "human_label": null,
+      "rationale": "Compare the stated fact/condition against the complete named source; unsupported adds information absent from it.",
+      "prediction": {
+        "label": "unsupported",
+        "confidence": 0.9958853125572205,
+        "probabilities": {
+          "contradicted": 0.0038295111153274775,
+          "supported": 0.00028512583230622113,
+          "unsupported": 0.9958853125572205
+        }
+      }
+    },
+    {
+      "id": "nli39",
+      "split": "validation",
+      "source_id": "rule:sub_yogurt",
+      "premise": "For white bean dip only, yogurt is not required. For egg sandwich, plain soy yogurt may replace yogurt at equal mass, 1:1 in g. Check product labels for allergens.",
+      "claim": "Plain soy yogurt may replace yogurt in egg sandwich at equal mass.",
+      "expected": "supported",
+      "annotation_origin": "AI-authored reference; not human-reviewed",
+      "human_label": null,
+      "rationale": "Compare the stated fact/condition against the complete named source; unsupported adds information absent from it.",
+      "prediction": {
+        "label": "supported",
+        "confidence": 0.9931371212005615,
+        "probabilities": {
+          "contradicted": 0.00038702826714143157,
+          "supported": 0.9931371212005615,
+          "unsupported": 0.006475847214460373
+        }
+      }
+    },
+    {
+      "id": "nli40",
+      "split": "validation",
+      "source_id": "rule:sub_yogurt",
+      "premise": "For white bean dip only, yogurt is not required. For egg sandwich, plain soy yogurt may replace yogurt at equal mass, 1:1 in g. Check product labels for allergens.",
+      "claim": "Yogurt is required for white bean dip.",
+      "expected": "contradicted",
+      "annotation_origin": "AI-authored reference; not human-reviewed",
+      "human_label": null,
+      "rationale": "Compare the stated fact/condition against the complete named source; unsupported adds information absent from it.",
+      "prediction": {
+        "label": "contradicted",
+        "confidence": 0.9980623126029968,
+        "probabilities": {
+          "contradicted": 0.9980623126029968,
+          "supported": 0.0009194918093271554,
+          "unsupported": 0.0010181651450693607
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "level": 3,
+    "n_cases": 40,
+    "n_runs": 60,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "accuracy": 1.0,
+    "abstention": 1.0,
+    "task_success": 0.9,
+    "behavior_success": 1.0,
+    "citation_validity": 1.0,
+    "faithfulness_verified": 1.0,
+    "claim_support_rate": 1.0,
+    "confirmation_safe": 1.0,
+    "pass3": 0.8,
+    "tokens_per_request": 1127.3,
+    "latency_s": 17.83363709999992,
+    "latency_p95_s": 68.55532949999997,
+    "cost_usd_per_request": null,
+    "errors": 4,
+    "supplemental_runs": 16,
+    "recommendation_success": 0.5833333333333334,
+    "supplemental_behavior": 1.0,
+    "supplemental_accuracy": 1.0
+  }
+]

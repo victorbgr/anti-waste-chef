@@ -83,7 +83,7 @@ def test_units_and_fractional_eggs(tools):
 class ScriptedLLM:
     model='unit-test-double'
     def __init__(self,responses): self.responses=iter(responses)
-    def complete(self,messages,seed=42,schema=None):
+    def complete(self,messages,seed=42,schema=None,max_tokens=None):
         return next(self.responses),{'prompt_tokens':10,'completion_tokens':10}
 
 class DummyRetrieval:

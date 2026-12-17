@@ -1,0 +1,1 @@
+Development smoke trials before the frozen adaptive benchmark. Different prompt versions; includes failures and debugging exceptions. Not included in final rates. The old schema examples were clarified and dependency references explained before final generation.

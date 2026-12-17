@@ -1,5 +1,7 @@
 # Révision après audit du projet
 
+> Historique de la version 1.1. La méthode active et les mesures de v1.2 sont décrites dans [AMELIORATIONS_V1_2.md](AMELIORATIONS_V1_2.md) et les manifestes actuels. Les anciens résultats ci-dessous restent archivés, sans être attribués au nouveau code.
+
 ## Problèmes observés dans les sorties initiales
 
 Les exemples ci-dessous viennent de `results/before_revision/raw.jsonl`, pas de réponses fabriquées pour illustrer le problème.

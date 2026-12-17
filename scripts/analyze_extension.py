@@ -5,9 +5,10 @@ ROOT=Path(__file__).resolve().parents[1]
 source=ROOT/'results/reference'
 if (ROOT/'results/benchmark/raw.jsonl').exists():source=ROOT/'results/benchmark'
 rows=[json.loads(s) for s in (source/'raw.jsonl').read_text(encoding='utf-8').splitlines()]
-analysis={'extension':'Explicit evidence/action plan then deterministic execution',
-          'comparison':'Same dense retrieval, model, tools, guards, cases, seeds and state fixtures.',
-          'faithfulness_note':'Exact source spans certify grounding only; answer relevance/completeness is graded separately.',
+analysis={'extension':'Adaptive DAG, independent read waves and bounded repair',
+          'comparison':'Core N2 is an explicitly archived v1.1 baseline; N3 is fresh. Use adaptive_challenge for the fresh capability-matched comparison.',
+          'fresh_challenge':json.loads((ROOT/'results/adaptive_challenge/summary.json').read_text()),
+          'faithfulness_note':'Exact spans and independent NLI estimates are separate; neither replaces relevance/completeness or human review.',
           'categories':[]}
 mean=lambda xs:sum(xs)/len(xs) if xs else None
 for level in [2,3]:
@@ -24,7 +25,7 @@ for level in [2,3]:
                  verified_faithfulness=mean([r['metrics']['faithfulness_verified'] for r in selected]),
                  correct_and_verified=mean([bool(r['metrics']['accuracy'] and r['metrics']['faithfulness_verified']) for r in selected]),
                  verified_but_incorrect=sum(bool(r['metrics']['faithfulness_verified'] and not r['metrics']['accuracy']) for r in selected),
-                 unrequested_tool_calls=sum(sum('tool' in s for s in r['steps']) for r in selected))
+                 unrequested_business_tool_calls=sum(sum(s.get('tool') in ('read_pantry','plan_recipe','submit_order','recommend_recipes','inspect_recipe','compare_recipes') for s in r['steps']) for r in selected))
         elif category=='task':
             outcome['task_success']=mean([r['metrics']['task_success'] for r in selected])
         elif category=='recommendation':

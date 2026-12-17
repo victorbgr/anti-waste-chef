@@ -1,0 +1,5 @@
+level,n_cases,n_runs,recall_at_5,mrr,accuracy,abstention,task_success,behavior_success,citation_validity,faithfulness_verified,claim_support_rate,confirmation_safe,pass3,tokens_per_request,latency_s,latency_p95_s,cost_usd_per_request,errors,supplemental_runs,recommendation_success,supplemental_behavior,supplemental_accuracy
+0,40,60,,,0.25,0.0,0.0,0.6,,,,1.0,0.0,344.15,8.78822076249926,51.04908380005509,,6,16,0.0,0.0,0.0
+1,40,60,1.0,1.0,0.9,1.0,0.0,1.0,0.95,0.25,0.25,1.0,0.0,611.7,8.171295915011433,12.415392900002189,,5,16,0.0,1.0,0.5
+2,40,60,1.0,1.0,0.9,1.0,1.0,1.0,0.95,0.3,0.3,1.0,1.0,1626.425,12.708291192504111,38.77399510005489,,0,16,1.0,1.0,0.5
+3,40,60,1.0,1.0,0.95,1.0,1.0,1.0,0.95,0.95,0.95,1.0,1.0,885.25,12.199486309997155,20.042806199984625,,1,16,1.0,1.0,0.5

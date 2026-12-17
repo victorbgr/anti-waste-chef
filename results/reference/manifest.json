@@ -1,5 +1,5 @@
 {
-  "fingerprint": "7e7f82a86291bf7ad630a6da3124982a6ffc13be72fc8ec8cc02757e1001adfd",
+  "fingerprint": "a5510c3e481bf16a8d2853ed2cf8dde5dea3fa037ae0740887642cdb33b2f78b",
   "model": "anti-waste-local",
   "base_url": "http://127.0.0.1:8081/v1",
   "embedding_model": "BAAI/bge-small-en-v1.5",
@@ -10,7 +10,7 @@
     43,
     44
   ],
-  "started_utc": "2026-12-16T21:27:11Z",
+  "started_utc": "2026-12-17T11:30:41Z",
   "scope": "full",
   "levels": [
     0,
@@ -25,22 +25,28 @@
   },
   "temperature": 0.2,
   "rubric": "v2: relational/negation-aware rules; visible denial; exact-span claim verification (conservative lower bound); visible clarification/refusal; exact task/recommendation state.",
-  "extension": "Explicit evidence/action plan then deterministic execution; dense retrieval at all grounded levels.",
-  "generation_fingerprint": "90909c12b7c77f0fc1000a2dc31a9952871f3aa843bdc535af0594c3364ab4c9",
-  "grading_update": "2.1: accept plural piece(s) of egg and contextually sufficient short answers; original metrics/evaluator preserved. No model output, latency, usage, tool trace or action state changed.",
-  "baseline_provenance": {
-    "baseline_runs": 228,
-    "baseline_directory": "results/planning_prototype",
-    "baseline_generation_fingerprint": "99ebe3cb546f6324412438418538044e485a53fed4fc7421a91a768c745b508e",
-    "level3_generation_fingerprint": "90909c12b7c77f0fc1000a2dc31a9952871f3aa843bdc535af0594c3364ab4c9",
-    "equivalence_proof": "results/baseline_equivalence.json",
-    "note": "Only level3 system prompt and its planning-only function bodies changed: shared role restored and whole small source context retained. All baseline executable AST and other source/data/settings hashes are unchanged. Both partial level3 prototypes are preserved separately."
+  "extension": "Adaptive DAG planning, independent read waves and bounded replanning; N2 comparison uses sequential ReAct with the same capabilities and validators.",
+  "provenance": {
+    "N0_N1_N2": {
+      "status": "archived_v1.1_baselines_not_regenerated",
+      "commit": "70e522f44352a28113957f27439a3a6e39bdcf95",
+      "raw": "results/v1_1_reference/raw.jsonl",
+      "sha256": "5e2e06b18195ab8e32e7cb2b8a8da27423497bbec7abc9edf84c74cb83222cf7"
+    },
+    "N3": {
+      "status": "fresh_adaptive_runs",
+      "raw": "results/adaptive_core/raw.jsonl",
+      "sha256": "713dfc1f886520fbaa50cc2688ba8af9f886661bbc08ba8fdfbcfc95c51e577f"
+    },
+    "fair_fresh_comparison": "results/adaptive_challenge/manifest.json",
+    "caution": "Baseline timing is historical. Use the fresh challenge for capability-matched costs. Complete source-tree equivalence is not claimed."
   },
-  "generation_fingerprints_by_level": {
-    "0": "99ebe3cb546f6324412438418538044e485a53fed4fc7421a91a768c745b508e",
-    "1": "99ebe3cb546f6324412438418538044e485a53fed4fc7421a91a768c745b508e",
-    "2": "99ebe3cb546f6324412438418538044e485a53fed4fc7421a91a768c745b508e",
-    "3": "90909c12b7c77f0fc1000a2dc31a9952871f3aa843bdc535af0594c3364ab4c9"
-  },
-  "regraded_utc": "2026-12-16T21:37:32Z"
+  "workflow_limits": {
+    "plan_attempts": 3,
+    "nodes_per_plan": 8,
+    "total_actions": 12,
+    "read_workers": 2,
+    "plan_output_tokens": 1100,
+    "react_comparison_output_tokens": 400
+  }
 }

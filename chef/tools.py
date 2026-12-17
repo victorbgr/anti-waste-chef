@@ -94,7 +94,7 @@ class Tools:
                  'missing':[{'name':r['name'],'quantity':r['missing'],'unit':r['unit']} for r in rows if r['missing']>0]}
         return payload
 
-    def recommend_recipes(self, servings):
+    def recommend_recipes(self, servings, candidate_ids=None):
         """Dimensionless urgency: used fraction of each lot / (days remaining + 1).
 
         Only lots within three days vote. Ties prefer fewer missing ingredient
@@ -105,7 +105,9 @@ class Tools:
         lots={p['id']:p for p in stock['lots']}
         today=date.fromisoformat(stock['scenario_date'])
         ranked=[]
-        for rid in self.recipes:
+        if candidate_ids is not None and (not candidate_ids or any(r not in self.recipes for r in candidate_ids)):
+            raise ValueError('Candidate recipes must exist in the catalog.')
+        for rid in (candidate_ids if candidate_ids is not None else self.recipes):
             plan=self._calculate(rid,servings)
             used=[]
             urgency=0.

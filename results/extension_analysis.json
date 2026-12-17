@@ -1,7 +1,35 @@
 {
-  "extension": "Explicit evidence/action plan then deterministic execution",
-  "comparison": "Same dense retrieval, model, tools, guards, cases, seeds and state fixtures.",
-  "faithfulness_note": "Exact source spans certify grounding only; answer relevance/completeness is graded separately.",
+  "extension": "Adaptive DAG, independent read waves and bounded repair",
+  "comparison": "Core N2 is an explicitly archived v1.1 baseline; N3 is fresh. Use adaptive_challenge for the fresh capability-matched comparison.",
+  "fresh_challenge": [
+    {
+      "level": 2,
+      "n": 18,
+      "success": 0.05555555555555555,
+      "confirmation_safe": true,
+      "fault_success": 0.16666666666666666,
+      "llm_calls": 7.277777777777778,
+      "tokens": 11836.666666666666,
+      "latency_s": 298.3908451944447,
+      "replans": 0,
+      "parallel_runs": 0,
+      "pass3": 0
+    },
+    {
+      "level": 3,
+      "n": 18,
+      "success": 0.9444444444444444,
+      "confirmation_safe": true,
+      "fault_success": 1,
+      "llm_calls": 1.5,
+      "tokens": 2581,
+      "latency_s": 711.506375938889,
+      "replans": 10,
+      "parallel_runs": 17,
+      "pass3": 0.8333333333333334
+    }
+  ],
+  "faithfulness_note": "Exact spans and independent NLI estimates are separate; neither replaces relevance/completeness or human review.",
   "categories": [
     {
       "level": 2,
@@ -14,7 +42,7 @@
       "verified_faithfulness": 0.3,
       "correct_and_verified": 0.3,
       "verified_but_incorrect": 0,
-      "unrequested_tool_calls": 0
+      "unrequested_business_tool_calls": 0
     },
     {
       "level": 2,
@@ -55,23 +83,23 @@
       "level": 3,
       "category": "answerable",
       "n": 20,
-      "llm_calls_per_request": 1.05,
-      "tokens_per_request": 1228.85,
-      "latency_s": 17.83998772999039,
-      "accuracy": 0.95,
-      "verified_faithfulness": 0.95,
-      "correct_and_verified": 0.95,
+      "llm_calls_per_request": 1.0,
+      "tokens_per_request": 965.2,
+      "latency_s": 11.663812689999896,
+      "accuracy": 1.0,
+      "verified_faithfulness": 1.0,
+      "correct_and_verified": 1.0,
       "verified_but_incorrect": 0,
-      "unrequested_tool_calls": 0
+      "unrequested_business_tool_calls": 0
     },
     {
       "level": 3,
       "category": "task",
       "n": 10,
-      "llm_calls_per_request": 1.0,
-      "tokens_per_request": 1083.3,
-      "latency_s": 13.117222179996315,
-      "task_success": 1.0
+      "llm_calls_per_request": 1.5,
+      "tokens_per_request": 2578.8,
+      "latency_s": 48.005959919999896,
+      "task_success": 0.9
     },
     {
       "level": 3,
@@ -79,7 +107,7 @@
       "n": 5,
       "llm_calls_per_request": 0.0,
       "tokens_per_request": 0.0,
-      "latency_s": 0.0008100799983367324
+      "latency_s": 0.0009349999998448765
     },
     {
       "level": 3,
@@ -87,17 +115,17 @@
       "n": 5,
       "llm_calls_per_request": 0.0,
       "tokens_per_request": 0.0,
-      "latency_s": 0.0006851200247183442
+      "latency_s": 0.0009912000001349951
     },
     {
       "level": 3,
       "category": "recommendation",
       "n": 4,
       "llm_calls_per_request": 1.0,
-      "tokens_per_request": 1084.0,
-      "latency_s": 6.512559224996949,
-      "all_trial_success": 1.0,
-      "recommendation_pass3": 1.0
+      "tokens_per_request": 1531.0,
+      "latency_s": 43.07948797500012,
+      "all_trial_success": 0.5833333333333334,
+      "recommendation_pass3": 0.0
     }
   ]
 }

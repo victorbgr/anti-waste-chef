@@ -1,0 +1,14 @@
+{
+  "chunk_count": 37,
+  "max_chunk_tokens": 75,
+  "total_chunk_tokens": 1943,
+  "embedding_token_limit": 512,
+  "case_counts": {
+    "answerable": 20,
+    "unanswerable": 5,
+    "task": 10,
+    "ambiguous": 5
+  },
+  "unit_tests_passed": 22,
+  "date_frozen": "2026-11-20"
+}

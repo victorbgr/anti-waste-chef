@@ -29,9 +29,9 @@ with st.sidebar:
     st.title('🥕 Anti-Waste Chef')
     st.caption('Cook what you have. Measure what AI adds.')
     level=st.selectbox('System level',[0,1,2,3],format_func=lambda n:[
-        '0 · LLM only','1 · Grounded recipes (RAG)','2 · Pantry & shopping agent','3 · Plan then execute'][n])
+        '0 · LLM only','1 · Grounded recipes (RAG)','2 · Pantry & shopping agent','3 · Adaptive planner'][n])
     st.caption(['No project documents or tools.','Dense retrieval with source citations.',
-                'Dense retrieval + controlled pantry, recommendation and shopping tools.','Same dense retrieval + explicit evidence/action plan and controlled execution.'][level])
+                'Dense retrieval + controlled pantry, recommendation and shopping tools.','Dependency plans, independent read waves and bounded repair after observed errors.'][level])
     st.info('Synthetic pantry date: 20 November 2026. Orders are local simulations.')
     if st.button('Start a new session'):
         tools.close()
@@ -68,6 +68,10 @@ with assistant:
         if plans:
             with st.expander('Execution plan'):
                 st.json(plans[-1])
+                if result.get('workflow'):
+                    st.write('Execution waves (independent reads may run together):')
+                    st.json(result['workflow']['waves'])
+                    st.caption(f"Repair attempts: {result['workflow']['replans']}. At most 2 repairs, 12 actions and 2 parallel workers.")
         a,b,c=st.columns(3)
         a.metric('Latency',f"{result['latency_s']:.2f} s")
         b.metric('Tokens',result['total_tokens'] if result['total_tokens'] is not None else 'Not reported')
@@ -93,10 +97,11 @@ with assistant:
                     st.error(str(e))
         with st.expander('Retrieved sources'):
             lookup={d['id']:d for d in documents()}
-            for d in result['retrieved']:
+            for d in result.get('observed_sources',result['retrieved']):
                 st.markdown('**['+d['id']+'] '+d['title']+'**')
                 st.write(lookup[d['id']]['text'])
         tool_sources={c['source_id'] for c in result.get('recommendations',{}).get('candidates',[])}
+        tool_sources.update(c['source_id'] for c in result.get('comparison',{}).get('candidates',[]))
         if pid and pid in tools.proposals:
             tool_sources.add('recipe:'+tools.proposals[pid]['payload']['recipe_id'])
         if tool_sources:
@@ -111,9 +116,9 @@ with assistant:
                 usage=step.get('usage',{})
                 count=(usage.get('prompt_tokens') or 0)+(usage.get('completion_tokens') or 0)
                 timeline.append({'Step':step['step'],'Stage':step.get('phase','react'),
-                                 'Tool':step.get('tool','LLM plan' if step.get('phase')=='plan' else 'final response'),
+                                 'Tool':step.get('tool','LLM plan' if step.get('phase') in ('plan','adaptive_plan') else 'final response'),
                                  'Arguments':json.dumps(step.get('arguments',{})),
-                                 'Tokens':0 if step.get('phase')=='execute_plan' else count if usage.get('prompt_tokens') is not None else 'Not reported',
+                                 'Tokens':0 if step.get('phase') in ('execute_plan','dag_execute') else count if usage.get('prompt_tokens') is not None else 'Not reported',
                                  'Model seconds':round(step['duration_s'],2),
                                  'Tool seconds':round(step.get('tool_duration_s',0),3)})
             if timeline:
@@ -157,11 +162,18 @@ with bench:
         st.dataframe(compact,hide_index=True,width='stretch')
         with st.expander('Full measured metrics'):
             st.json(measured)
-        st.caption('Accuracy uses relation/negation rules. Verified faithfulness checks exact source spans: a correct paraphrase may remain unverified. Shared scope/intent guards can answer without a model call. Monetary cost excludes local electricity.')
+        st.caption('Accuracy uses relation/negation rules. Exact-span verification and an independent learned semantic audit are reported separately. Neither substitutes for human review. See the provenance manifest: archived baseline runs retain their original generation version.')
         st.write('Recommendation success over 12 trials (4 scenarios × 3 seeds): '+', '.join(f"level {r['level']}: {100*r['recommendation_success']:.0f}%" for r in measured if r.get('recommendation_success') is not None))
     else:
         st.info('Run python eval.py with a model server to produce measured results.')
     st.write('40 core cases (20 document questions, 5 unknowns, 10 tasks, 5 ambiguous/off-topic), plus 8 separate supplemental cases. Tasks and 4 pantry recommendation scenarios run with 3 seeds. Main table uses core cases only.')
+    for label,filename in [('Fresh sequential/adaptive comparison','results/adaptive_challenge/summary.json'),('Independent semantic audit','results/semantic/reference_audit.json')]:
+        path=ROOT/filename
+        if path.exists():
+            with st.expander(label):
+                data=json.loads(path.read_text())
+                st.json(data.get('summary',data) if isinstance(data,dict) else data)
+    st.caption('Semantic reference labels were drafted with AI assistance; human validation remains pending. Model calibration: 20 examples; disjoint validation: 20 examples.')
 
 with corpus:
     st.subheader('30 original project recipes')
